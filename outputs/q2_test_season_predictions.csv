@@ -1,0 +1,6 @@
+Season,Team,Name,Opening coach,Prior seasons with team,Prior points (z),Prior playoff rounds won (-1 = missed),Coach momentum,Seasons without a round win,Probability,Flag,Rank
+2010,FLO,Florida Panthers,"('deboepe01c',)",2.0,-1.1609235996204363,-1.0,-1.3499062548199272,2.0,0.6986204099998649,1,1
+2010,CAR,Carolina Hurricanes,"('mauripa01c',)",1.0,-0.929253701691746,-1.0,-1.6523086218678915,1.0,0.694145285342303,1,2
+2010,TOR,Toronto Maple Leafs,"('wilsoro02c',)",2.0,-1.392593497549126,-1.0,-0.8431977776497069,2.0,0.6539237999754601,1,3
+2010,NYR,New York Rangers,"('tortojo01c',)",1.0,-0.3886906065248018,-1.0,-1.1487843617803803,1.0,0.6379906971399757,1,4
+2010,NYI,New York Islanders,"('gordosc01c',)",2.0,-1.0064770010013095,-1.0,0.6440653432997755,2.0,0.6085646909829381,1,5

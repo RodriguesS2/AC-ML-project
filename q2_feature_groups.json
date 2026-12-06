@@ -1,0 +1,84 @@
+{
+ "BASE_FEATURES": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior"
+ ],
+ "PEDIGREE_FEATURES": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior",
+  "all_prior_win_rate",
+  "all_prior_playoff_rate",
+  "all_prior_cup_rate"
+ ],
+ "PLAYOFF_DEPTH_FEATURES": [
+  "prev_playoff_round_reached"
+ ],
+ "BASE_WITH_PLAYOFF_DEPTH": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior",
+  "prev_playoff_round_reached"
+ ],
+ "PEDIGREE_WITH_PLAYOFF_DEPTH": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior",
+  "all_prior_win_rate",
+  "all_prior_playoff_rate",
+  "all_prior_cup_rate",
+  "prev_playoff_round_reached"
+ ],
+ "INSTABILITY_FEATURES": [
+  "prev_season_change",
+  "opening_coach_midseason_hire",
+  "opening_coach_first_season",
+  "prev_missed_playoffs_2yr"
+ ],
+ "TENURE_PLAYOFF_FEATURES": [
+  "prev_playoff_rounds_won",
+  "prev_lost_first_round",
+  "returning_coach_missed_playoffs",
+  "returning_coach_lost_first_round",
+  "established_coach_missed_playoffs",
+  "established_coach_lost_first_round",
+  "coach_season_capped"
+ ],
+ "DROUGHT_FEATURES": [
+  "coach_seasons_without_round_win",
+  "coach_seasons_without_playoffs"
+ ],
+ "INTERACTION_FEATURES": [
+  "improving_coach_made_playoffs",
+  "team_and_coach_declining"
+ ]
+}
