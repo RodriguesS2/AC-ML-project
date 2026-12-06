@@ -1,67 +1,85 @@
-# Results — Question 1
+# Results: Question 1
 
-## 1. Experimental Setup
+## 1. Experimental setup
 
-All model fitting, KNN imputation and feature selection use only data from before the evaluated season. The evaluation uses chronological splits:
+Tuning uses 1993 to 2001, validation uses 2002, 2003, 2005 and 2006, and the historical test uses 2007 to 2009. Each season is evaluated using training data from earlier seasons. KNN imputation and RFE are fitted only on training data. The original four models also use the correlation filter. Ridge uses six averages of the last two observed franchise seasons plus the original two season points lag and momentum, with RFE selecting up to five features. This evaluates an alternative pipeline, not the isolated effect of regularization.
 
-| Stage | Seasons |
-|---|---|
-| Hyperparameter tuning | 1993–2001 |
-| Model-family validation | 2002–2006 (2004–05 cancelled) |
-| Historical test | 2007, 2008, 2009 |
-| Official prediction | 2010 |
+Optuna runs 76 trials per target (152 total), with the original categorical search spaces and TPE seed 42. The three Ridge alpha values (1, 10 and 30) are queued once each. TPE may revisit configurations for the other models. The two targets use higher scores for better performance.
 
-Each test season is evaluated using an expanding training window. **Model selection uses validation MRE, not the test seasons.** The 2008 season was already examined in the earlier version of this project, so the new three-season evaluation is an expanded historical assessment rather than a completely untouched blind test.
+## 2. Validation
 
-## 2. Model Validation
-
-| Algorithm | Mean validation MRE | Mean RMSE | Mean R² |
-|---|---:|---:|---:|
-| **Random Forest** | **3.0500** | **0.8145** | **0.3116** |
-| Gradient Boosting | 3.1000 | 0.8144 | 0.3116 |
-| Linear Regression | 3.1500 | 0.8250 | 0.2923 |
-| KNN Regressor | 3.3333 | 0.8351 | 0.2768 |
-
-Random Forest is selected based on the lowest validation Mean Rank Error (MRE). Its validation MRE was 3.0500, versus 3.3667 for the persistence baseline, outperforming it in 3 of 4 validation seasons. The paired t-test (p = 0.2252) and Wilcoxon test (p = 0.3750) do not provide evidence of a statistically significant difference.
-
-## 3. Historical Test — Three Seasons
-
-| Season | Random Forest MRE | Baseline MRE | MRE improvement | RF Spearman | Baseline Spearman | RF Top 8 | Baseline Top 8 |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 2007 | 4.0667 | 4.1333 | +1.61% | 0.3286 | 0.2750 | 11/16 | 11/16 |
-| 2008 | 3.4667 | 3.1333 | −10.64% | 0.4911 | 0.5464 | 10/16 | 11/16 |
-| 2009 | 3.8667 | 3.5333 | −9.43% | 0.4679 | 0.4929 | 10/16 | 9/16 |
-| **Mean** | **3.8000** | **3.6000** | **−5.56% overall** | **0.4292** | **0.4381** | **10.33/16** | **10.33/16** |
-| **Standard deviation** | **0.3055** | **0.5033** | — | **0.0879** | **0.1438** | **0.5774** | **1.1547** |
-
-The standard deviations are **sample standard deviations across the three seasonal values** (ddof=1), and describe variability rather than statistical significance. The overall improvement compares the two mean MRE values, not the mean of the three percentage changes.
-
-The model beat the persistence baseline in **1 of 3** test seasons. Its MRE was more stable across those three seasons, but its average error was higher than the baseline's. The baseline had slightly better mean Spearman, while average Top 8 identification was identical.
-
-Other regression metrics for the selected model:
-
-| Season | RMSE | R² |
+| Model | Points target MRE | Ranking target MRE |
 |---|---:|---:|
-| 2007 | 0.8683 | 0.2201 |
-| 2008 | 0.8294 | 0.2884 |
-| 2009 | 0.8732 | 0.2113 |
+| Linear Regression | 3.1500 | 3.1500 |
+| Ridge Regression | 3.0500 | 3.0833 |
+| KNN Regressor | 3.3333 | 3.2667 |
+| Random Forest | 3.0500 | 3.1500 |
+| Gradient Boosting | 3.1000 | 3.0833 |
 
-The original detailed 2008 example remains in the Evaluation notebook for feature importance, train/test comparisons, fit times, rankings and diagnostic interpretation. The expanded evaluation tables and model-vs-baseline plot use all three test years.
+Selected configuration: **Ridge Regression with the points target (alpha=30)**, validation MRE 3.0500. Validation ties are resolved by preferring a linear model, then tuning MRE, then alphabetical order. This selection rule was introduced during retrospective development, after earlier test results had been examined. The same seasons are not an independent test of the revised pipeline.
 
-## 4. Official 2010 Prediction
+The previous season baseline has validation MRE 3.3667. The three season baseline has validation MRE 3.4333. The selected configuration beats the previous season baseline in 3/4 validation seasons. The paired t-test gives p = 0.1790 and the Wilcoxon test gives p = 0.2500.
 
-Random Forest was retrained on historical data through 2009 to predict the final conference rankings for **30 teams** in 2010. The official predictions are **unchanged** from the original project after this evaluation-only modification.
+## 3. Historical test
 
-**Predicted Eastern Conference Top 3:** Washington Capitals, New Jersey Devils, Buffalo Sabres.
+The previous season baseline uses standardized points per game from the last recorded franchise season. The additional baseline averages standardized points per game from the previous three observed franchise seasons. Both use zero for teams without history and the same ranking rules as the model.
 
-**Predicted Western Conference Top 3:** San Jose Sharks, Chicago Blackhawks, Vancouver Canucks.
+| Season | Model MRE | Baseline 1 | Baseline 3 | Improvement vs B1 | Improvement vs B3 |
+|---|---:|---:|---:|---:|---:|
+| 2007 | 3.5333 | 4.1333 | 4.3333 | +14.52% | +18.46% |
+| 2008 | 3.4667 | 3.1333 | 4.2667 | -10.64% | +18.75% |
+| 2009 | 3.4667 | 3.5333 | 3.8667 | +1.89% | +10.34% |
+| Mean | 3.4889 | 3.6000 | 4.1556 | +3.09% | +16.04% |
+| Standard deviation | 0.0385 | 0.5033 | 0.2524 | | |
 
-Complete ranking: `outputs/taskA/official_2010_ranking.csv`.
+The selected model beats the previous season baseline in 2/3 seasons (0 ties) and the three season baseline in 3/3 seasons (0 ties). The standard deviations use ddof=1 and describe variation across the three seasonal errors, not uncertainty intervals.
 
-## 5. Conclusions and Limitations
+| Season | Model RMSE | Model R² | Model Spearman | B1 Spearman | B3 Spearman | Model Top 8 | B1 Top 8 | B3 Top 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2007 | 0.8493 | 0.2538 | 0.4232 | 0.2750 | 0.2143 | 12/16 | 11/16 | 10/16 |
+| 2008 | 0.8702 | 0.2166 | 0.4696 | 0.5464 | 0.2089 | 10/16 | 11/16 | 9/16 |
+| 2009 | 0.8567 | 0.2408 | 0.5500 | 0.4929 | 0.3732 | 10/16 | 9/16 | 10/16 |
 
-Random Forest retains the lowest average validation MRE of the four tuned algorithms. However, the expanded 2007–2009 historical test shows that **the simple persistence baseline has lower average MRE (3.6000 vs 3.8000)**. Consequently, the additional complexity of Random Forest is not justified by superior average test accuracy in these seasons.
+## 4. Conference errors
 
-The Random Forest test MRE has lower season-to-season standard deviation (0.3055 vs 0.5033), but **three observations are too few** to infer stable long-term superiority from that difference. No statistical superiority is claimed. The 2008 results were already inspected in earlier versions, so the current assessment is not entirely blind. Historical NHL rule changes and roster/league evolution may also affect generalization.
+| Season | Conference | Model MRE | Baseline 1 | Baseline 3 |
+|---|---|---:|---:|---:|
+| 2007 | EC | 4.9333 | 5.4667 | 5.8667 |
+| 2007 | WC | 2.1333 | 2.8000 | 2.8000 |
+| 2008 | EC | 2.9333 | 2.1333 | 4.5333 |
+| 2008 | WC | 4.0000 | 4.1333 | 4.0000 |
+| 2009 | EC | 2.8000 | 3.2000 | 3.2000 |
+| 2009 | WC | 4.1333 | 3.8667 | 4.5333 |
 
-The official 2010 test-season dataset does not provide the completed standings, so final-season error metrics for 2010 cannot be calculated from the supplied data.
+Conference results show differences hidden by the overall MRE. With only three seasons, they do not demonstrate persistent conference effects.
+
+## 5. Official 2010 prediction
+
+The selected model is refitted with 1265 historical team season observations through 2009. Its final features are `h2_league_pts_per_game`, `h2_goal_diff_per_game`, `h2_num_coaches`, `prev_2y_league_pts_per_game`, `pts_momentum`. The 30 predictions are generated using the same feature preparation as historical folds. No completed 2010 outcomes are supplied.
+
+**EC Top 3:** Washington Capitals, New Jersey Devils, Boston Bruins.
+**WC Top 3:** Chicago Blackhawks, San Jose Sharks, Vancouver Canucks.
+
+Full ranking: `outputs/taskA/official_2010_ranking.csv`.
+
+## 6. Conclusions and limitations
+
+Ridge Regression was selected as the final model, using five features and L2 regularization with alpha = 30. The model achieved a Mean Rank Error of 3.0500 on validation and 3.4889 on the historical test seasons, improving upon the baseline of 3.6000. The historical evaluation across 82 seasons resulted in an average Mean Rank Error of 1.8669.
+
+The results should be interpreted with caution due to the limited number of validation and test seasons, overlapping training periods and changes in league structure. Since exploratory experiments included the historical test seasons, further evaluation on unseen seasons is needed to confirm the generalization of the model. The official 2010 prediction error cannot be calculated from the supplied data.
+
+## 7. Additional historical check
+
+The two fixed points target configurations are refitted using only data before each of the 82 eligible seasons (1927 to 2009). The first seasons are excluded until 50 training observations exist.
+
+| Period | Seasons | Random Forest | Ridge Regression | Baseline 1 | Baseline 3 |
+|---|---:|---:|---:|---:|---:|
+| All eligible seasons | 82 | 1.9100 | 1.8669 | 1.9563 | 2.0402 |
+| 1993 to 2001 | 9 | 2.6763 | 2.6806 | 2.7934 | 2.8538 |
+| 2002 to 2006 | 4 | 3.0500 | 3.0500 | 3.3667 | 3.4333 |
+| 2007 to 2009 | 3 | 3.8000 | 3.4889 | 3.6000 | 4.1556 |
+| 1993 to 2009 | 16 | 2.9804 | 2.9245 | 3.0880 | 3.2428 |
+
+Pooled team level MRE: Random Forest 2.2765, Ridge Regression 2.2420, Baseline 1 2.3556, Baseline 3 2.4609.
+
+This check is retrospective because the fixed configurations were chosen during development using seasons that follow some of the early evaluation years. Older seasons also had fewer teams and different ranking structures.
