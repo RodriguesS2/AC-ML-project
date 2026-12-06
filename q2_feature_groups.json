@@ -1,0 +1,97 @@
+{
+ "BASE_FEATURES": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior"
+ ],
+ "PEDIGREE_FEATURES": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior",
+  "all_prior_win_rate",
+  "all_prior_playoff_rate",
+  "all_prior_cup_rate"
+ ],
+ "PLAYOFF_DEPTH_FEATURES": [
+  "prev_playoff_round_reached"
+ ],
+ "BASE_WITH_PLAYOFF_DEPTH": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior",
+  "prev_playoff_round_reached"
+ ],
+ "PEDIGREE_WITH_PLAYOFF_DEPTH": [
+  "coach_tenure_prior",
+  "prev_points_pg_z",
+  "prev_win_rate_z",
+  "prev_goal_diff_pg_z",
+  "team_momentum",
+  "coach_momentum",
+  "prev_made_playoffs",
+  "prev_cup_winner",
+  "team_change_rate_prior",
+  "league_change_rate_prior",
+  "all_prior_win_rate",
+  "all_prior_playoff_rate",
+  "all_prior_cup_rate",
+  "prev_playoff_round_reached"
+ ],
+ "COACH_AND_TREND_FEATURES": [
+  "opening_coach_career_seasons_prior",
+  "opening_coach_career_games_prior",
+  "opening_coach_career_playoff_rate_prior",
+  "opening_coach_previous_season_win_rate",
+  "opening_coach_career_win_rate_shrunk_20",
+  "opening_coach_career_win_rate_shrunk_50",
+  "opening_coach_career_win_rate_shrunk_100",
+  "opening_coach_franchise_seasons_prior",
+  "opening_coach_franchise_win_rate_prior",
+  "opening_coach_franchise_playoff_rate_prior",
+  "team_points_pg_z_prior_3yr_mean",
+  "team_points_trend_3yr",
+  "team_change_rate_last3_prior",
+  "team_playoff_rate_last3_prior",
+  "team_recent_win_rate_gap"
+ ],
+ "INSTABILITY_FEATURES": [
+  "prev_season_change",
+  "opening_coach_midseason_hire",
+  "opening_coach_first_season",
+  "prev_missed_playoffs_2yr"
+ ],
+ "TENURE_PLAYOFF_FEATURES": [
+  "prev_playoff_rounds_won",
+  "prev_lost_first_round",
+  "returning_coach_missed_playoffs",
+  "returning_coach_lost_first_round",
+  "established_coach_missed_playoffs",
+  "established_coach_lost_first_round",
+  "coach_season_capped"
+ ],
+ "DROUGHT_FEATURES": [
+  "coach_seasons_without_round_win",
+  "coach_seasons_without_playoffs"
+ ]
+}
