@@ -1,0 +1,29 @@
+playerID,player_name,year,lgID,tmID,franchID,team_name,pos,predicted_PIM,predicted_PIM_rounded,no_prior_history
+carcida01,Daniel Carcillo,2010,NHL,PHI,PHI,Philadelphia Flyers,L,192.88014225717822,193,0
+hartnsc01,Scott Hartnell,2010,NHL,PHI,PHI,Philadelphia Flyers,R,124.74801708257887,125,0
+shelljo01,Jody Shelley,2010,NHL,PHI,PHI,Philadelphia Flyers,L,96.38145273097518,96,0
+prongch01,Chris Pronger,2010,NHL,PHI,PHI,Philadelphia Flyers,D,72.90305304226843,73,0
+walkema01,Matt Walker,2010,NHL,PHI,PHI,Philadelphia Flyers,D,69.27075741876473,69,0
+richami02,Mike Richards,2010,NHL,PHI,PHI,Philadelphia Flyers,C,64.02850935061136,64,0
+odonnse01,Sean O'Donnell,2010,NHL,PHI,PHI,Philadelphia Flyers,D,62.39424623625995,62,0
+coburbr01,Braydon Coburn,2010,NHL,PHI,PHI,Philadelphia Flyers,D,58.705928570982884,59,0
+brierda01,Danny Briere,2010,NHL,PHI,PHI,Philadelphia Flyers,C,50.89779590545322,51,0
+poweda01,Darroll Powe,2010,NHL,PHI,PHI,Philadelphia Flyers,C,48.374291880484094,48,0
+carteje01,Jeff Carter,2010,NHL,PHI,PHI,Philadelphia Flyers,C,47.63079110345046,48,0
+meszaan01,Andrej Meszaros,2010,NHL,PHI,PHI,Philadelphia Flyers,D,46.98125105597651,47,0
+timonki01,Kimmo Timonen,2010,NHL,PHI,PHI,Philadelphia Flyers,D,38.98624085576735,39,0
+vanrija01,James Van Riemsdyk,2010,NHL,PHI,PHI,Philadelphia Flyers,L,27.076187527945905,27,0
+zherdni01,Nikolai Zherdev,2010,NHL,PHI,PHI,Philadelphia Flyers,R,26.32329913243142,26,0
+bartuos01,Oskars Bartulis,2010,NHL,PHI,PHI,Philadelphia Flyers,D,24.83769164534369,25,0
+giroucl01,Claude Giroux,2010,NHL,PHI,PHI,Philadelphia Flyers,R,24.07166587900856,24,0
+carlema01,Matt Carle,2010,NHL,PHI,PHI,Philadelphia Flyers,D,22.75358831915059,23,0
+bettsbl01,Blair Betts,2010,NHL,PHI,PHI,Philadelphia Flyers,C,19.336070950870987,19,0
+nodlan01,Andreas Nodl,2010,NHL,PHI,PHI,Philadelphia Flyers,R,15.955357043558847,16,0
+leinovi01,Ville Leino,2010,NHL,PHI,PHI,Philadelphia Flyers,L,15.858891278344721,16,0
+wellwer01,Eric Wellwood,2010,NHL,PHI,PHI,Philadelphia Flyers,L,14.715151998797856,15,1
+rinalza01,Zac Rinaldo,2010,NHL,PHI,PHI,Philadelphia Flyers,C,14.715151998797856,15,1
+holmsbe01,Ben Holmstrom,2010,NHL,PHI,PHI,Philadelphia Flyers,C,13.581476712599544,14,1
+gustaer01,Erik Gustafsson,2010,NHL,PHI,PHI,Philadelphia Flyers,D,13.437674606988292,13,1
+bobrose01,Sergei Bobrovsky,2010,NHL,PHI,PHI,Philadelphia Flyers,G,13.437674606988292,13,1
+bouchbr01,Brian Boucher,2010,NHL,PHI,PHI,Philadelphia Flyers,G,2.2735429543316052,2,0
+leighmi01,Michael Leighton,2010,NHL,PHI,PHI,Philadelphia Flyers,G,1.7673851748399025,2,0
