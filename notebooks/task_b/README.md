@@ -7,7 +7,7 @@ Before an NHL season starts, flag the teams most likely to change head coach dur
 | `1_business_understanding` | `business_understanding.ipynb` | Business goal, data-mining objective and modeling approach |
 | `2_data_understanding` | `data_understanding.ipynb` | Coach changes against momentum, prior performance, franchise prestige, coach tenure, playoff results, coaching history and playoff droughts |
 | `3_data_preparation` | `data_preparation.ipynb` | Data integration, target construction and audit, data quality, feature engineering and predictor checks |
-| `4_predictive_modeling` | `predictive_modeling.ipynb` | Modeling iterations 4.1–4.6 and the evaluation of the final model (Section 5) |
+| `4_predictive_modeling` | `predictive_modeling.ipynb` | Modeling iterations 4.1–4.8 and the evaluation of the final model (Section 5) |
 
 ## Run order
 

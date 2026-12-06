@@ -58,23 +58,6 @@
   "all_prior_cup_rate",
   "prev_playoff_round_reached"
  ],
- "COACH_AND_TREND_FEATURES": [
-  "opening_coach_career_seasons_prior",
-  "opening_coach_career_games_prior",
-  "opening_coach_career_playoff_rate_prior",
-  "opening_coach_previous_season_win_rate",
-  "opening_coach_career_win_rate_shrunk_20",
-  "opening_coach_career_win_rate_shrunk_50",
-  "opening_coach_career_win_rate_shrunk_100",
-  "opening_coach_franchise_seasons_prior",
-  "opening_coach_franchise_win_rate_prior",
-  "opening_coach_franchise_playoff_rate_prior",
-  "team_points_pg_z_prior_3yr_mean",
-  "team_points_trend_3yr",
-  "team_change_rate_last3_prior",
-  "team_playoff_rate_last3_prior",
-  "team_recent_win_rate_gap"
- ],
  "INSTABILITY_FEATURES": [
   "prev_season_change",
   "opening_coach_midseason_hire",
