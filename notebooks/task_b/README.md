@@ -13,6 +13,6 @@ Before an NHL season starts, flag the teams most likely to change head coach dur
 
 1. `data_understanding.ipynb` runs on its own.
 2. `data_preparation.ipynb` writes `q2_processed.csv` (1917–2009, with the target), `q2_test_season.csv` (the 2010 test season, features only) and `q2_feature_groups.json` to the repository root.
-3. `predictive_modeling.ipynb` reads those files, so run it after the Data Preparation notebook. Its last section writes the 2010 forecast to `outputs/q2_test_season_predictions.csv`.
+3. `predictive_modeling.ipynb` reads those files, so run it after the Data Preparation notebook. Its last section writes the teams flagged for 2010 to `outputs/q2_test_season_predictions.csv`.
 
 The Business Understanding notebook has no code.
