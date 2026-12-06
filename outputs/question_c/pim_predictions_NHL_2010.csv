@@ -1,980 +1,980 @@
 playerID,player_name,year,lgID,tmID,franchID,team_name,pos,predicted_PIM,predicted_PIM_rounded,no_prior_history
-ashamar01,Arron Asham,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,91.11632127546885,91,0
-aucoiad01,Adrian Aucoin,2010,NHL,PHO,PHO,Phoenix Coyotes,D,44.22788620613881,44,0
-aucoike01,Keith Aucoin,2010,NHL,WAS,WAS,Washington Capitals,C,15.485192707069357,15,0
-auldal01,Alex Auld,2010,NHL,MTL,MTL,Montreal Canadiens,G,2.0046156170854257,2,0
-aulieke01,Keith Aulie,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,14.013545545001273,14,1
-averyse01,Sean Avery,2010,NHL,NYR,NYR,New York Rangers,C,130.1595357436564,130,0
-babchan01,Anton Babchuk,2010,NHL,CAR,CAR,Carolina Hurricanes,D,16.165640461178462,16,0
-bachmri01,Richard Bachman,2010,NHL,DAL,DAL,Dallas Stars,G,13.581476712599544,14,1
-backeda01,David Backes,2010,NHL,STL,STL,St. Louis Blues,R,102.19345721635251,102,0
-backlmi01,Mikael Backlund,2010,NHL,CAL,CAL,Calgary Flames,C,19.65384318237617,20,0
-antroni01,Nik Antropov,2010,NHL,ATL,WPG,Atlanta Thrashers,C,46.822019861064845,47,0
-armstco01,Colby Armstrong,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,56.31194832791997,56,0
-abdelju01,Justin Abdelkader,2010,NHL,DET,DET,Detroit Red Wings,L,35.80125173985883,36,0
-zigommi01,Mike Zigomanis,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,13.964256138619746,14,0
-wolskwo01,Wojtek Wolski,2010,NHL,PHO,PHO,Phoenix Coyotes,L,23.154780779109096,23,0
-woywije01,Jeff Woywitka,2010,NHL,DAL,DAL,Dallas Stars,D,20.981552334991683,21,0
-belesma01,Matt Beleskey,2010,NHL,AND,ANA,Anaheim Ducks,L,39.10382946246115,39,0
-bellesh01,Shawn Belle,2010,NHL,EDM,EDM,Edmonton Oilers,D,16.847373352154605,17,0
-arnieja01,Jamie Arniel,2010,NHL,BOS,BOS,Boston Bruins,C,14.013545545001273,14,1
-adamlu01,Luke Adam,2010,NHL,BUF,BUF,Buffalo Sabres,L,14.715151998797856,15,1
-adamscr01,Craig Adams,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,46.545764061289034,47,0
-alberan01,Andrew Alberts,2010,NHL,VAN,VAN,Vancouver Canucks,D,66.20449135459721,66,0
-alfreda01,Daniel Alfredsson,2010,NHL,OTT,OTT,Ottawa Senators,R,24.97802162162663,25,0
-allenbr01,Bryan Allen,2010,NHL,FLO,FLO,Florida Panthers,D,62.20724797776803,62,0
-almonco01,Cody Almond,2010,NHL,MIN,MIN,Minnesota Wild,C,35.96070992012734,36,0
-alzneka01,Karl Alzner,2010,NHL,WAS,WAS,Washington Capitals,D,20.498782772057517,20,0
-andercr01,Craig Anderson,2010,NHL,COL,COL,Colorado Avalanche,G,8.705098142533162,9,0
-anderjo02,Jonas Andersson,2010,NHL,VAN,VAN,Vancouver Canucks,R,14.426305017656784,14,0
-anisiar01,Artem Anisimov,2010,NHL,NYR,NYR,New York Rangers,C,24.099301719981923,24,0
-zherdni01,Nikolai Zherdev,2010,NHL,PHI,PHI,Philadelphia Flyers,R,26.32329913243142,26,0
-zidlima01,Marek Zidlicky,2010,NHL,MIN,MIN,Minnesota Wild,D,56.30195725720054,56,0
-zuccama01,Mats Zuccarello,2010,NHL,NYR,NYR,New York Rangers,L,13.581476712599544,14,1
-bettsbl01,Blair Betts,2010,NHL,PHI,PHI,Philadelphia Flyers,C,19.336070950870987,19,0
-bickebr01,Bryan Bickell,2010,NHL,CHI,CHI,Chicago Blackhawks,L,17.409554326516158,17,0
-biekske01,Kevin Bieksa,2010,NHL,VAN,VAN,Vancouver Canucks,D,84.7601377971192,85,0
-bironma01,Martin Biron,2010,NHL,NYR,NYR,New York Rangers,G,5.020244525649709,5,0
-bishobe01,Ben Bishop,2010,NHL,STL,STL,St. Louis Blues,G,1.4386461023634376,1,0
-bailejo01,Josh Bailey,2010,NHL,NYI,NYI,New York Islanders,C,22.05237988922971,22,0
-ballake01,Keith Ballard,2010,NHL,VAN,VAN,Vancouver Canucks,D,69.66880939434995,70,0
-barchkr01,Krys Barch,2010,NHL,DAL,DAL,Dallas Stars,R,99.84135263329348,100,0
-barkeca01,Cam Barker,2010,NHL,MIN,MIN,Minnesota Wild,D,63.34591350805222,63,0
-bartkma01,Matt Bartkowski,2010,NHL,BOS,BOS,Boston Bruins,D,13.437674606988292,13,1
-bartuos01,Oskars Bartulis,2010,NHL,PHI,PHI,Philadelphia Flyers,D,24.83769164534369,25,0
-bassco01,Cody Bass,2010,NHL,OTT,OTT,Ottawa Senators,C,18.45375271932354,18,0
-beaglja01,Jay Beagle,2010,NHL,WAS,WAS,Washington Capitals,C,17.469554582846037,17,0
-beaucfr01,Francois Beauchemin,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,32.15806238687208,32,0
-beginst01,Steve Begin,2010,NHL,NAS,NAS,Nashville Predators,C,44.181595852194384,44,0
-belakwa01,Wade Belak,2010,NHL,NAS,NAS,Nashville Predators,D,55.33517025882617,55,0
-boldual01,Alexandre Bolduc,2010,NHL,VAN,VAN,Vancouver Canucks,C,26.062590962887374,26,0
-bollada01,Dave Bolland,2010,NHL,CHI,CHI,Chicago Blackhawks,C,40.70677748275002,41,0
-bollja01,Jared Boll,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,140.1342531422188,140,0
-boninni01,Nick Bonino,2010,NHL,AND,ANA,Anaheim Ducks,C,20.838386161914404,21,0
-boogade01,Derek Boogaard,2010,NHL,NYR,NYR,New York Rangers,L,90.0423597958307,90,0
-boothda01,David Booth,2010,NHL,FLO,FLO,Florida Panthers,L,24.61330813601572,25,0
-bennja01,Jamie Benn,2010,NHL,DAL,DAL,Dallas Stars,L,44.38082613947966,44,0
-benoian01,Andre Benoit,2010,NHL,OTT,OTT,Ottawa Senators,D,13.814982696128675,14,1
-bergema02,Marc-Andre Bergeron,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,24.55021206408588,25,0
-bergepa01,Patrice Bergeron,2010,NHL,BOS,BOS,Boston Bruins,C,23.342426457575474,23,0
-bergese01,Sean Bergenheim,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,48.94890167714028,49,0
-bergfni01,Nicklas Bergfors,2010,NHL,ATL,WPG,Atlanta Thrashers,R,16.306226182872944,16,0
-berglpa01,Patrik Berglund,2010,NHL,STL,STL,St. Louis Blues,C,20.461157376156148,20,0
-bernijo01,Jonathan Bernier,2010,NHL,LAK,LAK,Los Angeles Kings,G,1.6332830102528297,2,0
-bernist01,Steve Bernier,2010,NHL,FLO,FLO,Florida Panthers,R,32.110618821547334,32,0
-bertuto01,Todd Bertuzzi,2010,NHL,DET,DET,Detroit Red Wings,R,73.44996252616964,73,0
-boyceda01,Darryl Boyce,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,13.632972693118656,14,0
-boychjo01,Johnny Boychuk,2010,NHL,BOS,BOS,Boston Bruins,D,37.53641551240377,38,0
-boychza01,Zach Boychuk,2010,NHL,CAR,CAR,Carolina Hurricanes,C,16.673703839153905,17,0
-boyddu01,Dustin Boyd,2010,NHL,MTL,MTL,Montreal Canadiens,C,19.683823431859224,20,0
-boyesbr01,Brad Boyes,2010,NHL,STL,STL,St. Louis Blues,C,24.607233678691497,25,0
-boylebr01,Brian Boyle,2010,NHL,NYR,NYR,New York Rangers,C,40.93655419264389,41,0
-boyleda01,Dan Boyle,2010,NHL,SJS,SJS,San Jose Sharks,D,49.41487499618153,49,0
-bissopa01,Paul Bissonnette,2010,NHL,PHO,PHO,Phoenix Coyotes,L,109.00173855089115,109,0
-blakeja01,Jason Blake,2010,NHL,AND,ANA,Anaheim Ducks,C,32.63225586099641,33,0
-bliznma01,Mario Bliznak,2010,NHL,VAN,VAN,Vancouver Canucks,C,16.840959210475447,17,0
-blumjo02,Jonathon Blum,2010,NHL,NAS,NAS,Nashville Predators,D,14.013545545001273,14,1
-blundmi01,Michael Blunden,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,65.25620983587955,65,0
-bobrose01,Sergei Bobrovsky,2010,NHL,PHI,PHI,Philadelphia Flyers,G,13.437674606988292,13,1
-bodietr01,Troy Bodie,2010,NHL,AND,ANA,Anaheim Ducks,R,81.95404577970343,82,0
-boedkmi01,Mikkel Boedker,2010,NHL,PHO,PHO,Phoenix Coyotes,L,16.8623133315113,17,0
-bogosza01,Zach Bogosian,2010,NHL,ATL,WPG,Atlanta Thrashers,D,56.34155277642828,56,0
-breweer01,Eric Brewer,2010,NHL,STL,STL,St. Louis Blues,D,43.69524525023047,44,0
-brierda01,Danny Briere,2010,NHL,PHI,PHI,Philadelphia Flyers,C,50.89779590545322,51,0
-brodema01,Martin Brodeur,2010,NHL,NJD,NJD,New Jersey Devils,G,6.651936226068029,7,0
-brodemi01,Mike Brodeur,2010,NHL,OTT,OTT,Ottawa Senators,G,1.5358436639483346,2,0
-broditj01,T.J. Brodie,2010,NHL,CAL,CAL,Calgary Flames,D,14.715151998797856,15,1
-brodzky01,Kyle Brodziak,2010,NHL,MIN,MIN,Minnesota Wild,C,24.02724884553381,24,0
-brooksh01,Sheldon Brookbank,2010,NHL,AND,ANA,Anaheim Ducks,D,84.67947585571578,85,0
-brophev01,Evan Brophey,2010,NHL,CHI,CHI,Chicago Blackhawks,C,13.642631158295648,14,1
-bouchbr01,Brian Boucher,2010,NHL,PHI,PHI,Philadelphia Flyers,G,2.2735429543316052,2,0
-bouchpi02,Pierre-Marc Bouchard,2010,NHL,MIN,MIN,Minnesota Wild,C,15.952717899661618,16,0
-bouilfr01,Francis Bouillon,2010,NHL,NAS,NAS,Nashville Predators,D,42.54340570046793,43,0
-boulter01,Eric Boulton,2010,NHL,ATL,WPG,Atlanta Thrashers,L,100.63985979419232,101,0
-boumala01,Lance Bouma,2010,NHL,CAL,CAL,Calgary Flames,C,14.715151998797856,15,1
-bourqre01,Rene Bourque,2010,NHL,CAL,CAL,Calgary Flames,L,64.20515871148325,64,0
-bouwmja01,Jay Bouwmeester,2010,NHL,CAL,CAL,Calgary Flames,D,50.10092963074297,50,0
-bowmadr01,Drayson Bowman,2010,NHL,CAR,CAR,Carolina Hurricanes,C,20.082705242743515,20,0
-budajpe01,Peter Budaj,2010,NHL,COL,COL,Colorado Avalanche,G,2.2671457024009025,2,0
-burisad01,Adam Burish,2010,NHL,DAL,DAL,Dallas Stars,C,77.9624240619668,78,0
-burmial01,Alexander Burmistrov,2010,NHL,ATL,WPG,Atlanta Thrashers,C,16.86501327336625,17,1
-burnsbr01,Brent Burns,2010,NHL,MIN,MIN,Minnesota Wild,D,38.899542764344986,39,0
-burroal01,Alexandre Burrows,2010,NHL,VAN,VAN,Vancouver Canucks,L,108.43072759131657,108,0
-butlebo01,Bobby Butler,2010,NHL,OTT,OTT,Ottawa Senators,L,16.89056823987956,17,0
-butlech01,Chris Butler,2010,NHL,BUF,BUF,Buffalo Sabres,D,25.117406653109533,25,0
-byfugdu01,Dustin Byfuglien,2010,NHL,ATL,WPG,Atlanta Thrashers,D,73.10620856543221,73,0
-byronpa01,Paul Byron,2010,NHL,BUF,BUF,Buffalo Sabres,C,14.013545545001273,14,1
-callajo02,Joe Callahan,2010,NHL,FLO,FLO,Florida Panthers,D,16.862281105088883,17,0
-boyntni01,Nick Boynton,2010,NHL,CHI,CHI,Chicago Blackhawks,D,73.46432538296284,73,0
-bozakty01,Tyler Bozak,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,15.959868913416697,16,0
-bradlma01,Matt Bradley,2010,NHL,WAS,WAS,Washington Capitals,R,44.83209270353636,45,0
-brassde01,Derick Brassard,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,40.78642469895073,41,0
-braunju01,Justin Braun,2010,NHL,SJS,SJS,San Jose Sharks,D,13.581476712599544,14,1
-brentti01,Tim Brent,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,16.576964900265082,17,0
-campbbr02,Brian Campbell,2010,NHL,CHI,CHI,Chicago Blackhawks,D,22.489270571750968,22,0
-campbgr01,Gregory Campbell,2010,NHL,BOS,BOS,Boston Bruins,C,56.809416429500935,57,0
-campoch01,Chris Campoli,2010,NHL,OTT,OTT,Ottawa Senators,D,23.932098791789034,24,0
-caputlu01,Luca Caputi,2010,NHL,TOR,TOR,Toronto Maple Leafs,L,22.06956738527668,22,0
-carcida01,Daniel Carcillo,2010,NHL,PHI,PHI,Philadelphia Flyers,L,192.88014225717822,193,0
-carknma01,Matt Carkner,2010,NHL,OTT,OTT,Ottawa Senators,D,115.70583832064813,116,0
-carlema01,Matt Carle,2010,NHL,PHI,PHI,Philadelphia Flyers,D,22.75358831915059,23,0
-carlsjo01,John Carlson,2010,NHL,WAS,WAS,Washington Capitals,D,21.606222126948545,22,0
-caronjo01,Jordan Caron,2010,NHL,BOS,BOS,Boston Bruins,R,14.715151998797856,15,1
-carsobr01,Brett Carson,2010,NHL,CAR,CAR,Carolina Hurricanes,D,18.21550283671566,18,0
-brouwtr01,Troy Brouwer,2010,NHL,CHI,CHI,Chicago Blackhawks,R,56.97569919578141,57,0
-browndu01,Dustin Brown,2010,NHL,LAK,LAK,Los Angeles Kings,R,46.63577914517414,47,0
-brownmi02,Mike Brown,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,94.17492014740397,94,0
-brulegi01,Gilbert Brule,2010,NHL,EDM,EDM,Edmonton Oilers,C,41.107356080071206,41,0
-brunean01,Andrew Brunette,2010,NHL,MIN,MIN,Minnesota Wild,L,17.68357906234193,18,0
-bryzgil01,Ilya Bryzgalov,2010,NHL,PHO,PHO,Phoenix Coyotes,G,4.162036170912069,4,0
-charazd01,Zdeno Chara,2010,NHL,BOS,BOS,Boston Bruins,D,76.77400885450176,77,0
-chimeja01,Jason Chimera,2010,NHL,WAS,WAS,Washington Capitals,L,70.88622054662741,71,0
-chipcky01,Kyle Chipchura,2010,NHL,AND,ANA,Anaheim Ducks,C,46.25789608110738,46,0
-chornta01,Taylor Chorney,2010,NHL,EDM,EDM,Edmonton Oilers,D,19.538547186462484,20,0
-chriser01,Erik Christensen,2010,NHL,NYR,NYR,New York Rangers,C,25.07120785053607,25,0
-clarkbr01,Brett Clark,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,26.109240779759098,26,0
-clarkch01,Chris Clark,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,38.82491734490595,39,0
-clarkda03,David Clarkson,2010,NHL,NJD,NJD,New Jersey Devils,R,120.43932878399451,120,0
-clearda01,Daniel Cleary,2010,NHL,DET,DET,Detroit Red Wings,L,27.548867792107426,28,0
-clemmsc01,Scott Clemmensen,2010,NHL,FLO,FLO,Florida Panthers,G,1.6079856200062153,2,0
-cliffky01,Kyle Clifford,2010,NHL,LAK,LAK,Los Angeles Kings,L,16.86501327336625,17,1
-climima01,Matt Climie,2010,NHL,PHO,PHO,Phoenix Coyotes,G,1.5427131934932143,2,0
-callary01,Ryan Callahan,2010,NHL,NYR,NYR,New York Rangers,R,42.370358164950076,42,0
-calvema01,Matt Calvert,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,14.013545545001273,14,1
-cammami01,Michael Cammalleri,2010,NHL,MTL,MTL,Montreal Canadiens,C,24.491398590979216,24,0
-campama01,Matt Campanale,2010,NHL,NYI,NYI,New York Islanders,D,13.437674606988292,13,1
-cluttca01,Cal Clutterbuck,2010,NHL,MIN,MIN,Minnesota Wild,R,51.773229159881154,52,0
-coburbr01,Braydon Coburn,2010,NHL,PHI,PHI,Philadelphia Flyers,D,58.705928570982884,59,0
-coglian01,Andrew Cogliano,2010,NHL,EDM,EDM,Edmonton Oilers,C,23.382880515897636,23,0
-cohenco01,Colby Cohen,2010,NHL,COL,COL,Colorado Avalanche,D,14.013545545001273,14,1
-colaica01,Carlo Colaiacovo,2010,NHL,STL,STL,St. Louis Blues,D,41.41928855382499,41,0
-colbojo01,Joe Colborne,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,14.715151998797856,15,1
-coleer01,Erik Cole,2010,NHL,CAR,CAR,Carolina Hurricanes,L,43.53775397511857,44,0
-coleia01,Ian Cole,2010,NHL,STL,STL,St. Louis Blues,D,14.013545545001273,14,1
-collije01,Jeremy Colliton,2010,NHL,NYI,NYI,New York Islanders,C,13.42032699076521,13,0
-collise01,Sean Collins,2010,NHL,WAS,WAS,Washington Capitals,D,18.616085137684696,19,0
-comeabl01,Blake Comeau,2010,NHL,NYI,NYI,New York Islanders,R,38.52449384381804,39,0
-commomi01,Mike Commodore,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,68.39121044382873,68,0
-comrimi01,Mike Comrie,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,37.56052406822143,38,0
-condrer01,Erik Condra,2010,NHL,OTT,OTT,Ottawa Senators,R,13.642631158295648,14,1
-carteje01,Jeff Carter,2010,NHL,PHI,PHI,Philadelphia Flyers,C,47.63079110345046,48,0
-cartery01,Ryan Carter,2010,NHL,AND,ANA,Anaheim Ducks,C,39.769778709998214,40,0
-connoti01,Tim Connolly,2010,NHL,BUF,BUF,Buffalo Sabres,C,24.828587987346438,25,0
-conrocr01,Craig Conroy,2010,NHL,CAL,CAL,Calgary Flames,C,29.563995046930142,30,0
-cookema01,Matt Cooke,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,80.72218606841028,81,0
-cormipa01,Patrice Cormier,2010,NHL,ATL,WPG,Atlanta Thrashers,C,14.715151998797856,15,1
-correma01,Matthew Corrente,2010,NHL,NJD,NJD,New Jersey Devils,D,46.62222533876333,47,0
-corvojo01,Joe Corvo,2010,NHL,CAR,CAR,Carolina Hurricanes,D,20.200328710160196,20,0
-coutulo01,Logan Couture,2010,NHL,SJS,SJS,San Jose Sharks,C,18.316417312067713,18,0
-crabbjo01,Joey Crabb,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,18.846406532091216,19,0
-crackad01,Adam Cracknell,2010,NHL,STL,STL,St. Louis Blues,R,13.787003278111317,14,1
-craigry01,Ryan Craig,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,30.91805904813733,31,0
-crawfco01,Corey Crawford,2010,NHL,CHI,CHI,Chicago Blackhawks,G,1.5456489135810931,2,0
-crombbj01,B.J. Crombeen,2010,NHL,STL,STL,St. Louis Blues,R,121.70899717011739,122,0
-crosbsi01,Sidney Crosby,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,64.45434100224311,64,0
-cullema01,Matt Cullen,2010,NHL,MIN,MIN,Minnesota Wild,C,29.537867869879374,30,0
-clitsgr01,Grant Clitsome,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,18.7353876385494,19,0
-clowery01,Ryane Clowe,2010,NHL,SJS,SJS,San Jose Sharks,L,83.8593040124073,84,0
-cumisky01,Kyle Cumiskey,2010,NHL,COL,COL,Colorado Avalanche,D,22.621261370168963,23,0
-dacosst01,Stephane Da Costa,2010,NHL,OTT,OTT,Ottawa Senators,R,14.013545545001273,14,1
-dadonev01,Evgeny Dadonov,2010,NHL,FLO,FLO,Florida Panthers,R,17.517723112089307,18,0
-dagosma01,Matt D'Agostini,2010,NHL,STL,STL,St. Louis Blues,R,21.984609927892407,22,0
-daleytr01,Trevor Daley,2010,NHL,DAL,DAL,Dallas Stars,D,45.49117289935338,45,0
-dalpeza01,Zac Dalpe,2010,NHL,CAR,CAR,Carolina Hurricanes,C,14.013545545001273,14,1
-darchma01,Mathieu Darche,2010,NHL,MTL,MTL,Montreal Canadiens,L,15.60487079004355,16,0
-datsypa01,Pavel Datsyuk,2010,NHL,DET,DET,Detroit Red Wings,C,21.21423888281042,21,0
-dawesni01,Nigel Dawes,2010,NHL,ATL,WPG,Atlanta Thrashers,L,21.27152637302863,21,0
-dekanma01,Mark Dekanich,2010,NHL,NAS,NAS,Nashville Predators,G,13.642631158295648,14,1
-dellast01,Stefan Della Rovere,2010,NHL,STL,STL,St. Louis Blues,L,14.715151998797856,15,1
-delzomi01,Michael Del Zotto,2010,NHL,NYR,NYR,New York Rangers,D,35.72434987463359,36,0
-demerja02,Jason Demers,2010,NHL,SJS,SJS,San Jose Sharks,D,26.381150453872106,26,0
-desbigu01,Guillaume Desbiens,2010,NHL,VAN,VAN,Vancouver Canucks,D,21.367514390691298,21,0
-conklty01,Ty Conklin,2010,NHL,STL,STL,St. Louis Blues,G,5.4784569092836435,5,0
-connech01,Chris Conner,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,15.60096996312727,16,0
-desjaan01,Andrew Desjardins,2010,NHL,SJS,SJS,San Jose Sharks,C,13.642631158295648,14,1
-desjace01,Cedrick Desjardins,2010,NHL,TBL,TBL,Tampa Bay Lightning,G,13.787003278111317,14,1
-dibenju01,Justin DiBenedetto,2010,NHL,NYI,NYI,New York Islanders,L,13.437674606988292,13,1
-dipieri01,Rick DiPietro,2010,NHL,NYI,NYI,New York Islanders,G,9.071624295179312,9,0
-doansh01,Shane Doan,2010,NHL,PHO,PHO,Phoenix Coyotes,R,44.56113358283785,45,0
-doornja01,Jamie Doornbosch,2010,NHL,NYI,NYI,New York Islanders,D,14.715151998797856,15,1
-dorsede01,Derek Dorsett,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,112.0784457973757,112,0
-doughdr01,Drew Doughty,2010,NHL,LAK,LAK,Los Angeles Kings,D,52.15010136673572,52,0
-dowelja01,Jacob Dowell,2010,NHL,CHI,CHI,Chicago Blackhawks,C,28.271375941985962,28,0
-downist01,Steve Downie,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,157.1096251175225,157,0
-drapekr01,Kris Draper,2010,NHL,DET,DET,Detroit Red Wings,C,34.33155922370498,34,0
-drazeni01,Nicholas Drazenovic,2010,NHL,STL,STL,St. Louis Blues,C,13.581476712599544,14,1
-drewida01,Davis Drewiske,2010,NHL,LAK,LAK,Los Angeles Kings,D,21.19960370396603,21,0
-drurych01,Chris Drury,2010,NHL,NYR,NYR,New York Rangers,C,29.527908015328848,30,0
-dubinbr01,Brandon Dubinsky,2010,NHL,NYR,NYR,New York Rangers,C,68.94728969331699,69,0
-cullija01,Jassen Cullimore,2010,NHL,CHI,CHI,Chicago Blackhawks,D,28.112721643246033,28,0
-emmerco01,Cory Emmerton,2010,NHL,DET,DET,Detroit Red Wings,C,13.437674606988292,13,1
-dubnyde01,Devan Dubnyk,2010,NHL,EDM,EDM,Edmonton Oilers,G,1.835662294229675,2,0
-duchema01,Matt Duchene,2010,NHL,COL,COL,Colorado Avalanche,C,22.7968601805272,23,0
-ducomi01,Mike Duco,2010,NHL,FLO,FLO,Florida Panthers,L,82.2973309476476,82,0
-dumonjp01,J.P. Dumont,2010,NHL,NAS,NAS,Nashville Predators,R,24.887076732324577,25,0
-duponbr01,Brodie Dupont,2010,NHL,NYR,NYR,New York Rangers,C,13.581476712599544,14,1
-dupuipa01,Pascal Dupuis,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,22.14936240955006,22,0
-dupuiph01,Philippe Dupuis,2010,NHL,COL,COL,Colorado Avalanche,C,19.180780763812933,19,0
-dvorara01,Radek Dvorak,2010,NHL,FLO,FLO,Florida Panthers,R,23.898918082121256,24,0
-dwyerpa01,Patrick Dwyer,2010,NHL,CAR,CAR,Carolina Hurricanes,R,15.631071684253078,16,0
-eagerbe01,Ben Eager,2010,NHL,ATL,WPG,Atlanta Thrashers,L,119.93842875581608,120,0
-earlro01,Robbie Earl,2010,NHL,MIN,MIN,Minnesota Wild,L,15.523816130966047,16,0
-eatonma01,Mark Eaton,2010,NHL,NYI,NYI,New York Islanders,D,23.91506013036842,24,0
-eavespa01,Patrick Eaves,2010,NHL,DET,DET,Detroit Red Wings,R,22.61163647343616,23,0
-ebbetan01,Andrew Ebbett,2010,NHL,PHO,PHO,Phoenix Coyotes,C,16.9297537971091,17,0
-deshada01,David Desharnais,2010,NHL,MTL,MTL,Montreal Canadiens,C,15.782603461442271,16,0
-ellisma02,Matt Ellis,2010,NHL,BUF,BUF,Buffalo Sabres,L,17.697500925159044,18,0
-winnida01,Daniel Winnik,2010,NHL,COL,COL,Colorado Avalanche,C,27.82145513544755,28,0
-wishaty01,Ty Wishart,2010,NHL,NYI,NYI,New York Islanders,D,14.822541464508486,15,0
-wisnija01,James Wisniewski,2010,NHL,NYI,NYI,New York Islanders,D,62.860354732182735,63,0
-wellwer01,Eric Wellwood,2010,NHL,PHI,PHI,Philadelphia Flyers,L,14.715151998797856,15,1
-wellwky01,Kyle Wellwood,2010,NHL,SJS,SJS,San Jose Sharks,C,16.112440912023438,16,0
-westgke01,Kevin Westgarth,2010,NHL,LAK,LAK,Los Angeles Kings,R,16.881130955966764,17,0
-wheelbl01,Blake Wheeler,2010,NHL,BOS,BOS,Boston Bruins,R,46.8370986247567,47,0
-whiteco01,Colin White,2010,NHL,NJD,NJD,New Jersey Devils,D,39.152071358803624,39,0
-whiteia01,Ian White,2010,NHL,CAL,CAL,Calgary Flames,D,45.02475310403354,45,0
-whitery01,Ryan White,2010,NHL,MTL,MTL,Montreal Canadiens,R,24.427504006478348,24,0
-whiteto02,Todd White,2010,NHL,NYR,NYR,New York Rangers,C,24.480579855025233,24,0
-whitnra01,Ray Whitney,2010,NHL,PHO,PHO,Phoenix Coyotes,L,24.818137350243223,25,0
-whitnry01,Ryan Whitney,2010,NHL,EDM,EDM,Edmonton Oilers,D,54.58350107782151,55,0
-emeryra01,Ray Emery,2010,NHL,AND,ANA,Anaheim Ducks,G,7.254410113657799,7,0
-emingst01,Steve Eminger,2010,NHL,NYR,NYR,New York Rangers,D,29.368960719098304,29,0
-falkju01,Justin Falk,2010,NHL,MIN,MIN,Minnesota Wild,D,18.688306081252723,19,0
-faynema01,Mark Fayne,2010,NHL,NJD,NJD,New Jersey Devils,D,13.581476712599544,14,1
-fedotru01,Ruslan Fedotenko,2010,NHL,NYR,NYR,New York Rangers,L,37.5958717804344,38,0
-fehrer01,Eric Fehr,2010,NHL,WAS,WAS,Washington Capitals,R,23.50152535673602,24,0
-ferenan01,Andrew Ference,2010,NHL,BOS,BOS,Boston Bruins,D,28.929110059336903,29,0
-ferribe01,Benn Ferriero,2010,NHL,SJS,SJS,San Jose Sharks,C,18.2750559766161,18,0
-eberljo01,Jordan Eberle,2010,NHL,EDM,EDM,Edmonton Oilers,C,14.715151998797856,15,1
-eckfoty01,Tyler Eckford,2010,NHL,NJD,NJD,New Jersey Devils,D,30.43500627224736,30,0
-edleral01,Alexander Edler,2010,NHL,VAN,VAN,Vancouver Canucks,D,44.76559129933414,45,0
-ehrhoch01,Christian Ehrhoff,2010,NHL,VAN,VAN,Vancouver Canucks,D,46.77683439405407,47,0
-ekmanol01,Oliver Ekman-Larsson,2010,NHL,PHO,PHO,Phoenix Coyotes,D,16.86501327336625,17,1
-eliaspa01,Patrik Elias,2010,NHL,NJD,NJD,New Jersey Devils,L,33.181543203347886,33,0
-ellerke01,Keaton Ellerby,2010,NHL,FLO,FLO,Florida Panthers,D,17.982204003033875,18,0
-ellerla01,Lars Eller,2010,NHL,MTL,MTL,Montreal Canadiens,C,20.251480116183483,20,0
-elliobr01,Brian Elliott,2010,NHL,OTT,OTT,Ottawa Senators,G,2.274542814059438,2,0
-ellisda01,Dan Ellis,2010,NHL,TBL,TBL,Tampa Bay Lightning,G,2.295860516986884,2,0
-foligni01,Nick Foligno,2010,NHL,OTT,OTT,Ottawa Senators,L,49.585307453687136,50,0
-footead01,Adam Foote,2010,NHL,COL,COL,Colorado Avalanche,D,53.06092287959239,53,0
-forsbpe01,Peter Forsberg,2010,NHL,COL,COL,Colorado Avalanche,C,24.345263318048815,24,0
-fosteku01,Kurtis Foster,2010,NHL,EDM,EDM,Edmonton Oilers,D,39.8387936551109,40,0
-fowleca01,Cam Fowler,2010,NHL,AND,ANA,Anaheim Ducks,D,16.86501327336625,17,1
-fransco01,Cody Franson,2010,NHL,NAS,NAS,Nashville Predators,D,21.4927469521466,21,0
-engelde01,Deryk Engelland,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,36.641555638865405,37,0
-engqvan01,Andreas Engqvist,2010,NHL,MTL,MTL,Montreal Canadiens,C,13.581476712599544,14,1
-ennisty01,Tyler Ennis,2010,NHL,BUF,BUF,Buffalo Sabres,C,23.00921405141839,23,0
-enrotjh01,Jhonas Enroth,2010,NHL,BUF,BUF,Buffalo Sabres,G,1.6695558896763307,2,0
-enstrto01,Tobias Enstrom,2010,NHL,ATL,WPG,Atlanta Thrashers,D,36.32621356181572,36,0
-eratma01,Martin Erat,2010,NHL,NAS,NAS,Nashville Predators,L,43.113859121964985,43,0
-ericsjo01,Jonathan Ericsson,2010,NHL,DET,DET,Detroit Red Wings,D,38.38199812787948,38,0
-erikslo01,Loui Eriksson,2010,NHL,DAL,DAL,Dallas Stars,L,23.844763381441247,24,0
-erskijo01,John Erskine,2010,NHL,WAS,WAS,Washington Capitals,D,67.91459597174419,68,0
-faheybr01,Brian Fahey,2010,NHL,WAS,WAS,Washington Capitals,D,13.692520032064827,14,1
-gagnesa01,Sam Gagner,2010,NHL,EDM,EDM,Edmonton Oilers,C,37.8805899669154,38,0
-gagnesi01,Simon Gagne,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,30.87357075465966,31,0
-gagnoaa01,Aaron Gagnon,2010,NHL,DAL,DAL,Dallas Stars,C,16.33665177612171,16,0
-galiatj01,T.J. Galiardi,2010,NHL,COL,COL,Colorado Avalanche,L,26.075729900412497,26,0
-garonma01,Mathieu Garon,2010,NHL,CBS,CBS,Columbus Blue Jackets,G,4.443522410012988,4,0
-garrija01,Jason Garrison,2010,NHL,FLO,FLO,Florida Panthers,D,22.697958540598243,23,0
-gauncca01,Cameron Gaunce,2010,NHL,COL,COL,Colorado Avalanche,D,14.715151998797856,15,1
-gaustpa01,Paul Gaustad,2010,NHL,BUF,BUF,Buffalo Sabres,C,74.41597446094974,74,0
-festebr01,Brett Festerling,2010,NHL,AND,ANA,Anaheim Ducks,D,21.434139248531288,21,0
-fiddlve01,Vern Fiddler,2010,NHL,PHO,PHO,Phoenix Coyotes,C,36.54405466581029,37,0
-filatni01,Nikita Filatov,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,20.098792552401946,20,0
-filppva01,Valtteri Filppula,2010,NHL,DET,DET,Detroit Red Wings,C,29.188264741807625,29,0
-fishemi01,Mike Fisher,2010,NHL,OTT,OTT,Ottawa Senators,C,54.8039326236586,55,0
-fistrma01,Mark Fistric,2010,NHL,DAL,DAL,Dallas Stars,D,56.67814809947198,57,0
-fleisto01,Tomas Fleischmann,2010,NHL,WAS,WAS,Washington Capitals,L,22.827448885709583,23,0
-fleurma01,Marc-Andre Fleury,2010,NHL,PIT,PIT,Pittsburgh Penguins,G,6.8807490508239155,7,0
-gillha01,Hal Gill,2010,NHL,MTL,MTL,Montreal Canadiens,D,51.05632056201855,51,0
-gillico01,Colton Gillies,2010,NHL,MIN,MIN,Minnesota Wild,C,14.613423105408152,15,0
-gillitr01,Trevor Gillies,2010,NHL,NYI,NYI,New York Islanders,L,70.41255059567447,70,0
-gilroma01,Matt Gilroy,2010,NHL,NYR,NYR,New York Rangers,D,23.87696328437104,24,0
-giontbr01,Brian Gionta,2010,NHL,MTL,MTL,Montreal Canadiens,R,27.549930020519096,28,0
-giontst01,Stephen Gionta,2010,NHL,NJD,NJD,New Jersey Devils,R,13.725577276677686,14,1
-giordma01,Mark Giordano,2010,NHL,CAL,CAL,Calgary Flames,D,62.15276171357303,62,0
-girarda01,Dan Girardi,2010,NHL,NYR,NYR,New York Rangers,D,40.05590676597105,40,0
-giroual01,Alexandre Giroux,2010,NHL,EDM,EDM,Edmonton Oilers,C,18.463733599903108,18,0
-franzjo01,Johan Franzen,2010,NHL,DET,DET,Detroit Red Wings,C,32.9782553404812,33,0
-fraseco01,Colin Fraser,2010,NHL,EDM,EDM,Edmonton Oilers,C,42.186867611237155,42,0
-frasema01,Mark Fraser,2010,NHL,NJD,NJD,New Jersey Devils,D,41.27251392142737,41,0
-frattma01,Matt Frattin,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,13.437674606988292,13,1
-frolimi01,Michael Frolik,2010,NHL,FLO,FLO,Florida Panthers,C,41.897328579926395,42,0
-froloal01,Alexander Frolov,2010,NHL,NYR,NYR,New York Rangers,L,24.877740865106436,25,0
-gaborma01,Marian Gaborik,2010,NHL,NYR,NYR,New York Rangers,R,37.39352000805261,37,0
-goligal01,Alex Goligoski,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,23.600976596286056,24,0
-gomezsc01,Scott Gomez,2010,NHL,MTL,MTL,Montreal Canadiens,C,44.97512592217094,45,0
-gonchse01,Sergei Gonchar,2010,NHL,OTT,OTT,Ottawa Senators,D,43.49237727037464,43,0
-gordoan01,Andrew Gordon,2010,NHL,WAS,WAS,Washington Capitals,R,16.00841613618462,16,0
-gordobo01,Boyd Gordon,2010,NHL,WAS,WAS,Washington Capitals,R,17.43744734794318,17,0
-gorgejo01,Josh Gorges,2010,NHL,MTL,MTL,Montreal Canadiens,D,37.35962131423286,37,0
-grabnmi01,Michael Grabner,2010,NHL,NYI,NYI,New York Islanders,R,21.102393873595712,21,0
-grabomi01,Mikhail Grabovski,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,35.63631906178311,36,0
-grachev01,Evgeny Grachev,2010,NHL,NYR,NYR,New York Rangers,C,14.715151998797856,15,1
-geoffbl01,Blake Geoffrion,2010,NHL,NAS,NAS,Nashville Predators,L,13.437674606988292,13,1
-gerbema01,Martin Gerber,2010,NHL,EDM,EDM,Edmonton Oilers,G,5.12439062199668,5,0
-gerbena01,Nathan Gerbe,2010,NHL,BUF,BUF,Buffalo Sabres,C,20.705987670351437,21,0
-gervabr01,Bruno Gervais,2010,NHL,NYI,NYI,New York Islanders,D,28.285409434416014,28,0
-getzlry01,Ryan Getzlaf,2010,NHL,AND,ANA,Anaheim Ducks,C,76.89507698763846,77,0
-gigueje01,Jean-Sebastien Giguere,2010,NHL,TOR,TOR,Toronto Maple Leafs,G,4.863051007197675,5,0
-gilbeto01,Tom Gilbert,2010,NHL,EDM,EDM,Edmonton Oilers,D,21.011260683222144,21,0
-griermi01,Mike Grier,2010,NHL,BUF,BUF,Buffalo Sabres,R,20.430575639260674,20,0
-grossni01,Niklas Grossman,2010,NHL,DAL,DAL,Dallas Stars,D,32.13162206096849,32,0
-guenina01,Nate Guenin,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,17.56533011557022,18,0
-gunnaca01,Carl Gunnarsson,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,18.24723512513362,18,0
-gustaer01,Erik Gustafsson,2010,NHL,PHI,PHI,Philadelphia Flyers,D,13.437674606988292,13,1
-gustajo01,Jonas Gustavsson,2010,NHL,TOR,TOR,Toronto Maple Leafs,G,2.7800133970362686,3,0
-hagmani01,Niklas Hagman,2010,NHL,CAL,CAL,Calgary Flames,L,22.99850225807045,23,0
-hainsro01,Ron Hainsey,2010,NHL,ATL,WPG,Atlanta Thrashers,D,33.681589340078524,34,0
-halakja01,Jaroslav Halak,2010,NHL,STL,STL,St. Louis Blues,G,2.22803050857427,2,0
-haleda01,David Hale,2010,NHL,OTT,OTT,Ottawa Senators,D,32.009951462933174,32,0
-giroucl01,Claude Giroux,2010,NHL,PHI,PHI,Philadelphia Flyers,R,24.07166587900856,24,0
-glassta01,Tanner Glass,2010,NHL,VAN,VAN,Vancouver Canucks,L,83.04220990355934,83,0
-gleasti01,Tim Gleason,2010,NHL,CAR,CAR,Carolina Hurricanes,D,63.10235053657619,63,0
-glenccu01,Curtis Glencross,2010,NHL,CAL,CAL,Calgary Flames,L,47.583318425664366,48,0
-gocma01,Marcel Goc,2010,NHL,NAS,NAS,Nashville Predators,C,18.265465230341523,18,0
-godarer01,Eric Godard,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,101.64868235673195,102,0
-hamhuda01,Dan Hamhuis,2010,NHL,VAN,VAN,Vancouver Canucks,D,49.96182815991158,50,0
-hamilza01,Zach Hamill,2010,NHL,BOS,BOS,Boston Bruins,C,17.911677387036665,18,0
-hamontr01,Travis Hamonic,2010,NHL,NYI,NYI,New York Islanders,D,14.715151998797856,15,1
-hamrlro01,Roman Hamrlik,2010,NHL,MTL,MTL,Montreal Canadiens,D,48.9433733726881,49,0
-handzmi01,Michal Handzus,2010,NHL,LAK,LAK,Los Angeles Kings,C,33.382651323833706,33,0
-hannasc01,Scott Hannan,2010,NHL,COL,COL,Colorado Avalanche,D,34.227671366885296,34,0
-hanseja01,Jannik Hansen,2010,NHL,VAN,VAN,Vancouver Canucks,L,22.22171181539251,22,0
-hansoch01,Christian Hanson,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,21.951876478009623,22,0
-hanzama01,Martin Hanzal,2010,NHL,PHO,PHO,Phoenix Coyotes,C,62.832968547471935,63,0
-harjujo01,Johan Harju,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,13.642631158295648,14,1
-gragnma01,Marc-Andre Gragnani,2010,NHL,BUF,BUF,Buffalo Sabres,L,24.7532169664852,25,0
-greenan01,Andy Greene,2010,NHL,NJD,NJD,New Jersey Devils,D,20.761409742213072,21,0
-greenco01,Colin Greening,2010,NHL,OTT,OTT,Ottawa Senators,C,13.642631158295648,14,1
-greenjo01,Josh Green,2010,NHL,AND,ANA,Anaheim Ducks,L,13.851009357629195,14,0
-greenma01,Matt Greene,2010,NHL,LAK,LAK,Los Angeles Kings,D,76.16986446108503,76,0
-greenmi03,Mike Green,2010,NHL,WAS,WAS,Washington Capitals,D,55.94952015554278,56,0
-heatlda01,Dany Heatley,2010,NHL,SJS,SJS,San Jose Sharks,R,55.83558663273743,56,0
-hechtjo01,Jochen Hecht,2010,NHL,BUF,BUF,Buffalo Sabres,C,32.02451867466958,32,0
-hedbejo01,Johan Hedberg,2010,NHL,NJD,NJD,New Jersey Devils,G,7.340524482756409,7,0
-hedmavi01,Victor Hedman,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,76.5295853571859,77,0
-hejdaja01,Jan Hejda,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,36.60810411986201,37,0
-hejdumi01,Milan Hejduk,2010,NHL,COL,COL,Colorado Avalanche,R,19.00907701885943,19,0
-helmda01,Darren Helm,2010,NHL,DET,DET,Detroit Red Wings,C,20.730123170523473,21,0
-hemskal01,Ales Hemsky,2010,NHL,EDM,EDM,Edmonton Oilers,R,22.192492258311777,22,0
-hendrjo02,Jordan Hendry,2010,NHL,CHI,CHI,Chicago Blackhawks,D,19.03773243138929,19,0
-hendrma01,Matt Hendricks,2010,NHL,WAS,WAS,Washington Capitals,C,63.0238423473379,63,0
-henriad01,Adam Henrique,2010,NHL,NJD,NJD,New Jersey Devils,C,14.715151998797856,15,1
-haleymi01,Michael Haley,2010,NHL,NYI,NYI,New York Islanders,C,65.24147303001224,65,0
-halisma01,Matt Halischuk,2010,NHL,NAS,NAS,Nashville Predators,R,16.622934335899682,17,0
-hallad01,Adam Hall,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,14.551328190489505,15,0
-hallta02,Taylor Hall,2010,NHL,EDM,EDM,Edmonton Oilers,L,16.86501327336625,17,1
-halpeje01,Jeff Halpern,2010,NHL,MTL,MTL,Montreal Canadiens,C,40.25654808967414,40,0
-hjalmni01,Niklas Hjalmarsson,2010,NHL,CHI,CHI,Chicago Blackhawks,D,22.45132919250406,22,0
-hnidysh01,Shane Hnidy,2010,NHL,BOS,BOS,Boston Bruins,D,55.95163820161727,56,0
-hodgsco01,Cody Hodgson,2010,NHL,VAN,VAN,Vancouver Canucks,C,14.715151998797856,15,1
-holdeni01,Nick Holden,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,13.581476712599544,14,1
-hollwry01,Ryan Hollweg,2010,NHL,PHO,PHO,Phoenix Coyotes,C,53.79561017866012,54,0
-holmsbe01,Ben Holmstrom,2010,NHL,PHI,PHI,Philadelphia Flyers,C,13.581476712599544,14,1
-holmsto01,Tomas Holmstrom,2010,NHL,DET,DET,Detroit Red Wings,L,45.607589453554894,46,0
-holosjo01,Jonas Holos,2010,NHL,COL,COL,Colorado Avalanche,D,13.581476712599544,14,1
-holtbbr01,Braden Holtby,2010,NHL,WAS,WAS,Washington Capitals,G,14.013545545001273,14,1
-holzeko01,Korbinian Holzer,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,13.437674606988292,13,1
-horcosh01,Shawn Horcoff,2010,NHL,EDM,EDM,Edmonton Oilers,C,38.23852443301409,38,0
-harrija01,Jay Harrison,2010,NHL,CAR,CAR,Carolina Hurricanes,D,52.90185324993172,53,0
-harrope01,Peter Harrold,2010,NHL,LAK,LAK,Los Angeles Kings,D,17.63076521193641,18,0
-hartite01,Teemu Hartikainen,2010,NHL,EDM,EDM,Edmonton Oilers,L,14.715151998797856,15,1
-hartnsc01,Scott Hartnell,2010,NHL,PHI,PHI,Philadelphia Flyers,R,124.74801708257887,125,0
-havlama01,Martin Havlat,2010,NHL,MIN,MIN,Minnesota Wild,L,31.77198258794171,32,0
-hossama01,Marian Hossa,2010,NHL,CHI,CHI,Chicago Blackhawks,R,30.51826849812863,31,0
-howarji01,Jimmy Howard,2010,NHL,DET,DET,Detroit Red Wings,G,2.5631013408794017,3,0
-hudleji01,Jiri Hudler,2010,NHL,DET,DET,Detroit Red Wings,C,14.427260662049152,14,0
-huntetr01,Trent Hunter,2010,NHL,NYI,NYI,New York Islanders,R,26.349203017214144,26,0
-hunwima01,Matt Hunwick,2010,NHL,BOS,BOS,Boston Bruins,D,24.203485271624555,24,0
-huselkr01,Kristian Huselius,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,33.60534192266761,34,0
-huskike01,Kent Huskins,2010,NHL,SJS,SJS,San Jose Sharks,D,40.970448295322775,41,0
-hutchan01,Andrew Hutchinson,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,15.363308652408493,15,0
-iginlja01,Jarome Iginla,2010,NHL,CAL,CAL,Calgary Flames,R,47.48703940697776,47,0
-ivanara01,Raitis Ivanans,2010,NHL,CAL,CAL,Calgary Flames,L,98.93654379678182,99,0
-jackmba01,Barret Jackman,2010,NHL,STL,STL,St. Louis Blues,D,78.60958689488233,79,0
-jackmti01,Tim Jackman,2010,NHL,CAL,CAL,Calgary Flames,R,91.69715134630924,92,0
-hensitj01,T.J. Hensick,2010,NHL,STL,STL,St. Louis Blues,C,15.431878363830917,15,0
-higgich01,Chris Higgins,2010,NHL,FLO,FLO,Florida Panthers,C,22.892300878007518,23,0
-hilleja01,Jack Hillen,2010,NHL,NYI,NYI,New York Islanders,D,41.215285487983714,41,0
-hillejo01,Jonas Hiller,2010,NHL,AND,ANA,Anaheim Ducks,G,2.2172621919966495,2,0
-janssca01,Cam Janssen,2010,NHL,STL,STL,St. Louis Blues,R,113.84767729783405,114,0
-jeffrdu01,Dustin Jeffrey,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,16.659047825450067,17,0
-jessihu01,Hugh Jessiman,2010,NHL,FLO,FLO,Florida Panthers,R,13.814982696128675,14,1
-joensje01,Jesse Joensuu,2010,NHL,NYI,NYI,New York Islanders,R,18.112864056934544,18,0
-johanma03,Marcus Johansson,2010,NHL,WAS,WAS,Washington Capitals,C,14.715151998797856,15,1
-johnsbr02,Brent Johnson,2010,NHL,PIT,PIT,Pittsburgh Penguins,G,2.776049612684778,3,0
-johnsch02,Chad Johnson,2010,NHL,NYR,NYR,New York Rangers,G,1.5592542246238486,2,0
-johnser01,Erik Johnson,2010,NHL,STL,STL,St. Louis Blues,D,57.26712294249903,57,0
-johnsja02,Jack Johnson,2010,NHL,LAK,LAK,Los Angeles Kings,D,52.667423870403866,53,0
-johnsni01,Nick Johnson,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,17.718536033543003,18,0
-johnsry01,Ryan Johnson,2010,NHL,CHI,CHI,Chicago Blackhawks,C,17.077887521043003,17,0
-jokinju01,Jussi Jokinen,2010,NHL,CAR,CAR,Carolina Hurricanes,L,29.445600190109218,29,0
-jokinol01,Olli Jokinen,2010,NHL,CAL,CAL,Calgary Flames,C,60.451470089793496,60,0
-hordida01,Darcy Hordichuk,2010,NHL,FLO,FLO,Florida Panthers,L,100.18969162101102,100,0
-hornqpa01,Patric Hornqvist,2010,NHL,NAS,NAS,Nashville Predators,R,40.97186891233455,41,0
-hortona01,Nathan Horton,2010,NHL,BOS,BOS,Boston Bruins,C,52.489982015424914,52,0
-jonesbl01,Blair Jones,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,14.973613786928974,15,0
-jonesda01,David Jones,2010,NHL,COL,COL,Colorado Avalanche,R,15.423587163270247,15,0
-jonesra01,Randy Jones,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,31.253273635955242,31,0
-jonesry01,Ryan Jones,2010,NHL,EDM,EDM,Edmonton Oilers,L,21.952683971470968,22,0
-josefja01,Jacob Josefson,2010,NHL,NJD,NJD,New Jersey Devils,C,16.86501327336625,17,1
-joslide01,Derek Joslin,2010,NHL,SJS,SJS,San Jose Sharks,D,19.713657244793495,20,0
-jovaned01,Ed Jovanovski,2010,NHL,PHO,PHO,Phoenix Coyotes,D,63.79217762012507,64,0
-jurcimi01,Milan Jurcina,2010,NHL,NYI,NYI,New York Islanders,D,39.71052023332868,40,0
-kaberto01,Tomas Kaberle,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,22.581168030522853,23,0
-kadrina01,Nazem Kadri,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,17.921200497275564,18,0
-kaletpa01,Patrick Kaleta,2010,NHL,BUF,BUF,Buffalo Sabres,R,89.38089564507708,89,0
-kampfst01,Steven Kampfer,2010,NHL,BOS,BOS,Boston Bruins,D,13.437674606988292,13,1
-kaneev01,Evander Kane,2010,NHL,ATL,WPG,Atlanta Thrashers,C,64.60081594490262,65,0
-kanepa01,Patrick Kane,2010,NHL,CHI,CHI,Chicago Blackhawks,R,35.34126657018321,35,0
-jacquje01,Jean-Francois Jacques,2010,NHL,EDM,EDM,Edmonton Oilers,L,59.08997653286865,59,0
-janikdo01,Doug Janik,2010,NHL,DET,DET,Detroit Red Wings,D,37.54635654941655,38,0
-kopecto01,Tomas Kopecky,2010,NHL,CHI,CHI,Chicago Blackhawks,R,32.506198841934605,33,0
-karlser01,Erik Karlsson,2010,NHL,OTT,OTT,Ottawa Senators,D,26.514738231671934,27,0
-karlshe01,Henrik Karlsson,2010,NHL,CAL,CAL,Calgary Flames,G,13.725577276677686,14,1
-kassima01,Matt Kassian,2010,NHL,MIN,MIN,Minnesota Wild,L,13.642631158295648,14,1
-katicma01,Mark Katic,2010,NHL,NYI,NYI,New York Islanders,D,14.013545545001273,14,1
-keithdu01,Duncan Keith,2010,NHL,CHI,CHI,Chicago Blackhawks,D,50.64800057532964,51,0
-kellych01,Chris Kelly,2010,NHL,OTT,OTT,Ottawa Senators,C,34.47656259496071,34,0
-kenneti01,Tim Kennedy,2010,NHL,FLO,FLO,Florida Panthers,L,44.36817051140365,44,0
-kennety01,Tyler Kennedy,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,28.23551717934343,28,0
-keslery01,Ryan Kesler,2010,NHL,VAN,VAN,Vancouver Canucks,C,71.59625718840756,72,0
-kesseph01,Phil Kessel,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,22.85086306975664,23,0
-khabini01,Nikolai Khabibulin,2010,NHL,EDM,EDM,Edmonton Oilers,G,5.346952017320006,5,0
-khudoan01,Anton Khudobin,2010,NHL,MIN,MIN,Minnesota Wild,G,1.5457000743389535,2,0
-kindlja01,Jakub Kindl,2010,NHL,DET,DET,Detroit Red Wings,D,18.08540802313734,18,0
-kingdj01,D.J. King,2010,NHL,WAS,WAS,Washington Capitals,L,54.53830819170046,55,0
-kingdw01,Dwight King,2010,NHL,LAK,LAK,Los Angeles Kings,L,14.013545545001273,14,1
-widemde01,Dennis Wideman,2010,NHL,FLO,FLO,Florida Panthers,D,45.30828922606284,45,0
-walkema01,Matt Walker,2010,NHL,PHI,PHI,Philadelphia Flyers,D,69.27075741876473,69,0
-wallati01,Tim Wallace,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,16.287608532323087,16,0
-wallini01,Niclas Wallin,2010,NHL,SJS,SJS,San Jose Sharks,D,39.62564092041433,40,0
-wandeto01,Tom Wandell,2010,NHL,DAL,DAL,Dallas Stars,C,19.300667483233727,19,0
-wardca01,Cam Ward,2010,NHL,CAR,CAR,Carolina Hurricanes,G,2.7229780457976283,3,0
-wardjo02,Joel Ward,2010,NHL,NAS,NAS,Nashville Predators,R,21.91696323591189,22,0
-wathifr01,Francis Wathier,2010,NHL,DAL,DAL,Dallas Stars,L,19.46934875435793,19,0
-weavemi01,Mike Weaver,2010,NHL,FLO,FLO,Florida Panthers,D,24.439480850507444,24,0
-webermi01,Mike Weber,2010,NHL,BUF,BUF,Buffalo Sabres,D,24.427713397643885,24,0
-webersh01,Shea Weber,2010,NHL,NAS,NAS,Nashville Predators,D,50.034483336209725,50,0
-weberya01,Yannick Weber,2010,NHL,MTL,MTL,Montreal Canadiens,D,21.23627010476597,21,0
-weighdo01,Doug Weight,2010,NHL,NYI,NYI,New York Islanders,C,29.38405017416663,29,0
-weiseda01,Dale Weise,2010,NHL,NYR,NYR,New York Rangers,R,13.437674606988292,13,1
-komismi01,Mike Komisarek,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,66.09336833311843,66,0
-konopze01,Zenon Konopka,2010,NHL,NYI,NYI,New York Islanders,C,136.42068064458778,136,0
-krugema01,Marcus Kruger,2010,NHL,CHI,CHI,Chicago Blackhawks,C,14.715151998797856,15,1
-kubafi01,Filip Kuba,2010,NHL,OTT,OTT,Ottawa Senators,D,27.98604753264304,28,0
-kubalto01,Tomas Kubalik,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,14.715151998797856,15,1
-kiprumi01,Miikka Kiprusoff,2010,NHL,CAL,CAL,Calgary Flames,G,6.050553912966638,6,0
-klaseli01,Linus Klasen,2010,NHL,NAS,NAS,Nashville Predators,L,13.642631158295648,14,1
-kleinke01,Kevin Klein,2010,NHL,NAS,NAS,Nashville Predators,D,23.0699149724118,23,0
-kleslro01,Rostislav Klesla,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,40.14339792976252,40,0
-klingca01,Carl Klingberg,2010,NHL,ATL,WPG,Atlanta Thrashers,L,16.86501327336625,17,1
-klinkro01,Rob Klinkhammer,2010,NHL,CHI,CHI,Chicago Blackhawks,L,13.642631158295648,14,1
-knublmi01,Mike Knuble,2010,NHL,WAS,WAS,Washington Capitals,R,47.64464936104167,48,0
-kobasch01,Chuck Kobasew,2010,NHL,MIN,MIN,Minnesota Wild,R,29.81533408959924,30,0
-kocida01,David Koci,2010,NHL,COL,COL,Colorado Avalanche,D,90.70625705388757,91,0
-koivumi01,Mikko Koivu,2010,NHL,MIN,MIN,Minnesota Wild,C,49.03265932741079,49,0
-koivusa01,Saku Koivu,2010,NHL,AND,ANA,Anaheim Ducks,C,43.771570193532206,44,0
-kolarch01,Chad Kolarik,2010,NHL,NYR,NYR,New York Rangers,R,16.38626080552582,16,0
-wickro01,Roman Wick,2010,NHL,OTT,OTT,Ottawa Senators,R,13.787003278111317,14,1
-laichbr01,Brooks Laich,2010,NHL,WAS,WAS,Washington Capitals,C,34.85129416765968,35,0
-lalimpa01,Patrick Lalime,2010,NHL,BUF,BUF,Buffalo Sabres,G,4.083050320478393,4,0
-langeja01,Jamie Langenbrunner,2010,NHL,NJD,NJD,New Jersey Devils,R,41.91229986699056,42,0
-langkda01,Daymond Langkow,2010,NHL,CAL,CAL,Calgary Flames,C,25.3399959076379,25,0
-lapiema01,Maxim Lapierre,2010,NHL,MTL,MTL,Montreal Canadiens,C,57.91345532037622,58,0
-kopitan01,Anze Kopitar,2010,NHL,LAK,LAK,Los Angeles Kings,C,22.14037901499018,22,0
-korpila01,Lauri Korpikoski,2010,NHL,PHO,PHO,Phoenix Coyotes,L,19.908364528605,20,0
-koskimi01,Mikko Koskinen,2010,NHL,NYI,NYI,New York Islanders,G,13.437674606988292,13,1
-kostian01,Andrei Kostitsyn,2010,NHL,MTL,MTL,Montreal Canadiens,L,34.19017912147431,34,0
-kostise01,Sergei Kostitsyn,2010,NHL,NAS,NAS,Nashville Predators,L,43.36446407936453,43,0
-kostoto01,Tom Kostopoulos,2010,NHL,CAR,CAR,Carolina Hurricanes,R,86.09681515140484,86,0
-kotalal01,Ales Kotalik,2010,NHL,CAL,CAL,Calgary Flames,R,45.14110722877311,45,0
-kovalal01,Alex Kovalev,2010,NHL,OTT,OTT,Ottawa Senators,R,51.15405416298681,51,0
-kovalil01,Ilya Kovalchuk,2010,NHL,NJD,NJD,New Jersey Devils,L,48.59519558478919,49,0
-krejcda01,David Krejci,2010,NHL,BOS,BOS,Boston Bruins,C,25.067572013130615,25,0
-kronwni01,Niklas Kronwall,2010,NHL,DET,DET,Detroit Red Wings,D,38.52026210824218,39,0
-leclapa01,Pascal Leclaire,2010,NHL,OTT,OTT,Ottawa Senators,G,2.279511868442535,2,0
-leddyni01,Nick Leddy,2010,NHL,CHI,CHI,Chicago Blackhawks,D,16.86501327336625,17,1
-leebr01,Brian Lee,2010,NHL,OTT,OTT,Ottawa Senators,D,19.971496898296024,20,0
-legwada01,David Legwand,2010,NHL,NAS,NAS,Nashville Predators,C,28.24010497430355,28,0
-lehnero01,Robin Lehner,2010,NHL,OTT,OTT,Ottawa Senators,G,16.86501327336625,17,1
-lehtoka01,Kari Lehtonen,2010,NHL,DAL,DAL,Dallas Stars,G,3.70166636888325,4,0
-leighmi01,Michael Leighton,2010,NHL,PHI,PHI,Philadelphia Flyers,G,1.7673851748399025,2,0
-leinovi01,Ville Leino,2010,NHL,PHI,PHI,Philadelphia Flyers,L,15.858891278344721,16,0
-kubinpa01,Pavel Kubina,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,66.40986909645603,66,0
-kuldaar01,Arturs Kulda,2010,NHL,ATL,WPG,Atlanta Thrashers,D,22.880361659260753,23,0
-kulemni01,Nikolai Kulemin,2010,NHL,TOR,TOR,Toronto Maple Leafs,L,19.839230796559573,20,0
-kulikdm01,Dmitry Kulikov,2010,NHL,FLO,FLO,Florida Panthers,D,33.75228443355379,34,0
-kunitch01,Chris Kunitz,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,52.01542268524176,52,0
-laakste01,Teemu Laakso,2010,NHL,NAS,NAS,Nashville Predators,D,18.788462744354753,19,0
-labarja01,Jason Labarbera,2010,NHL,PHO,PHO,Phoenix Coyotes,G,1.9081907893002847,2,0
-laddan01,Andrew Ladd,2010,NHL,ATL,WPG,Atlanta Thrashers,L,45.85247985302058,46,0
-lewistr01,Trevor Lewis,2010,NHL,LAK,LAK,Los Angeles Kings,C,16.02421654807983,16,0
-lidstni01,Nicklas Lidstrom,2010,NHL,DET,DET,Detroit Red Wings,D,27.859734035396162,28,0
-liffida01,David Liffiton,2010,NHL,COL,COL,Colorado Avalanche,D,47.38846402246671,47,0
-lilesjo01,John-Michael Liles,2010,NHL,COL,COL,Colorado Avalanche,D,25.315433859237274,25,0
-liljaan01,Andreas Lilja,2010,NHL,AND,ANA,Anaheim Ducks,D,31.381941602217807,31,0
-lindban01,Anders Lindback,2010,NHL,NAS,NAS,Nashville Predators,G,13.437674606988292,13,1
-littlbr01,Bryan Little,2010,NHL,ATL,WPG,Atlanta Thrashers,C,23.198115687865606,23,0
-lockeco01,Corey Locke,2010,NHL,OTT,OTT,Ottawa Senators,C,16.0476605405985,16,0
-larosch01,Chad LaRose,2010,NHL,CAR,CAR,Carolina Hurricanes,R,28.20245059273502,28,0
-larseph01,Philip Larsen,2010,NHL,DAL,DAL,Dallas Stars,D,19.63904760094188,20,0
-lashoma01,Matt Lashoff,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,32.16773148742734,32,0
-latengu01,Guillaume Latendresse,2010,NHL,MIN,MIN,Minnesota Wild,R,29.908045147140395,30,0
-lawsona01,Nathan Lawson,2010,NHL,NYI,NYI,New York Islanders,G,13.725577276677686,14,1
-leachja02,Jay Leach,2010,NHL,NJD,NJD,New Jersey Devils,D,27.91885151766431,28,0
-lebdabr01,Brett Lebda,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,31.981492987427345,32,0
-lecavvi01,Vincent Lecavalier,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,52.775276387329015,53,0
-lundqhe01,Henrik Lundqvist,2010,NHL,NYR,NYR,New York Rangers,G,2.731667330833829,3,0
-luongro01,Roberto Luongo,2010,NHL,VAN,VAN,Vancouver Canucks,G,3.0346835988680754,3,0
-lupuljo01,Joffrey Lupul,2010,NHL,AND,ANA,Anaheim Ducks,C,30.26285306937479,30,0
-lydmato01,Toni Lydman,2010,NHL,AND,ANA,Anaheim Ducks,D,39.79095070753688,40,0
-macarcl01,Clarke MacArthur,2010,NHL,TOR,TOR,Toronto Maple Leafs,L,45.32863949161483,45,0
-macdoan01,Andrew MacDonald,2010,NHL,NYI,NYI,New York Islanders,D,22.739994497785414,23,0
-macdojo01,Joey MacDonald,2010,NHL,DET,DET,Detroit Red Wings,G,2.6405553732125697,3,0
-machasp01,Spencer Machacek,2010,NHL,ATL,WPG,Atlanta Thrashers,R,13.508632736975137,14,0
-maciara01,Raymond Macias,2010,NHL,COL,COL,Colorado Avalanche,D,14.513337857273338,15,0
-lenevda01,David LeNeveu,2010,NHL,CBS,CBS,Columbus Blue Jackets,G,1.5940173233657882,2,0
-leopojo01,Jordan Leopold,2010,NHL,BUF,BUF,Buffalo Sabres,D,24.0965712059883,24,0
-lepissa01,Sami Lepisto,2010,NHL,PHO,PHO,Phoenix Coyotes,D,52.305065272046846,52,0
-lessafr01,Francis Lessard,2010,NHL,OTT,OTT,Ottawa Senators,D,48.48437851418398,48,0
-letankr01,Kris Letang,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,43.67393419966836,44,0
-letesma01,Mark Letestu,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,15.849922640428378,16,0
-letoupi01,Pierre-Luc Letourneau-Leblond,2010,NHL,NJD,NJD,New Jersey Devils,R,77.28781092906043,77,0
-mairad01,Adam Mair,2010,NHL,NJD,NJD,New Jersey Devils,C,67.02822069118473,67,0
-malhoma01,Manny Malhotra,2010,NHL,VAN,VAN,Vancouver Canucks,C,32.21265463487385,32,0
-malkiev01,Evgeni Malkin,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,83.18101073331765,83,0
-malonry01,Ryan Malone,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,72.29014367391508,72,0
-mancama01,Mark Mancari,2010,NHL,BUF,BUF,Buffalo Sabres,R,17.31048201843194,17,0
-mannipe01,Peter Mannino,2010,NHL,ATL,WPG,Atlanta Thrashers,G,1.4364837430115285,1,0
-marapa01,Paul Mara,2010,NHL,AND,ANA,Anaheim Ducks,D,53.21545735399569,53,0
-marchbr03,Brad Marchand,2010,NHL,BOS,BOS,Boston Bruins,C,27.277089423720117,27,0
-marchto01,Todd Marchant,2010,NHL,AND,ANA,Anaheim Ducks,C,32.41662104960014,32,0
-markoan01,Andrei Markov,2010,NHL,MTL,MTL,Montreal Canadiens,D,33.43523751769993,33,0
-loktian01,Andrei Loktionov,2010,NHL,LAK,LAK,Los Angeles Kings,C,17.921200497275564,18,0
-lombama01,Matthew Lombardi,2010,NHL,NAS,NAS,Nashville Predators,C,42.85316775117986,43,0
-lovejbe01,Ben Lovejoy,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,16.85701202643232,17,0
-lucicmi01,Milan Lucic,2010,NHL,BOS,BOS,Boston Bruins,L,83.63683621903411,84,0
-lukowbr01,Brad Lukowich,2010,NHL,DAL,DAL,Dallas Stars,D,18.76436368249812,19,0
-lundimi01,Mike Lundin,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,21.086312024080954,21,0
-martira01,Radek Martinek,2010,NHL,NYI,NYI,New York Islanders,D,21.530995857545847,22,0
-mashibr01,Brandon Mashinter,2010,NHL,SJS,SJS,San Jose Sharks,L,13.437674606988292,13,1
-masonch02,Chris Mason,2010,NHL,ATL,WPG,Atlanta Thrashers,G,1.823433171408156,2,0
-masonst01,Steve Mason,2010,NHL,CBS,CBS,Columbus Blue Jackets,G,3.140930278377478,3,0
-matsujo01,Jon Matsumoto,2010,NHL,CAR,CAR,Carolina Hurricanes,C,13.642631158295648,14,1
-matthsh01,Shawn Matthias,2010,NHL,FLO,FLO,Florida Panthers,C,17.0646489957739,17,0
-mauldgr01,Greg Mauldin,2010,NHL,COL,COL,Colorado Avalanche,C,16.41681809525892,16,0
-maxwebe01,Ben Maxwell,2010,NHL,ATL,WPG,Atlanta Thrashers,C,19.441074792302253,19,0
-mayerja01,Jamal Mayers,2010,NHL,SJS,SJS,San Jose Sharks,R,87.28198341290096,87,0
-mayorma01,Maxim Mayorov,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,17.378013974330994,17,0
-mcardke01,Kenndal McArdle,2010,NHL,FLO,FLO,Florida Panthers,L,46.310274836593116,46,0
-macinst01,Steve MacIntyre,2010,NHL,EDM,EDM,Edmonton Oilers,L,38.494376478140964,38,0
-mackede01,Derek MacKenzie,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,16.28126874358769,16,0
-maclebr02,Brett MacLean,2010,NHL,PHO,PHO,Phoenix Coyotes,L,13.437674606988292,13,1
-maddejo01,John Madden,2010,NHL,MIN,MIN,Minnesota Wild,C,17.72612714591531,18,0
-magnaol01,Olivier Magnan,2010,NHL,NJD,NJD,New Jersey Devils,D,13.642631158295648,14,1
-mccarjo01,John McCarthy,2010,NHL,SJS,SJS,San Jose Sharks,L,16.30856987895675,16,0
-mccleja01,Jay McClement,2010,NHL,STL,STL,St. Louis Blues,C,23.485502692409,23,0
-mccolth01,Thomas McCollum,2010,NHL,DET,DET,Detroit Red Wings,G,14.013545545001273,14,1
-mccorco01,Cody McCormick,2010,NHL,BUF,BUF,Buffalo Sabres,C,51.40023690301936,51,0
-mcdonan01,Andy McDonald,2010,NHL,STL,STL,St. Louis Blues,C,27.680880440900445,28,0
-mcdonry01,Ryan McDonagh,2010,NHL,NYR,NYR,New York Rangers,D,14.013545545001273,14,1
-mcelhcu01,Curtis McElhinney,2010,NHL,AND,ANA,Anaheim Ducks,G,1.8297776756120279,2,0
-mcginja01,Jamie McGinn,2010,NHL,SJS,SJS,San Jose Sharks,L,35.08285559806321,35,0
-mckenmi01,Mike McKenna,2010,NHL,NJD,NJD,New Jersey Devils,G,1.7491672700979666,2,0
-mclarfr01,Frazer McLaren,2010,NHL,SJS,SJS,San Jose Sharks,L,95.02871516528039,95,0
-mcleoco01,Cody McLeod,2010,NHL,COL,COL,Colorado Avalanche,L,117.34654770401823,117,0
-marksja02,Jacob Markstrom,2010,NHL,FLO,FLO,Florida Panthers,G,14.715151998797856,15,1
-marlepa01,Patrick Marleau,2010,NHL,SJS,SJS,San Jose Sharks,C,24.732641509626703,25,0
-martial01,Alec Martinez,2010,NHL,LAK,LAK,Los Angeles Kings,D,19.350850453724913,19,0
-martima02,Matt Martin,2010,NHL,NYI,NYI,New York Islanders,L,63.369338476931546,63,0
-martipa01,Paul Martin,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,18.833117620617774,19,0
-mcmilca01,Carson McMillan,2010,NHL,MIN,MIN,Minnesota Wild,R,13.437674606988292,13,1
-mcquaad01,Adam McQuaid,2010,NHL,BOS,BOS,Boston Bruins,D,42.27350118808784,42,0
-mcraeph01,Philip McRae,2010,NHL,STL,STL,St. Louis Blues,C,14.715151998797856,15,1
-meszaan01,Andrej Meszaros,2010,NHL,PHI,PHI,Philadelphia Flyers,D,46.98125105597651,47,0
-methoma01,Marc Methot,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,45.39961950473984,45,0
-meyerfr01,Freddy Meyer,2010,NHL,ATL,WPG,Atlanta Thrashers,D,32.07640915368785,32,0
-meyerst01,Stefan Meyer,2010,NHL,CAL,CAL,Calgary Flames,L,13.55862765851385,14,0
-michami01,Milan Michalek,2010,NHL,OTT,OTT,Ottawa Senators,R,32.76945817765386,33,0
-michazb01,Zbynek Michalek,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,26.211305258512436,26,0
-miettan01,Antti Miettinen,2010,NHL,MIN,MIN,Minnesota Wild,R,34.73498835730861,35,0
-mikkebr01,Brendan Mikkelson,2010,NHL,AND,ANA,Anaheim Ducks,D,21.591188412017218,22,0
-milledr01,Drew Miller,2010,NHL,DET,DET,Detroit Red Wings,L,16.914871764865264,17,0
-millery01,Ryan Miller,2010,NHL,BUF,BUF,Buffalo Sabres,G,4.598963824844544,5,0
-millsbr01,Brad Mills,2010,NHL,NJD,NJD,New Jersey Devils,C,13.725577276677686,14,1
-mcbaija02,Jamie McBain,2010,NHL,CAR,CAR,Carolina Hurricanes,D,18.25957183298753,18,0
-mccabbr01,Bryan McCabe,2010,NHL,FLO,FLO,Florida Panthers,D,69.37888781965867,69,0
-mitchjo02,John Mitchell,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,30.520122853805702,31,0
-mitchto01,Torrey Mitchell,2010,NHL,SJS,SJS,San Jose Sharks,C,33.59499362937793,34,0
-mitchwi01,Willie Mitchell,2010,NHL,LAK,LAK,Los Angeles Kings,D,52.23504081303294,52,0
-modanmi01,Mike Modano,2010,NHL,DET,DET,Detroit Red Wings,C,29.9805683048571,30,0
-modinfr01,Fredrik Modin,2010,NHL,ATL,WPG,Atlanta Thrashers,L,21.49123263831154,21,0
-moentr01,Travis Moen,2010,NHL,MTL,MTL,Montreal Canadiens,L,64.38673319798849,64,0
-molleos01,Oscar Moller,2010,NHL,LAK,LAK,Los Angeles Kings,C,17.674514655408274,18,0
-montast01,Steve Montador,2010,NHL,BUF,BUF,Buffalo Sabres,D,74.9878618435808,75,0
-montoal01,Al Montoya,2010,NHL,NYI,NYI,New York Islanders,G,1.4492777306198539,1,0
-mooredo01,Dominic Moore,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,45.93892740178981,46,0
-moorejo01,John Moore,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,14.715151998797856,15,1
-mooremi01,Mike Moore,2010,NHL,SJS,SJS,San Jose Sharks,D,13.814982696128675,14,1
-moreaet01,Ethan Moreau,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,60.700616293653056,61,0
-morinje01,Jeremy Morin,2010,NHL,CHI,CHI,Chicago Blackhawks,L,16.86501327336625,17,1
-morintr01,Travis Morin,2010,NHL,DAL,DAL,Dallas Stars,C,13.814982696128675,14,1
-mcmilbr01,Brandon McMillan,2010,NHL,AND,ANA,Anaheim Ducks,L,14.715151998797856,15,1
-morribr01,Brendan Morrison,2010,NHL,CAL,CAL,Calgary Flames,C,29.91903351466709,30,0
-morride01,Derek Morris,2010,NHL,PHO,PHO,Phoenix Coyotes,D,43.59923103260292,44,0
-morrish01,Shaone Morrisonn,2010,NHL,BUF,BUF,Buffalo Sabres,D,63.10847952991529,63,0
-morrobr01,Brenden Morrow,2010,NHL,DAL,DAL,Dallas Stars,L,68.38163511989809,68,0
-mossda01,David Moss,2010,NHL,CAL,CAL,Calgary Flames,L,20.668039111026154,21,0
-mottami01,Mike Mottau,2010,NHL,NYI,NYI,New York Islanders,D,34.07933787148275,34,0
-moulsma01,Matt Moulson,2010,NHL,NYI,NYI,New York Islanders,L,18.79575635910537,19,0
-muellch01,Chris Mueller,2010,NHL,NAS,NAS,Nashville Predators,C,13.642631158295648,14,1
-muellma01,Marcel Mueller,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,13.437674606988292,13,1
-murraan02,Andrew Murray,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,15.433608407983922,15,0
-murrado01,Douglas Murray,2010,NHL,SJS,SJS,San Jose Sharks,D,57.857616982178854,58,0
-mursaja01,Jan Mursak,2010,NHL,DET,DET,Detroit Red Wings,L,13.437674606988292,13,1
-muzzija01,Jake Muzzin,2010,NHL,LAK,LAK,Los Angeles Kings,D,14.013545545001273,14,1
-myersty01,Tyler Myers,2010,NHL,BUF,BUF,Buffalo Sabres,D,35.76687611884733,36,0
-nashbr01,Brendon Nash,2010,NHL,MTL,MTL,Montreal Canadiens,D,13.581476712599544,14,1
-nashri01,Rick Nash,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,60.236941499838586,60,0
-welchno01,Noah Welch,2010,NHL,ATL,WPG,Atlanta Thrashers,D,18.914722574315157,19,0
-wellmca01,Casey Wellman,2010,NHL,MIN,MIN,Minnesota Wild,C,16.621751182865708,17,0
-varlasi01,Semyon Varlamov,2010,NHL,WAS,WAS,Washington Capitals,G,2.209678706359698,2,0
-vasyual01,Alexander Vasyunov,2010,NHL,NJD,NJD,New Jersey Devils,L,13.437674606988292,13,1
-vermean01,Antoine Vermette,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,33.88615431877853,34,0
-vernami01,Michael Vernace,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,15.866673900125068,16,0
-verstkr01,Kris Versteeg,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,39.736196559910994,40,0
-vincoto01,Tomas Vincour,2010,NHL,DAL,DAL,Dallas Stars,C,14.715151998797856,15,1
-visnolu01,Lubomir Visnovsky,2010,NHL,AND,ANA,Anaheim Ducks,D,25.23905052055828,25,0
-vitaljo01,Joe Vitale,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,13.787003278111317,14,1
-vlasima01,Marc-Edouard Vlasic,2010,NHL,SJS,SJS,San Jose Sharks,D,35.37688339063534,35,0
-vokouto01,Tomas Vokoun,2010,NHL,FLO,FLO,Florida Panthers,G,4.314776542447123,4,0
-volchan01,Anton Volchenkov,2010,NHL,NJD,NJD,New Jersey Devils,D,42.97378851445388,43,0
-volpaaa01,Aaron Volpatti,2010,NHL,VAN,VAN,Vancouver Canucks,R,13.787003278111317,14,1
-niskama01,Matt Niskanen,2010,NHL,DAL,DAL,Dallas Stars,D,32.14583548978058,32,0
-nodlan01,Andreas Nodl,2010,NHL,PHI,PHI,Philadelphia Flyers,R,15.955357043558847,16,0
-omarkli01,Linus Omark,2010,NHL,EDM,EDM,Edmonton Oilers,L,13.581476712599544,14,1
-omarrry01,Ryan O'Marra,2010,NHL,EDM,EDM,Edmonton Oilers,C,17.39150419720812,17,0
-oreilca01,Cal O'Reilly,2010,NHL,NAS,NAS,Nashville Predators,C,15.617058400924446,16,0
-nealja01,James Neal,2010,NHL,DAL,DAL,Dallas Stars,L,54.49750908610363,54,0
-neilch01,Chris Neil,2010,NHL,OTT,OTT,Ottawa Senators,R,133.00622731702487,133,0
-nemisgr01,Greg Nemisz,2010,NHL,CAL,CAL,Calgary Flames,C,14.715151998797856,15,1
-neuvimi01,Michal Neuvirth,2010,NHL,WAS,WAS,Washington Capitals,G,1.8254923843572788,2,0
-newbukr01,Kris Newbury,2010,NHL,NYR,NYR,New York Rangers,C,28.175369801188314,28,0
-nichosc01,Scott Nichol,2010,NHL,SJS,SJS,San Jose Sharks,C,60.01221594073641,60,0
-niedeni01,Nino Niederreiter,2010,NHL,NYI,NYI,New York Islanders,R,17.028095365366386,17,1
-niedero01,Rob Niedermayer,2010,NHL,BUF,BUF,Buffalo Sabres,C,41.19857863803002,41,0
-nielsfr01,Frans Nielsen,2010,NHL,NYI,NYI,New York Islanders,C,15.386234412439912,15,0
-niemian02,Antti Niemi,2010,NHL,SJS,SJS,San Jose Sharks,G,1.923707559865757,2,0
-niittan01,Antero Niittymaki,2010,NHL,SJS,SJS,San Jose Sharks,G,1.8864942297005372,2,0
-nikitni01,Nikita Nikitin,2010,NHL,STL,STL,St. Louis Blues,D,13.642631158295648,14,1
-weissst01,Stephen Weiss,2010,NHL,FLO,FLO,Florida Panthers,C,34.91548845390491,35,0
-paajama01,Magnus Paajarvi,2010,NHL,EDM,EDM,Edmonton Oilers,L,16.86501327336625,17,1
-pacioma01,Max Pacioretty,2010,NHL,MTL,MTL,Montreal Canadiens,L,23.236088251219847,23,0
-pahlssa01,Samuel Pahlsson,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,27.147554355315762,27,0
-paillda01,Daniel Paille,2010,NHL,BOS,BOS,Boston Bruins,L,16.972787435755382,17,0
-noreama01,Maxim Noreau,2010,NHL,MIN,MIN,Minnesota Wild,D,18.97007417497106,19,0
-nystrer01,Eric Nystrom,2010,NHL,MIN,MIN,Minnesota Wild,L,54.65212466704419,55,0
-obergev01,Evan Oberg,2010,NHL,VAN,VAN,Vancouver Canucks,D,18.689186595777134,19,0
-obrieji01,Jim O'Brien,2010,NHL,OTT,OTT,Ottawa Senators,C,14.013545545001273,14,1
-obriesh01,Shane O'Brien,2010,NHL,NAS,NAS,Nashville Predators,D,99.68288512058278,100,0
-obyrnry01,Ryan O'Byrne,2010,NHL,MTL,MTL,Montreal Canadiens,D,65.5679531772543,66,0
-odonnse01,Sean O'Donnell,2010,NHL,PHI,PHI,Philadelphia Flyers,D,62.39424623625995,62,0
-oduyajo01,Johnny Oduya,2010,NHL,ATL,WPG,Atlanta Thrashers,D,29.371587733406656,29,0
-ohlunma01,Mattias Ohlund,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,59.29467294750241,59,0
-okposky01,Kyle Okposo,2010,NHL,NYI,NYI,New York Islanders,R,39.30153078783717,39,0
-oleszro01,Rostislav Olesz,2010,NHL,FLO,FLO,Florida Panthers,C,22.779532230758523,23,0
-olverma01,Mark Olver,2010,NHL,COL,COL,Colorado Avalanche,C,13.437674606988292,13,1
-paveljo01,Joe Pavelski,2010,NHL,SJS,SJS,San Jose Sharks,C,30.005625504274366,30,0
-pavelon01,Ondrej Pavelec,2010,NHL,ATL,WPG,Atlanta Thrashers,G,2.018277913732955,2,0
-peckhth01,Theo Peckham,2010,NHL,EDM,EDM,Edmonton Oilers,D,80.89921881649757,81,0
-pellero02,Rod Pelley,2010,NHL,NJD,NJD,New Jersey Devils,C,27.84479633737893,28,0
-pennedu01,Dustin Penner,2010,NHL,EDM,EDM,Edmonton Oilers,R,44.55904931366187,45,0
-oreilry01,Ryan O'Reilly,2010,NHL,COL,COL,Colorado Avalanche,C,21.462647754393842,21,0
-oreskvi01,Victor Oreskovich,2010,NHL,VAN,VAN,Vancouver Canucks,D,23.922666066823457,24,0
-orpikbr01,Brooks Orpik,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,62.574492810139375,63,0
-orrco01,Colton Orr,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,155.10791530221024,155,0
-ortmeje01,Jed Ortmeyer,2010,NHL,MIN,MIN,Minnesota Wild,R,28.858745868027672,29,0
-osgooch01,Chris Osgood,2010,NHL,DET,DET,Detroit Red Wings,G,3.4292480030299184,3,0
-oshietj01,T.J. Oshie,2010,NHL,STL,STL,St. Louis Blues,C,39.41458657916189,39,0
-osullpa01,Patrick O'Sullivan,2010,NHL,CAR,CAR,Carolina Hurricanes,C,30.679852335263007,31,0
-ottst01,Steve Ott,2010,NHL,DAL,DAL,Dallas Stars,C,125.350697727641,125,0
-ovechal01,Alex Ovechkin,2010,NHL,WAS,WAS,Washington Capitals,L,66.19159764964809,66,0
-oystrna01,Nathan Oystrick,2010,NHL,STL,STL,St. Louis Blues,D,25.285492565304125,25,0
-peverri01,Rich Peverley,2010,NHL,ATL,WPG,Atlanta Thrashers,C,31.338994385192155,31,0
-phanedi01,Dion Phaneuf,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,91.32250261901268,91,0
-phillch02,Chris Phillips,2010,NHL,OTT,OTT,Ottawa Senators,D,44.38971188604813,44,0
-picaral01,Alexandre Picard,2010,NHL,MTL,MTL,Montreal Canadiens,D,22.444097827973515,22,0
-pielmti01,Timo Pielmeier,2010,NHL,AND,ANA,Anaheim Ducks,G,14.013545545001273,14,1
-pietral01,Alex Pietrangelo,2010,NHL,STL,STL,St. Louis Blues,D,20.740795716416258,21,0
-palmiky01,Kyle Palmieri,2010,NHL,AND,ANA,Anaheim Ducks,C,16.86501327336625,17,1
-palmini01,Nick Palmieri,2010,NHL,NJD,NJD,New Jersey Devils,R,17.027921804658,17,0
-palusaa01,Aaron Palushaj,2010,NHL,MTL,MTL,Montreal Canadiens,R,14.013545545001273,14,1
-pardyad01,Adam Pardy,2010,NHL,CAL,CAL,Calgary Flames,D,50.9002092817225,51,0
-parenpi01,P.A. Parenteau,2010,NHL,NYI,NYI,New York Islanders,L,15.834321430977003,16,0
-parenry01,Ryan Parent,2010,NHL,VAN,VAN,Vancouver Canucks,D,22.52211947358921,23,0
-parisza01,Zach Parise,2010,NHL,NJD,NJD,New Jersey Devils,C,25.020720644322,25,0
-parrima01,Mark Parrish,2010,NHL,BUF,BUF,Buffalo Sabres,R,17.57191224765016,18,0
-parroge01,George Parros,2010,NHL,AND,ANA,Anaheim Ducks,R,114.47739190049442,114,0
-parsesc01,Scott Parse,2010,NHL,LAK,LAK,Los Angeles Kings,C,23.056124288031427,23,0
-portech01,Chris Porter,2010,NHL,STL,STL,St. Louis Blues,C,13.247173099156091,13,0
-porteke01,Kevin Porter,2010,NHL,COL,COL,Colorado Avalanche,R,15.441806228560603,15,0
-postmpa01,Paul Postma,2010,NHL,ATL,WPG,Atlanta Thrashers,D,14.013545545001273,14,1
-potito01,Tom Poti,2010,NHL,WAS,WAS,Washington Capitals,D,38.178659662597155,38,0
-potteco01,Corey Potter,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,17.795029326691335,18,0
-potulry01,Ryan Potulny,2010,NHL,CHI,CHI,Chicago Blackhawks,C,23.87691981661378,24,0
-poulibe01,Benoit Pouliot,2010,NHL,MTL,MTL,Montreal Canadiens,L,37.48165472079217,37,0
-perrajo01,Joel Perrault,2010,NHL,VAN,VAN,Vancouver Canucks,C,18.175854301336102,18,0
-perrema01,Mathieu Perreault,2010,NHL,WAS,WAS,Washington Capitals,C,20.732939627708166,21,0
-perroda01,David Perron,2010,NHL,STL,STL,St. Louis Blues,L,48.36746045118415,48,0
-perryco01,Corey Perry,2010,NHL,AND,ANA,Anaheim Ducks,R,94.51597112651424,95,0
-peterju01,Justin Peters,2010,NHL,CAR,CAR,Carolina Hurricanes,G,1.7755485981106576,2,0
-peterto01,Toby Petersen,2010,NHL,DAL,DAL,Dallas Stars,C,15.754930115796666,16,0
-peterwa01,Warren Peters,2010,NHL,MIN,MIN,Minnesota Wild,L,16.416252107271756,16,0
-petiori01,Richard Petiot,2010,NHL,EDM,EDM,Edmonton Oilers,D,28.392998789272873,28,0
-petryje01,Jeff Petry,2010,NHL,EDM,EDM,Edmonton Oilers,C,13.581476712599544,14,1
-prustbr01,Brandon Prust,2010,NHL,NYR,NYR,New York Rangers,L,112.97682214593343,113,0
-purcete01,Teddy Purcell,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,15.910762518668603,16,0
-pyattta01,Taylor Pyatt,2010,NHL,PHO,PHO,Phoenix Coyotes,L,39.09922381301577,39,0
-pyattto01,Tom Pyatt,2010,NHL,MTL,MTL,Montreal Canadiens,C,17.64892602634167,18,0
-quickjo01,Jonathan Quick,2010,NHL,LAK,LAK,Los Angeles Kings,G,2.7700931299765923,3,0
-quincky01,Kyle Quincey,2010,NHL,COL,COL,Colorado Avalanche,D,59.506493352953584,60,0
-rafalbr01,Brian Rafalski,2010,NHL,DET,DET,Detroit Red Wings,D,25.086364957909712,25,0
-rakhsrh01,Rhett Rakhshani,2010,NHL,NYI,NYI,New York Islanders,R,13.437674606988292,13,1
-pirribr01,Brandon Pirri,2010,NHL,CHI,CHI,Chicago Blackhawks,C,16.86501327336625,17,1
-pisanfe01,Fernando Pisani,2010,NHL,CHI,CHI,Chicago Blackhawks,R,17.911787454238322,18,0
-pitkajo01,Joni Pitkanen,2010,NHL,CAR,CAR,Carolina Hurricanes,D,60.20888281104524,60,0
-plantal01,Alex Plante,2010,NHL,EDM,EDM,Edmonton Oilers,D,23.15656714221354,23,0
-plekato01,Tomas Plekanec,2010,NHL,MTL,MTL,Montreal Canadiens,C,42.26979882051494,42,0
-polakro01,Roman Polak,2010,NHL,STL,STL,St. Louis Blues,D,46.15632380599682,46,0
-pominja01,Jason Pominville,2010,NHL,BUF,BUF,Buffalo Sabres,R,22.858938733456007,23,0
-ponikal01,Alexei Ponikarovsky,2010,NHL,LAK,LAK,Los Angeles Kings,L,43.73818797841756,44,0
-regehro01,Robyn Regehr,2010,NHL,CAL,CAL,Calgary Flames,D,61.531554944895205,62,0
-reginpe01,Peter Regin,2010,NHL,OTT,OTT,Ottawa Senators,C,21.159405887014223,21,0
-reimeja01,James Reimer,2010,NHL,TOR,TOR,Toronto Maple Leafs,G,13.437674606988292,13,1
-reinpst01,Steve Reinprecht,2010,NHL,FLO,FLO,Florida Panthers,C,21.505768671928053,22,0
-repikmi01,Michal Repik,2010,NHL,FLO,FLO,Florida Panthers,R,19.678674677596078,20,0
-ribeimi01,Mike Ribeiro,2010,NHL,DAL,DAL,Dallas Stars,C,36.1201291718714,36,0
-richabr01,Brad Richards,2010,NHL,DAL,DAL,Dallas Stars,C,17.504109592825674,18,0
-richabr02,Brad Richardson,2010,NHL,LAK,LAK,Los Angeles Kings,R,30.626419740929478,31,0
-poulike01,Kevin Poulin,2010,NHL,NYI,NYI,New York Islanders,G,14.715151998797856,15,1
-poulima01,Marc-Antoine Pouliot,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,21.607718847145033,22,0
-poweda01,Darroll Powe,2010,NHL,PHI,PHI,Philadelphia Flyers,C,48.374291880484094,48,0
-priceca01,Carey Price,2010,NHL,MTL,MTL,Montreal Canadiens,G,6.045616613268663,6,0
-prongch01,Chris Pronger,2010,NHL,PHI,PHI,Philadelphia Flyers,D,72.90305304226843,73,0
-prospva01,Vaclav Prospal,2010,NHL,NYR,NYR,New York Rangers,C,31.60560447751077,32,0
-prossna01,Nate Prosser,2010,NHL,MIN,MIN,Minnesota Wild,D,55.346319861957475,55,0
-pruchpe01,Petr Prucha,2010,NHL,PHO,PHO,Phoenix Coyotes,C,22.732169667967714,23,0
-rivetcr01,Craig Rivet,2010,NHL,BUF,BUF,Buffalo Sabres,D,77.04964768837327,77,0
-robidst01,Stephane Robidas,2010,NHL,DAL,DAL,Dallas Stars,D,56.02236586193586,56,0
-rodnebr01,Bryan Rodney,2010,NHL,CAR,CAR,Carolina Hurricanes,D,19.946276861380696,20,0
-rolosdw01,Dwayne Roloson,2010,NHL,NYI,NYI,New York Islanders,G,7.115822352665417,7,0
-rolstbr01,Brian Rolston,2010,NHL,NJD,NJD,New Jersey Devils,C,27.553954410801452,28,0
-romeaa01,Aaron Rome,2010,NHL,VAN,VAN,Vancouver Canucks,D,22.421770452158754,22,0
-rosehja01,Jay Rosehill,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,109.78966924316681,110,0
-royde01,Derek Roy,2010,NHL,BUF,BUF,Buffalo Sabres,C,43.651968703210215,44,0
-rasktu01,Tuukka Rask,2010,NHL,BOS,BOS,Boston Bruins,G,2.290209255481197,2,0
-raycran01,Andrew Raycroft,2010,NHL,DAL,DAL,Dallas Stars,G,1.882995541632069,2,0
-raymoma01,Mason Raymond,2010,NHL,VAN,VAN,Vancouver Canucks,L,30.38283095016098,30,0
-reasoma01,Marty Reasoner,2010,NHL,FLO,FLO,Florida Panthers,C,30.263294587552494,30,0
-reavery01,Ryan Reaves,2010,NHL,STL,STL,St. Louis Blues,R,13.581476712599544,14,1
-recchma01,Mark Recchi,2010,NHL,BOS,BOS,Boston Bruins,R,31.177055006879574,31,0
-reddoli01,Liam Reddox,2010,NHL,EDM,EDM,Edmonton Oilers,L,17.482139643595072,17,0
-reesedy01,Dylan Reese,2010,NHL,NYI,NYI,New York Islanders,D,26.191979380568817,26,0
-russekr01,Kris Russell,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,24.99359337977755,25,0
-ruutuja01,Jarkko Ruutu,2010,NHL,OTT,OTT,Ottawa Senators,L,98.48552781163758,98,0
-ruututu01,Tuomo Ruutu,2010,NHL,CAR,CAR,Carolina Hurricanes,C,72.7216822063903,73,0
-ryanbo01,Bobby Ryan,2010,NHL,AND,ANA,Anaheim Ducks,R,59.197537647002456,59,0
-rydermi01,Michael Ryder,2010,NHL,BOS,BOS,Boston Bruins,R,30.253328712773396,30,0
-rypieri01,Rick Rypien,2010,NHL,VAN,VAN,Vancouver Canucks,C,104.60914269064902,105,0
-saleiru01,Ruslan Salei,2010,NHL,DET,DET,Detroit Red Wings,D,38.93623798030149,39,0
-salmean01,Anssi Salmela,2010,NHL,NJD,NJD,New Jersey Devils,D,22.818938119046962,23,0
-salosa01,Sami Salo,2010,NHL,VAN,VAN,Vancouver Canucks,D,24.703111901823203,25,0
-samsoje01,Jerome Samson,2010,NHL,CAR,CAR,Carolina Hurricanes,R,37.755914012408944,38,0
-samsose01,Sergei Samsonov,2010,NHL,CAR,CAR,Carolina Hurricanes,L,20.934265991911758,21,0
-richami02,Mike Richards,2010,NHL,PHI,PHI,Philadelphia Flyers,C,64.02850935061136,64,0
-rinalza01,Zac Rinaldo,2010,NHL,PHI,PHI,Philadelphia Flyers,C,14.715151998797856,15,1
-rinnepe01,Pekka Rinne,2010,NHL,NAS,NAS,Nashville Predators,G,3.3278524233504254,3,0
-rissmpa01,Pat Rissmiller,2010,NHL,ATL,WPG,Atlanta Thrashers,C,14.176643038401567,14,0
-ritolma01,Mattias Ritola,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,16.312859922667684,16,0
-saricco01,Cory Sarich,2010,NHL,CAL,CAL,Calgary Flames,D,67.52875150464237,68,0
-sauermi01,Michael Sauer,2010,NHL,NYR,NYR,New York Rangers,D,14.938482449543821,15,0
-sauveya01,Yann Sauve,2010,NHL,VAN,VAN,Vancouver Canucks,D,14.715151998797856,15,1
-savarma01,Marc Savard,2010,NHL,BOS,BOS,Boston Bruins,C,39.34966286459676,39,0
-sawadra01,Raymond Sawada,2010,NHL,DAL,DAL,Dallas Stars,R,15.611595502817032,16,0
-sbisalu01,Luca Sbisa,2010,NHL,AND,ANA,Anaheim Ducks,D,30.22025260960769,30,0
-scandma01,Marco Scandella,2010,NHL,MIN,MIN,Minnesota Wild,D,14.715151998797856,15,1
-scatcda01,Dave Scatchard,2010,NHL,STL,STL,St. Louis Blues,C,50.91318247499011,51,0
-scevico01,Colton Sceviour,2010,NHL,DAL,DAL,Dallas Stars,C,14.013545545001273,14,1
-schaepe01,Peter Schaefer,2010,NHL,VAN,VAN,Vancouver Canucks,L,14.505802042530322,15,0
-schenbr01,Brayden Schenn,2010,NHL,LAK,LAK,Los Angeles Kings,C,18.652209779113583,19,0
-schenlu01,Luke Schenn,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,56.26129545826337,56,0
-schleda01,Dave Schlemko,2010,NHL,PHO,PHO,Phoenix Coyotes,D,20.72471195053321,21,0
-royma01,Mathieu Roy,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,23.531324709479257,24,0
-rozsimi01,Michal Rozsival,2010,NHL,NYR,NYR,New York Rangers,D,58.26424169498861,58,0
-ruppmi01,Mike Rupp,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,87.2517179488446,87,0
-schrero01,Rob Schremp,2010,NHL,NYI,NYI,New York Islanders,C,15.827762195223968,16,0
-schulje02,Jeff Schultz,2010,NHL,WAS,WAS,Washington Capitals,D,25.978636244122157,26,0
-schulni01,Nick Schultz,2010,NHL,MIN,MIN,Minnesota Wild,D,35.96636305980503,36,0
-scottjo01,John Scott,2010,NHL,CHI,CHI,Chicago Blackhawks,D,77.29036875183547,77,0
-scudero01,Rob Scuderi,2010,NHL,LAK,LAK,Los Angeles Kings,D,23.6665163486081,24,0
-seabrbr01,Brent Seabrook,2010,NHL,CHI,CHI,Chicago Blackhawks,D,62.74976324047895,63,0
-sedinda01,Daniel Sedin,2010,NHL,VAN,VAN,Vancouver Canucks,L,31.73031209021656,32,0
-sedinhe01,Henrik Sedin,2010,NHL,VAN,VAN,Vancouver Canucks,C,39.596641719243905,40,0
-segalbr01,Brandon Segal,2010,NHL,DAL,DAL,Dallas Stars,R,35.28144088850503,35,0
-seguity01,Tyler Seguin,2010,NHL,BOS,BOS,Boston Bruins,C,17.028095365366386,17,1
-seidede01,Dennis Seidenberg,2010,NHL,BOS,BOS,Boston Bruins,D,32.571062824842386,33,0
-sekeran01,Andrej Sekera,2010,NHL,BUF,BUF,Buffalo Sabres,D,17.431614705409228,17,0
-selante01,Teemu Selanne,2010,NHL,AND,ANA,Anaheim Ducks,R,24.12320758040007,24,0
-seminal01,Alexander Semin,2010,NHL,WAS,WAS,Washington Capitals,L,62.517882509794845,63,0
-samuemi01,Mikael Samuelsson,2010,NHL,VAN,VAN,Vancouver Canucks,R,43.76205713285369,44,0
-santomi01,Mike Santorelli,2010,NHL,FLO,FLO,Florida Panthers,C,17.655183247820727,18,0
-spaceja01,Jaroslav Spacek,2010,NHL,MTL,MTL,Montreal Canadiens,D,41.447480435830954,41,0
-sestiti01,Tim Sestito,2010,NHL,NJD,NJD,New Jersey Devils,L,16.49608956272565,16,0
-sestito01,Tom Sestito,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,78.60565507936661,79,0
-setogde01,Devin Setoguchi,2010,NHL,SJS,SJS,San Jose Sharks,R,21.46659669457132,21,0
-sextoda01,Dan Sexton,2010,NHL,AND,ANA,Anaheim Ducks,R,23.431624989576086,23,0
-shannry01,Ryan Shannon,2010,NHL,OTT,OTT,Ottawa Senators,R,22.049140004440773,22,0
-sharppa01,Patrick Sharp,2010,NHL,CHI,CHI,Chicago Blackhawks,C,39.87595363190502,40,0
-shattke01,Kevin Shattenkirk,2010,NHL,COL,COL,Colorado Avalanche,D,14.013545545001273,14,1
-shelljo01,Jody Shelley,2010,NHL,PHI,PHI,Philadelphia Flyers,L,96.38145273097518,96,0
-shirose01,Sergei Shirokov,2010,NHL,VAN,VAN,Vancouver Canucks,L,17.518894464152307,18,0
-simjo01,Jon Sim,2010,NHL,NYI,NYI,New York Islanders,L,34.25255721808145,34,0
-simmowa01,Wayne Simmonds,2010,NHL,LAK,LAK,Los Angeles Kings,R,95.68972361117366,96,0
-simssh01,Shane Sims,2010,NHL,NYI,NYI,New York Islanders,D,13.437674606988292,13,1
-sjostfr01,Fredrik Sjostrom,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,18.343582180914098,18,0
-skillja01,Jack Skille,2010,NHL,CHI,CHI,Chicago Blackhawks,R,15.957443189673855,16,0
-schneco01,Cory Schneider,2010,NHL,VAN,VAN,Vancouver Canucks,G,1.50450632293531,2,0
-voracja01,Jakub Voracek,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,36.416592944706714,36,0
-vorosaa01,Aaron Voros,2010,NHL,AND,ANA,Anaheim Ducks,L,95.97349110928378,96,0
-vrbatra01,Radim Vrbata,2010,NHL,PHO,PHO,Phoenix Coyotes,R,21.86448860877767,22,0
-toewsjo01,Jonathan Toews,2010,NHL,CHI,CHI,Chicago Blackhawks,C,49.82399005182282,50,0
-tootojo01,Jordin Tootoo,2010,NHL,NAS,NAS,Nashville Predators,R,72.73861929346285,73,0
-torrera01,Raffi Torres,2010,NHL,VAN,VAN,Vancouver Canucks,L,35.13465684501191,35,0
-turcoma01,Marty Turco,2010,NHL,CHI,CHI,Chicago Blackhawks,G,11.698737543325855,12,0
-turriky01,Kyle Turris,2010,NHL,PHO,PHO,Phoenix Coyotes,C,14.386293668806761,14,0
-tyrelda01,Dana Tyrell,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,14.013545545001273,14,1
-tyutife01,Fedor Tyutin,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,49.91938871325832,50,0
-umberrj01,R.J. Umberger,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,38.51179756147348,39,0
-upshasc01,Scottie Upshall,2010,NHL,PHO,PHO,Phoenix Coyotes,R,61.54919966752893,62,0
-urbomal01,Alexander Urbom,2010,NHL,NJD,NJD,New Jersey Devils,D,14.715151998797856,15,1
-vandech01,Chris Vande Velde,2010,NHL,EDM,EDM,Edmonton Oilers,C,13.581476712599544,14,1
-vandeda01,David Van der Gulik,2010,NHL,COL,COL,Colorado Avalanche,R,13.274393660524634,13,0
-sopelbr01,Brent Sopel,2010,NHL,ATL,WPG,Atlanta Thrashers,D,27.75069528321808,28,0
-staplti01,Tim Stapleton,2010,NHL,ATL,WPG,Atlanta Thrashers,C,16.641830466351784,17,0
-stastpa01,Paul Stastny,2010,NHL,COL,COL,Colorado Avalanche,C,40.31969863079355,40,0
-staubbr01,Brad Staubitz,2010,NHL,MIN,MIN,Minnesota Wild,R,97.17956207204473,97,0
-skinnje01,Jeff Skinner,2010,NHL,CAR,CAR,Carolina Hurricanes,R,17.028095365366386,17,1
-skraska01,Karlis Skrastins,2010,NHL,DAL,DAL,Dallas Stars,D,24.033919263229482,24,0
-slateji01,Jim Slater,2010,NHL,ATL,WPG,Atlanta Thrashers,C,47.302628628389776,47,0
-sloanty01,Tyler Sloan,2010,NHL,WAS,WAS,Washington Capitals,D,23.59754659317483,24,0
-smabyma01,Matt Smaby,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,36.0298136703029,36,0
-smidla01,Ladislav Smid,2010,NHL,EDM,EDM,Edmonton Oilers,D,46.64318414732878,47,0
-smithbe01,Ben Smith,2010,NHL,CHI,CHI,Chicago Blackhawks,R,13.437674606988292,13,1
-smithde05,Derek Smith,2010,NHL,OTT,OTT,Ottawa Senators,D,17.57578434028986,18,0
-smithje01,Jerred Smithson,2010,NHL,NAS,NAS,Nashville Predators,C,42.4277616381065,42,0
-smithmi02,Mike Smith,2010,NHL,TBL,TBL,Tampa Bay Lightning,G,11.41987523550028,11,0
-smithza01,Zack Smith,2010,NHL,OTT,OTT,Ottawa Senators,C,29.395609655832665,29,0
-smythry01,Ryan Smyth,2010,NHL,LAK,LAK,Los Angeles Kings,L,45.15192839378194,45,0
-sobotvl01,Vladimir Sobotka,2010,NHL,STL,STL,St. Louis Blues,C,23.699621800275608,24,0
-stollja01,Jarret Stoll,2010,NHL,LAK,LAK,Los Angeles Kings,C,48.61435139971681,49,0
-stonecl01,Clayton Stoner,2010,NHL,MIN,MIN,Minnesota Wild,D,37.30638072057672,37,0
-stortza01,Zack Stortini,2010,NHL,EDM,EDM,Edmonton Oilers,R,143.2888521039271,143,0
-spalini01,Nick Spaling,2010,NHL,NAS,NAS,Nashville Predators,C,16.727049192077068,17,0
-spezzja01,Jason Spezza,2010,NHL,OTT,OTT,Ottawa Senators,C,45.570026400538325,46,0
-spurgja01,Jared Spurgeon,2010,NHL,MIN,MIN,Minnesota Wild,D,14.013545545001273,14,1
-staaler01,Eric Staal,2010,NHL,CAR,CAR,Carolina Hurricanes,C,53.533557304343255,54,0
-staaljo01,Jordan Staal,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,45.242408417419846,45,0
-staalma01,Marc Staal,2010,NHL,NYR,NYR,New York Rangers,D,48.57686748808727,49,0
-staffdr01,Drew Stafford,2010,NHL,BUF,BUF,Buffalo Sabres,R,39.90820437012766,40,0
-staffga01,Garrett Stafford,2010,NHL,PHO,PHO,Phoenix Coyotes,D,14.926441989305602,15,0
-staiost01,Steve Staios,2010,NHL,CAL,CAL,Calgary Flames,D,68.90921883552124,69,0
-stajama01,Matt Stajan,2010,NHL,CAL,CAL,Calgary Flames,C,34.354948547389405,34,0
-stalbvi01,Viktor Stalberg,2010,NHL,CHI,CHI,Chicago Blackhawks,L,34.86964186148981,35,0
-staloal01,Alex Stalock,2010,NHL,SJS,SJS,San Jose Sharks,G,13.581476712599544,14,1
-stamkst01,Steven Stamkos,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,43.17699938546823,43,0
-sturmma01,Marco Sturm,2010,NHL,LAK,LAK,Los Angeles Kings,L,23.879587847014434,24,0
-subbapk01,P.K. Subban,2010,NHL,MTL,MTL,Montreal Canadiens,D,18.931626777976025,19,0
-sullist01,Steve Sullivan,2010,NHL,NAS,NAS,Nashville Predators,C,31.328899472111814,31,0
-sulzeal01,Alexander Sulzer,2010,NHL,NAS,NAS,Nashville Predators,D,16.689933338361143,17,0
-summech01,Chris Summers,2010,NHL,PHO,PHO,Phoenix Coyotes,D,13.437674606988292,13,1
-suterry01,Ryan Suter,2010,NHL,NAS,NAS,Nashville Predators,D,53.25409669352848,53,0
-steckda01,Dave Steckel,2010,NHL,WAS,WAS,Washington Capitals,C,22.181060745730225,22,0
-steenal01,Alex Steen,2010,NHL,STL,STL,St. Louis Blues,C,26.90772771789953,27,0
-stemple01,Lee Stempniak,2010,NHL,PHO,PHO,Phoenix Coyotes,R,29.66228183084568,30,0
-stepade01,Derek Stepan,2010,NHL,NYR,NYR,New York Rangers,C,14.715151998797856,15,1
-sterlbr01,Brett Sterling,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,17.400771477556845,17,0
-stewaan01,Anthony Stewart,2010,NHL,ATL,WPG,Atlanta Thrashers,C,13.479930727180657,13,0
-stewach02,Chris Stewart,2010,NHL,COL,COL,Colorado Avalanche,R,63.71897574273848,64,0
-stillco01,Cory Stillman,2010,NHL,FLO,FLO,Florida Panthers,L,25.127068717235012,25,0
-stlouma01,Martin St. Louis,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,17.94489771014188,18,0
-stoary01,Ryan Stoa,2010,NHL,COL,COL,Colorado Avalanche,C,16.303040393288274,16,0
-svatoma01,Marek Svatos,2010,NHL,NAS,NAS,Nashville Predators,R,34.849797107248584,35,0
-sweatle01,Lee Sweatt,2010,NHL,VAN,VAN,Vancouver Canucks,D,13.787003278111317,14,1
-syvreda01,Danny Syvret,2010,NHL,AND,ANA,Anaheim Ducks,D,19.59878037869081,20,0
-taffeje01,Jeff Taffe,2010,NHL,CHI,CHI,Chicago Blackhawks,C,15.750986390343824,16,0
-talboma01,Maxime Talbot,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,42.4702479852448,42,0
-tallihe01,Henrik Tallinder,2010,NHL,NJD,NJD,New Jersey Devils,D,31.681236482781856,32,0
-tambeje01,Jeff Tambellini,2010,NHL,VAN,VAN,Vancouver Canucks,L,20.449584158423445,20,0
-tanevch01,Christopher Tanev,2010,NHL,VAN,VAN,Vancouver Canucks,D,14.013545545001273,14,1
-tangrer01,Eric Tangradi,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,18.041236988830885,18,0
-stracty01,Tyson Strachan,2010,NHL,STL,STL,St. Louis Blues,R,20.978845318302405,21,0
-straibr01,Brian Strait,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,13.437674606988292,13,1
-stralan01,Anton Stralman,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,37.732688114379904,38,0
-strudja01,Jason Strudwick,2010,NHL,EDM,EDM,Edmonton Oilers,D,41.71935086067404,42,0
-stuarbr01,Brad Stuart,2010,NHL,DET,DET,Detroit Red Wings,D,30.496207652792076,30,0
-stuarco01,Colin Stuart,2010,NHL,BUF,BUF,Buffalo Sabres,L,13.695623021684577,14,0
-stuarma01,Mark Stuart,2010,NHL,BOS,BOS,Boston Bruins,D,69.37308105977269,69,0
-tedenma01,Mattias Tedenby,2010,NHL,NJD,NJD,New Jersey Devils,L,14.715151998797856,15,1
-theodjo01,Jose Theodore,2010,NHL,MIN,MIN,Minnesota Wild,G,2.1678367245469965,2,0
-thomabi01,Bill Thomas,2010,NHL,FLO,FLO,Florida Panthers,R,13.24406003824329,13,0
-thomati01,Tim Thomas,2010,NHL,BOS,BOS,Boston Bruins,G,5.393397839600162,5,0
-thompna01,Nate Thompson,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,51.12659885674219,51,0
-thorbch01,Chris Thorburn,2010,NHL,ATL,WPG,Atlanta Thrashers,C,78.16665818432375,78,0
-thornjo01,Joe Thornton,2010,NHL,SJS,SJS,San Jose Sharks,C,52.3587583380688,52,0
-thornsh01,Shawn Thornton,2010,NHL,BOS,BOS,Boston Bruins,R,90.65466829497967,91,0
-thurean01,Andreas Thuresson,2010,NHL,NAS,NAS,Nashville Predators,R,16.426717294315612,16,0
-timmisc01,Scott Timmins,2010,NHL,FLO,FLO,Florida Panthers,C,14.013545545001273,14,1
-timonki01,Kimmo Timonen,2010,NHL,PHI,PHI,Philadelphia Flyers,D,38.98624085576735,39,0
-tlustji01,Jiri Tlusty,2010,NHL,CAR,CAR,Carolina Hurricanes,C,19.49015513757396,19,0
-suthebr01,Brian Sutherby,2010,NHL,DAL,DAL,Dallas Stars,C,64.52128162900496,65,0
-suttebr03,Brandon Sutter,2010,NHL,CAR,CAR,Carolina Hurricanes,C,17.582759495246293,18,0
-suttebr04,Brett Sutter,2010,NHL,CAL,CAL,Calgary Flames,C,18.105389248606727,18,0
-suttoan01,Andy Sutton,2010,NHL,AND,ANA,Anaheim Ducks,D,78.86671417601606,79,0
-wrighja02,James Wright,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,20.939782922548876,21,0
-yandlke01,Keith Yandle,2010,NHL,PHO,PHO,Phoenix Coyotes,D,39.931481307859244,40,0
-yipbr01,Brandon Yip,2010,NHL,COL,COL,Colorado Avalanche,R,33.35636878841762,33,0
-yonkmno01,Nolan Yonkman,2010,NHL,PHO,PHO,Phoenix Coyotes,D,27.048215023681173,27,0
-zajactr01,Travis Zajac,2010,NHL,NJD,NJD,New Jersey Devils,C,24.37194399253311,24,0
-zanongr01,Greg Zanon,2010,NHL,MIN,MIN,Minnesota Wild,D,31.623417812495145,32,0
-zeilejo01,John Zeiler,2010,NHL,LAK,LAK,Los Angeles Kings,R,19.124650918159794,19,0
-zettehe01,Henrik Zetterberg,2010,NHL,DET,DET,Detroit Red Wings,L,29.343573115197188,29,0
-zharkvl01,Vladimir Zharkov,2010,NHL,NJD,NJD,New Jersey Devils,R,17.544674798735755,18,0
-vandeji01,Jim Vandermeer,2010,NHL,EDM,EDM,Edmonton Oilers,D,71.28222638011013,71,0
-vanekth01,Thomas Vanek,2010,NHL,BUF,BUF,Buffalo Sabres,L,45.66916044599492,46,0
-vanrija01,James Van Riemsdyk,2010,NHL,PHI,PHI,Philadelphia Flyers,L,27.076187527945905,27,0
-tangual01,Alex Tanguay,2010,NHL,CAL,CAL,Calgary Flames,L,31.113884700203158,31,0
-taormma01,Matt Taormina,2010,NHL,NJD,NJD,New Jersey Devils,D,13.642631158295648,14,1
-tatarto01,Tomas Tatar,2010,NHL,DET,DET,Detroit Red Wings,C,14.715151998797856,15,1
-tavarjo01,John Tavares,2010,NHL,NYI,NYI,New York Islanders,C,26.340490798154132,26,0
-belaner01,Eric Belanger,2010,NHL,PHO,PHO,Phoenix Coyotes,C,25.09367861075323,25,0
-backsni01,Niklas Backstrom,2010,NHL,MIN,MIN,Minnesota Wild,G,4.542092532434301,5,0
-backsni02,Nicklas Backstrom,2010,NHL,WAS,WAS,Washington Capitals,C,45.22286201089506,45,0
-arnotja01,Jason Arnott,2010,NHL,NJD,NJD,New Jersey Devils,C,37.8986291752152,38,0
-wiercpa01,Patrick Wiercioch,2010,NHL,OTT,OTT,Ottawa Senators,D,14.715151998797856,15,1
-willija01,Jason Williams,2010,NHL,DAL,DAL,Dallas Stars,C,17.774089943897174,18,0
-willije01,Jeremy Williams,2010,NHL,NYR,NYR,New York Rangers,R,13.069635989474074,13,0
-williju01,Justin Williams,2010,NHL,LAK,LAK,Los Angeles Kings,R,35.46353258002227,35,0
-willsbr01,Brian Willsie,2010,NHL,WAS,WAS,Washington Capitals,R,16.722396230583335,17,0
-wilsocl02,Clay Wilson,2010,NHL,FLO,FLO,Florida Panthers,D,16.83408654836306,17,0
-wilsoco01,Colin Wilson,2010,NHL,NAS,NAS,Nashville Predators,C,17.206167474591545,17,0
-wilsoky01,Kyle Wilson,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,16.813589486602986,17,0
-wilsory01,Ryan Wilson,2010,NHL,COL,COL,Colorado Avalanche,D,43.661685378569366,44,0
-winchbr01,Brad Winchester,2010,NHL,STL,STL,St. Louis Blues,L,85.21034345438926,85,0
-winchje01,Jesse Winchester,2010,NHL,OTT,OTT,Ottawa Senators,C,21.565347565377568,22,0
-wingeto01,Tommy Wingels,2010,NHL,SJS,SJS,San Jose Sharks,C,13.437674606988292,13,1
-bagnadr01,Drew Bagnall,2010,NHL,MIN,MIN,Minnesota Wild,D,13.725577276677686,14,1
-zubaran01,Andrei Zubarev,2010,NHL,ATL,WPG,Atlanta Thrashers,D,13.581476712599544,14,1
-zubruda01,Dainius Zubrus,2010,NHL,NJD,NJD,New Jersey Devils,R,30.981940370410577,31,0
+ashamar01,Arron Asham,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,94.23576443177588,94,0
+aucoiad01,Adrian Aucoin,2010,NHL,PHO,PHO,Phoenix Coyotes,D,44.384592459952145,44,0
+aucoike01,Keith Aucoin,2010,NHL,WAS,WAS,Washington Capitals,C,15.686147543410813,16,0
+auldal01,Alex Auld,2010,NHL,MTL,MTL,Montreal Canadiens,G,1.9651169865067866,2,0
+aulieke01,Keith Aulie,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,14.39472199221511,14,1
+averyse01,Sean Avery,2010,NHL,NYR,NYR,New York Rangers,C,128.71433103735498,129,0
+babchan01,Anton Babchuk,2010,NHL,CAR,CAR,Carolina Hurricanes,D,16.703583461425616,17,0
+bachmri01,Richard Bachman,2010,NHL,DAL,DAL,Dallas Stars,G,13.666230235399299,14,1
+backeda01,David Backes,2010,NHL,STL,STL,St. Louis Blues,R,99.52505542373845,100,0
+backlmi01,Mikael Backlund,2010,NHL,CAL,CAL,Calgary Flames,C,19.73587669353147,20,0
+antroni01,Nik Antropov,2010,NHL,ATL,WPG,Atlanta Thrashers,C,46.46389761804474,46,0
+armstco01,Colby Armstrong,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,56.06484822789221,56,0
+abdelju01,Justin Abdelkader,2010,NHL,DET,DET,Detroit Red Wings,L,35.40230773806182,35,0
+zigommi01,Mike Zigomanis,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,13.943824647034974,14,0
+wolskwo01,Wojtek Wolski,2010,NHL,PHO,PHO,Phoenix Coyotes,L,23.447944693043382,23,0
+woywije01,Jeff Woywitka,2010,NHL,DAL,DAL,Dallas Stars,D,20.65260488958839,21,0
+belesma01,Matt Beleskey,2010,NHL,AND,ANA,Anaheim Ducks,L,38.12228818805786,38,0
+bellesh01,Shawn Belle,2010,NHL,EDM,EDM,Edmonton Oilers,D,16.507079333018446,17,0
+arnieja01,Jamie Arniel,2010,NHL,BOS,BOS,Boston Bruins,C,14.39472199221511,14,1
+adamlu01,Luke Adam,2010,NHL,BUF,BUF,Buffalo Sabres,L,15.102415542507119,15,1
+adamscr01,Craig Adams,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,45.4675640074961,45,0
+alberan01,Andrew Alberts,2010,NHL,VAN,VAN,Vancouver Canucks,D,65.6197750768214,66,0
+alfreda01,Daniel Alfredsson,2010,NHL,OTT,OTT,Ottawa Senators,R,24.98429603202853,25,0
+allenbr01,Bryan Allen,2010,NHL,FLO,FLO,Florida Panthers,D,59.94817595979232,60,0
+almonco01,Cody Almond,2010,NHL,MIN,MIN,Minnesota Wild,C,38.30657471252413,38,0
+alzneka01,Karl Alzner,2010,NHL,WAS,WAS,Washington Capitals,D,20.61292135456206,21,0
+andercr01,Craig Anderson,2010,NHL,COL,COL,Colorado Avalanche,G,8.99103418622703,9,0
+anderjo02,Jonas Andersson,2010,NHL,VAN,VAN,Vancouver Canucks,R,14.511944330128006,15,0
+anisiar01,Artem Anisimov,2010,NHL,NYR,NYR,New York Rangers,C,24.431153855049484,24,0
+zherdni01,Nikolai Zherdev,2010,NHL,PHI,PHI,Philadelphia Flyers,R,27.031763587796252,27,0
+zidlima01,Marek Zidlicky,2010,NHL,MIN,MIN,Minnesota Wild,D,55.93629032904664,56,0
+zuccama01,Mats Zuccarello,2010,NHL,NYR,NYR,New York Rangers,L,13.666230235399299,14,1
+bettsbl01,Blair Betts,2010,NHL,PHI,PHI,Philadelphia Flyers,C,19.212736364021982,19,0
+bickebr01,Bryan Bickell,2010,NHL,CHI,CHI,Chicago Blackhawks,L,17.269823205757497,17,0
+biekske01,Kevin Bieksa,2010,NHL,VAN,VAN,Vancouver Canucks,D,85.42822295475837,85,0
+bironma01,Martin Biron,2010,NHL,NYR,NYR,New York Rangers,G,4.764484112973957,5,0
+bishobe01,Ben Bishop,2010,NHL,STL,STL,St. Louis Blues,G,1.4085378495812324,1,0
+bailejo01,Josh Bailey,2010,NHL,NYI,NYI,New York Islanders,C,21.861878454825625,22,0
+ballake01,Keith Ballard,2010,NHL,VAN,VAN,Vancouver Canucks,D,69.91378346677762,70,0
+barchkr01,Krys Barch,2010,NHL,DAL,DAL,Dallas Stars,R,98.52226011485142,99,0
+barkeca01,Cam Barker,2010,NHL,MIN,MIN,Minnesota Wild,D,63.91794970468647,64,0
+bartkma01,Matt Bartkowski,2010,NHL,BOS,BOS,Boston Bruins,D,13.664880635767139,14,1
+bartuos01,Oskars Bartulis,2010,NHL,PHI,PHI,Philadelphia Flyers,D,24.404449151196214,24,0
+bassco01,Cody Bass,2010,NHL,OTT,OTT,Ottawa Senators,C,18.48333919070199,18,0
+beaglja01,Jay Beagle,2010,NHL,WAS,WAS,Washington Capitals,C,17.511730935088508,18,0
+beaucfr01,Francois Beauchemin,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,31.271866416822203,31,0
+beginst01,Steve Begin,2010,NHL,NAS,NAS,Nashville Predators,C,45.22570781744325,45,0
+belakwa01,Wade Belak,2010,NHL,NAS,NAS,Nashville Predators,D,51.918980258684634,52,0
+boldual01,Alexandre Bolduc,2010,NHL,VAN,VAN,Vancouver Canucks,C,25.11961480451465,25,0
+bollada01,Dave Bolland,2010,NHL,CHI,CHI,Chicago Blackhawks,C,39.17719824047134,39,0
+bollja01,Jared Boll,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,137.62518480147222,138,0
+boninni01,Nick Bonino,2010,NHL,AND,ANA,Anaheim Ducks,C,21.02453929718351,21,0
+boogade01,Derek Boogaard,2010,NHL,NYR,NYR,New York Rangers,L,87.02060448563194,87,0
+boothda01,David Booth,2010,NHL,FLO,FLO,Florida Panthers,L,24.69755614559561,25,0
+bennja01,Jamie Benn,2010,NHL,DAL,DAL,Dallas Stars,L,44.3224317087694,44,0
+benoian01,Andre Benoit,2010,NHL,OTT,OTT,Ottawa Senators,D,13.755411163549551,14,1
+bergema02,Marc-Andre Bergeron,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,24.65462831350321,25,0
+bergepa01,Patrice Bergeron,2010,NHL,BOS,BOS,Boston Bruins,C,23.4460408012206,23,0
+bergese01,Sean Bergenheim,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,49.198115663356454,49,0
+bergfni01,Nicklas Bergfors,2010,NHL,ATL,WPG,Atlanta Thrashers,R,16.614567327548453,17,0
+berglpa01,Patrik Berglund,2010,NHL,STL,STL,St. Louis Blues,C,20.64904633706722,21,0
+bernijo01,Jonathan Bernier,2010,NHL,LAK,LAK,Los Angeles Kings,G,1.5608289287048132,2,0
+bernist01,Steve Bernier,2010,NHL,FLO,FLO,Florida Panthers,R,32.53635336530963,33,0
+bertuto01,Todd Bertuzzi,2010,NHL,DET,DET,Detroit Red Wings,R,74.8461021872385,75,0
+boyceda01,Darryl Boyce,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,13.591770972288732,14,0
+boychjo01,Johnny Boychuk,2010,NHL,BOS,BOS,Boston Bruins,D,35.614671340276125,36,0
+boychza01,Zach Boychuk,2010,NHL,CAR,CAR,Carolina Hurricanes,C,16.802736506888074,17,0
+boyddu01,Dustin Boyd,2010,NHL,MTL,MTL,Montreal Canadiens,C,19.6748833717634,20,0
+boyesbr01,Brad Boyes,2010,NHL,STL,STL,St. Louis Blues,C,24.757138214612578,25,0
+boylebr01,Brian Boyle,2010,NHL,NYR,NYR,New York Rangers,C,41.53853587314767,42,0
+boyleda01,Dan Boyle,2010,NHL,SJS,SJS,San Jose Sharks,D,49.32026125870817,49,0
+bissopa01,Paul Bissonnette,2010,NHL,PHO,PHO,Phoenix Coyotes,L,106.52146030534288,107,0
+blakeja01,Jason Blake,2010,NHL,AND,ANA,Anaheim Ducks,C,33.32727842059083,33,0
+bliznma01,Mario Bliznak,2010,NHL,VAN,VAN,Vancouver Canucks,C,16.858323014563737,17,0
+blumjo02,Jonathon Blum,2010,NHL,NAS,NAS,Nashville Predators,D,14.39472199221511,14,1
+blundmi01,Michael Blunden,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,67.24994129744996,67,0
+bobrose01,Sergei Bobrovsky,2010,NHL,PHI,PHI,Philadelphia Flyers,G,13.664880635767139,14,1
+bodietr01,Troy Bodie,2010,NHL,AND,ANA,Anaheim Ducks,R,80.74425366787118,81,0
+boedkmi01,Mikkel Boedker,2010,NHL,PHO,PHO,Phoenix Coyotes,L,17.049745000219904,17,0
+bogosza01,Zach Bogosian,2010,NHL,ATL,WPG,Atlanta Thrashers,D,56.87851473240157,57,0
+breweer01,Eric Brewer,2010,NHL,STL,STL,St. Louis Blues,D,43.942428853290714,44,0
+brierda01,Danny Briere,2010,NHL,PHI,PHI,Philadelphia Flyers,C,50.58281543186022,51,0
+brodema01,Martin Brodeur,2010,NHL,NJD,NJD,New Jersey Devils,G,6.772498406353117,7,0
+brodemi01,Mike Brodeur,2010,NHL,OTT,OTT,Ottawa Senators,G,1.4702437275981337,1,0
+broditj01,T.J. Brodie,2010,NHL,CAL,CAL,Calgary Flames,D,15.102415542507119,15,1
+brodzky01,Kyle Brodziak,2010,NHL,MIN,MIN,Minnesota Wild,C,24.24037567654599,24,0
+brooksh01,Sheldon Brookbank,2010,NHL,AND,ANA,Anaheim Ducks,D,83.25258553405072,83,0
+brophev01,Evan Brophey,2010,NHL,CHI,CHI,Chicago Blackhawks,C,13.699452327514832,14,1
+bouchbr01,Brian Boucher,2010,NHL,PHI,PHI,Philadelphia Flyers,G,2.028348072583408,2,0
+bouchpi02,Pierre-Marc Bouchard,2010,NHL,MIN,MIN,Minnesota Wild,C,16.62932602104355,17,0
+bouilfr01,Francis Bouillon,2010,NHL,NAS,NAS,Nashville Predators,D,42.77233879353017,43,0
+boulter01,Eric Boulton,2010,NHL,ATL,WPG,Atlanta Thrashers,L,101.19857769141746,101,0
+boumala01,Lance Bouma,2010,NHL,CAL,CAL,Calgary Flames,C,15.102415542507119,15,1
+bourqre01,Rene Bourque,2010,NHL,CAL,CAL,Calgary Flames,L,64.10616681204401,64,0
+bouwmja01,Jay Bouwmeester,2010,NHL,CAL,CAL,Calgary Flames,D,50.20105177191803,50,0
+bowmadr01,Drayson Bowman,2010,NHL,CAR,CAR,Carolina Hurricanes,C,19.345841121662758,19,0
+budajpe01,Peter Budaj,2010,NHL,COL,COL,Colorado Avalanche,G,2.3095546362750246,2,0
+burisad01,Adam Burish,2010,NHL,DAL,DAL,Dallas Stars,C,76.27211329741813,76,0
+burmial01,Alexander Burmistrov,2010,NHL,ATL,WPG,Atlanta Thrashers,C,17.06227796111624,17,1
+burnsbr01,Brent Burns,2010,NHL,MIN,MIN,Minnesota Wild,D,39.807563133382004,40,0
+burroal01,Alexandre Burrows,2010,NHL,VAN,VAN,Vancouver Canucks,L,108.83154759542192,109,0
+butlebo01,Bobby Butler,2010,NHL,OTT,OTT,Ottawa Senators,L,16.95754107337196,17,0
+butlech01,Chris Butler,2010,NHL,BUF,BUF,Buffalo Sabres,D,25.516107782878457,26,0
+byfugdu01,Dustin Byfuglien,2010,NHL,ATL,WPG,Atlanta Thrashers,D,72.30677087325859,72,0
+byronpa01,Paul Byron,2010,NHL,BUF,BUF,Buffalo Sabres,C,14.39472199221511,14,1
+callajo02,Joe Callahan,2010,NHL,FLO,FLO,Florida Panthers,D,16.195825242712328,16,0
+boyntni01,Nick Boynton,2010,NHL,CHI,CHI,Chicago Blackhawks,D,74.3295962468022,74,0
+bozakty01,Tyler Bozak,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,15.858530207393125,16,0
+bradlma01,Matt Bradley,2010,NHL,WAS,WAS,Washington Capitals,R,44.709415547089044,45,0
+brassde01,Derick Brassard,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,40.872041360470504,41,0
+braunju01,Justin Braun,2010,NHL,SJS,SJS,San Jose Sharks,D,13.666230235399299,14,1
+brentti01,Tim Brent,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,16.632436717892144,17,0
+campbbr02,Brian Campbell,2010,NHL,CHI,CHI,Chicago Blackhawks,D,22.71453515180217,23,0
+campbgr01,Gregory Campbell,2010,NHL,BOS,BOS,Boston Bruins,C,57.15381714274465,57,0
+campoch01,Chris Campoli,2010,NHL,OTT,OTT,Ottawa Senators,D,24.003742065958686,24,0
+caputlu01,Luca Caputi,2010,NHL,TOR,TOR,Toronto Maple Leafs,L,21.811188596748305,22,0
+carcida01,Daniel Carcillo,2010,NHL,PHI,PHI,Philadelphia Flyers,L,193.47376144146307,193,0
+carknma01,Matt Carkner,2010,NHL,OTT,OTT,Ottawa Senators,D,113.51283926130583,114,0
+carlema01,Matt Carle,2010,NHL,PHI,PHI,Philadelphia Flyers,D,22.730537423149205,23,0
+carlsjo01,John Carlson,2010,NHL,WAS,WAS,Washington Capitals,D,21.056295801895754,21,0
+caronjo01,Jordan Caron,2010,NHL,BOS,BOS,Boston Bruins,R,15.102415542507119,15,1
+carsobr01,Brett Carson,2010,NHL,CAR,CAR,Carolina Hurricanes,D,18.382916295262373,18,0
+brouwtr01,Troy Brouwer,2010,NHL,CHI,CHI,Chicago Blackhawks,R,57.312140849579116,57,0
+browndu01,Dustin Brown,2010,NHL,LAK,LAK,Los Angeles Kings,R,46.52719842425138,47,0
+brownmi02,Mike Brown,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,94.01765193414656,94,0
+brulegi01,Gilbert Brule,2010,NHL,EDM,EDM,Edmonton Oilers,C,42.11541047038566,42,0
+brunean01,Andrew Brunette,2010,NHL,MIN,MIN,Minnesota Wild,L,17.70959455025219,18,0
+bryzgil01,Ilya Bryzgalov,2010,NHL,PHO,PHO,Phoenix Coyotes,G,4.239253734660254,4,0
+charazd01,Zdeno Chara,2010,NHL,BOS,BOS,Boston Bruins,D,77.46669813517036,77,0
+chimeja01,Jason Chimera,2010,NHL,WAS,WAS,Washington Capitals,L,70.26077900330722,70,0
+chipcky01,Kyle Chipchura,2010,NHL,AND,ANA,Anaheim Ducks,C,46.153916967848616,46,0
+chornta01,Taylor Chorney,2010,NHL,EDM,EDM,Edmonton Oilers,D,19.508436156946917,20,0
+chriser01,Erik Christensen,2010,NHL,NYR,NYR,New York Rangers,C,25.099226557621204,25,0
+clarkbr01,Brett Clark,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,25.854192696257574,26,0
+clarkch01,Chris Clark,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,38.82450585103659,39,0
+clarkda03,David Clarkson,2010,NHL,NJD,NJD,New Jersey Devils,R,122.40253129157107,122,0
+clearda01,Daniel Cleary,2010,NHL,DET,DET,Detroit Red Wings,L,27.700437839258793,28,0
+clemmsc01,Scott Clemmensen,2010,NHL,FLO,FLO,Florida Panthers,G,1.606332711571439,2,0
+cliffky01,Kyle Clifford,2010,NHL,LAK,LAK,Los Angeles Kings,L,17.06227796111624,17,1
+climima01,Matt Climie,2010,NHL,PHO,PHO,Phoenix Coyotes,G,1.4854936535644372,1,0
+callary01,Ryan Callahan,2010,NHL,NYR,NYR,New York Rangers,R,42.781674884260845,43,0
+calvema01,Matt Calvert,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,14.39472199221511,14,1
+cammami01,Michael Cammalleri,2010,NHL,MTL,MTL,Montreal Canadiens,C,24.246788680998616,24,0
+campama01,Matt Campanale,2010,NHL,NYI,NYI,New York Islanders,D,13.664880635767139,14,1
+cluttca01,Cal Clutterbuck,2010,NHL,MIN,MIN,Minnesota Wild,R,51.399236492113594,51,0
+coburbr01,Braydon Coburn,2010,NHL,PHI,PHI,Philadelphia Flyers,D,57.606992712479666,58,0
+coglian01,Andrew Cogliano,2010,NHL,EDM,EDM,Edmonton Oilers,C,23.63112929083676,24,0
+cohenco01,Colby Cohen,2010,NHL,COL,COL,Colorado Avalanche,D,14.39472199221511,14,1
+colaica01,Carlo Colaiacovo,2010,NHL,STL,STL,St. Louis Blues,D,40.884723100439935,41,0
+colbojo01,Joe Colborne,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,15.102415542507119,15,1
+coleer01,Erik Cole,2010,NHL,CAR,CAR,Carolina Hurricanes,L,43.524241218412186,44,0
+coleia01,Ian Cole,2010,NHL,STL,STL,St. Louis Blues,D,14.39472199221511,14,1
+collije01,Jeremy Colliton,2010,NHL,NYI,NYI,New York Islanders,C,13.62258527890014,14,0
+collise01,Sean Collins,2010,NHL,WAS,WAS,Washington Capitals,D,19.23082644174355,19,0
+comeabl01,Blake Comeau,2010,NHL,NYI,NYI,New York Islanders,R,38.61026651025063,39,0
+commomi01,Mike Commodore,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,68.17712011283956,68,0
+comrimi01,Mike Comrie,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,36.863262683341354,37,0
+condrer01,Erik Condra,2010,NHL,OTT,OTT,Ottawa Senators,R,13.699452327514832,14,1
+carteje01,Jeff Carter,2010,NHL,PHI,PHI,Philadelphia Flyers,C,47.52055485182441,48,0
+cartery01,Ryan Carter,2010,NHL,AND,ANA,Anaheim Ducks,C,40.040571624002645,40,0
+connoti01,Tim Connolly,2010,NHL,BUF,BUF,Buffalo Sabres,C,24.822998383333992,25,0
+conrocr01,Craig Conroy,2010,NHL,CAL,CAL,Calgary Flames,C,30.45922008244966,30,0
+cookema01,Matt Cooke,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,80.56681168175538,81,0
+cormipa01,Patrice Cormier,2010,NHL,ATL,WPG,Atlanta Thrashers,C,15.102415542507119,15,1
+correma01,Matthew Corrente,2010,NHL,NJD,NJD,New Jersey Devils,D,47.53420019098485,48,0
+corvojo01,Joe Corvo,2010,NHL,CAR,CAR,Carolina Hurricanes,D,20.27409192567932,20,0
+coutulo01,Logan Couture,2010,NHL,SJS,SJS,San Jose Sharks,C,18.262029000456774,18,0
+crabbjo01,Joey Crabb,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,18.30126586599222,18,0
+crackad01,Adam Cracknell,2010,NHL,STL,STL,St. Louis Blues,R,13.699452327514832,14,1
+craigry01,Ryan Craig,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,32.786957131440225,33,0
+crawfco01,Corey Crawford,2010,NHL,CHI,CHI,Chicago Blackhawks,G,1.4929232119336595,1,0
+crombbj01,B.J. Crombeen,2010,NHL,STL,STL,St. Louis Blues,R,118.84018153867939,119,0
+crosbsi01,Sidney Crosby,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,63.81824383677011,64,0
+cullema01,Matt Cullen,2010,NHL,MIN,MIN,Minnesota Wild,C,29.18798669266545,29,0
+clitsgr01,Grant Clitsome,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,18.20153447005685,18,0
+clowery01,Ryane Clowe,2010,NHL,SJS,SJS,San Jose Sharks,L,86.53129468473253,87,0
+cumisky01,Kyle Cumiskey,2010,NHL,COL,COL,Colorado Avalanche,D,22.845530854313644,23,0
+dacosst01,Stephane Da Costa,2010,NHL,OTT,OTT,Ottawa Senators,R,14.39472199221511,14,1
+dadonev01,Evgeny Dadonov,2010,NHL,FLO,FLO,Florida Panthers,R,17.604669208374904,18,0
+dagosma01,Matt D'Agostini,2010,NHL,STL,STL,St. Louis Blues,R,22.309396451597063,22,0
+daleytr01,Trevor Daley,2010,NHL,DAL,DAL,Dallas Stars,D,45.019528106457166,45,0
+dalpeza01,Zac Dalpe,2010,NHL,CAR,CAR,Carolina Hurricanes,C,14.39472199221511,14,1
+darchma01,Mathieu Darche,2010,NHL,MTL,MTL,Montreal Canadiens,L,15.781361182978214,16,0
+datsypa01,Pavel Datsyuk,2010,NHL,DET,DET,Detroit Red Wings,C,20.965763308019135,21,0
+dawesni01,Nigel Dawes,2010,NHL,ATL,WPG,Atlanta Thrashers,L,21.47673772775493,21,0
+dekanma01,Mark Dekanich,2010,NHL,NAS,NAS,Nashville Predators,G,13.699452327514832,14,1
+dellast01,Stefan Della Rovere,2010,NHL,STL,STL,St. Louis Blues,L,15.102415542507119,15,1
+delzomi01,Michael Del Zotto,2010,NHL,NYR,NYR,New York Rangers,D,35.964182110614395,36,0
+demerja02,Jason Demers,2010,NHL,SJS,SJS,San Jose Sharks,D,26.10446710912613,26,0
+desbigu01,Guillaume Desbiens,2010,NHL,VAN,VAN,Vancouver Canucks,D,22.48193925704991,22,0
+conklty01,Ty Conklin,2010,NHL,STL,STL,St. Louis Blues,G,5.394977570047001,5,0
+connech01,Chris Conner,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,15.891112839432594,16,0
+desjaan01,Andrew Desjardins,2010,NHL,SJS,SJS,San Jose Sharks,C,13.699452327514832,14,1
+desjace01,Cedrick Desjardins,2010,NHL,TBL,TBL,Tampa Bay Lightning,G,13.699452327514832,14,1
+dibenju01,Justin DiBenedetto,2010,NHL,NYI,NYI,New York Islanders,L,13.664880635767139,14,1
+dipieri01,Rick DiPietro,2010,NHL,NYI,NYI,New York Islanders,G,8.892178942451666,9,0
+doansh01,Shane Doan,2010,NHL,PHO,PHO,Phoenix Coyotes,R,45.068890075810316,45,0
+doornja01,Jamie Doornbosch,2010,NHL,NYI,NYI,New York Islanders,D,15.102415542507119,15,1
+dorsede01,Derek Dorsett,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,109.36188534266486,109,0
+doughdr01,Drew Doughty,2010,NHL,LAK,LAK,Los Angeles Kings,D,52.229500185229824,52,0
+dowelja01,Jacob Dowell,2010,NHL,CHI,CHI,Chicago Blackhawks,C,27.10224186043908,27,0
+downist01,Steve Downie,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,161.1331574104601,161,0
+drapekr01,Kris Draper,2010,NHL,DET,DET,Detroit Red Wings,C,35.19336362965443,35,0
+drazeni01,Nicholas Drazenovic,2010,NHL,STL,STL,St. Louis Blues,C,13.666230235399299,14,1
+drewida01,Davis Drewiske,2010,NHL,LAK,LAK,Los Angeles Kings,D,20.95711949040528,21,0
+drurych01,Chris Drury,2010,NHL,NYR,NYR,New York Rangers,C,29.650816125491485,30,0
+dubinbr01,Brandon Dubinsky,2010,NHL,NYR,NYR,New York Rangers,C,68.97910469917008,69,0
+cullija01,Jassen Cullimore,2010,NHL,CHI,CHI,Chicago Blackhawks,D,26.779502617096426,27,0
+emmerco01,Cory Emmerton,2010,NHL,DET,DET,Detroit Red Wings,C,13.664880635767139,14,1
+dubnyde01,Devan Dubnyk,2010,NHL,EDM,EDM,Edmonton Oilers,G,1.8060697331268327,2,0
+duchema01,Matt Duchene,2010,NHL,COL,COL,Colorado Avalanche,C,22.440151906389048,22,0
+ducomi01,Mike Duco,2010,NHL,FLO,FLO,Florida Panthers,L,85.18379302498103,85,0
+dumonjp01,J.P. Dumont,2010,NHL,NAS,NAS,Nashville Predators,R,24.899585740603907,25,0
+duponbr01,Brodie Dupont,2010,NHL,NYR,NYR,New York Rangers,C,13.666230235399299,14,1
+dupuipa01,Pascal Dupuis,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,22.207447668328232,22,0
+dupuiph01,Philippe Dupuis,2010,NHL,COL,COL,Colorado Avalanche,C,19.24556477746789,19,0
+dvorara01,Radek Dvorak,2010,NHL,FLO,FLO,Florida Panthers,R,24.032387485669116,24,0
+dwyerpa01,Patrick Dwyer,2010,NHL,CAR,CAR,Carolina Hurricanes,R,15.844701239053455,16,0
+eagerbe01,Ben Eager,2010,NHL,ATL,WPG,Atlanta Thrashers,L,118.23636317436168,118,0
+earlro01,Robbie Earl,2010,NHL,MIN,MIN,Minnesota Wild,L,15.697091114688753,16,0
+eatonma01,Mark Eaton,2010,NHL,NYI,NYI,New York Islanders,D,24.110126287192625,24,0
+eavespa01,Patrick Eaves,2010,NHL,DET,DET,Detroit Red Wings,R,22.528807509674007,23,0
+ebbetan01,Andrew Ebbett,2010,NHL,PHO,PHO,Phoenix Coyotes,C,17.042271411242975,17,0
+deshada01,David Desharnais,2010,NHL,MTL,MTL,Montreal Canadiens,C,15.745264520952968,16,0
+ellisma02,Matt Ellis,2010,NHL,BUF,BUF,Buffalo Sabres,L,17.823392587299168,18,0
+winnida01,Daniel Winnik,2010,NHL,COL,COL,Colorado Avalanche,C,28.52658825795425,29,0
+wishaty01,Ty Wishart,2010,NHL,NYI,NYI,New York Islanders,D,15.207681777807585,15,0
+wisnija01,James Wisniewski,2010,NHL,NYI,NYI,New York Islanders,D,62.55467760342081,63,0
+wellwer01,Eric Wellwood,2010,NHL,PHI,PHI,Philadelphia Flyers,L,15.102415542507119,15,1
+wellwky01,Kyle Wellwood,2010,NHL,SJS,SJS,San Jose Sharks,C,16.48156282378461,16,0
+westgke01,Kevin Westgarth,2010,NHL,LAK,LAK,Los Angeles Kings,R,16.813336161650444,17,0
+wheelbl01,Blake Wheeler,2010,NHL,BOS,BOS,Boston Bruins,R,47.25086327146982,47,0
+whiteco01,Colin White,2010,NHL,NJD,NJD,New Jersey Devils,D,38.7433524083225,39,0
+whiteia01,Ian White,2010,NHL,CAL,CAL,Calgary Flames,D,44.223806018419324,44,0
+whitery01,Ryan White,2010,NHL,MTL,MTL,Montreal Canadiens,R,22.31164786079088,22,0
+whiteto02,Todd White,2010,NHL,NYR,NYR,New York Rangers,C,24.68233147185325,25,0
+whitnra01,Ray Whitney,2010,NHL,PHO,PHO,Phoenix Coyotes,L,24.892599996156804,25,0
+whitnry01,Ryan Whitney,2010,NHL,EDM,EDM,Edmonton Oilers,D,54.383705359251834,54,0
+emeryra01,Ray Emery,2010,NHL,AND,ANA,Anaheim Ducks,G,7.164902706199019,7,0
+emingst01,Steve Eminger,2010,NHL,NYR,NYR,New York Rangers,D,28.457177485029185,28,0
+falkju01,Justin Falk,2010,NHL,MIN,MIN,Minnesota Wild,D,18.29434506706965,18,0
+faynema01,Mark Fayne,2010,NHL,NJD,NJD,New Jersey Devils,D,13.666230235399299,14,1
+fedotru01,Ruslan Fedotenko,2010,NHL,NYR,NYR,New York Rangers,L,38.060367599623014,38,0
+fehrer01,Eric Fehr,2010,NHL,WAS,WAS,Washington Capitals,R,23.583991480564432,24,0
+ferenan01,Andrew Ference,2010,NHL,BOS,BOS,Boston Bruins,D,28.2885716211083,28,0
+ferribe01,Benn Ferriero,2010,NHL,SJS,SJS,San Jose Sharks,C,18.15892405967007,18,0
+eberljo01,Jordan Eberle,2010,NHL,EDM,EDM,Edmonton Oilers,C,15.102415542507119,15,1
+eckfoty01,Tyler Eckford,2010,NHL,NJD,NJD,New Jersey Devils,D,31.053241477407436,31,0
+edleral01,Alexander Edler,2010,NHL,VAN,VAN,Vancouver Canucks,D,43.817333918509206,44,0
+ehrhoch01,Christian Ehrhoff,2010,NHL,VAN,VAN,Vancouver Canucks,D,47.29070763776007,47,0
+ekmanol01,Oliver Ekman-Larsson,2010,NHL,PHO,PHO,Phoenix Coyotes,D,17.06227796111624,17,1
+eliaspa01,Patrik Elias,2010,NHL,NJD,NJD,New Jersey Devils,L,33.106234876187244,33,0
+ellerke01,Keaton Ellerby,2010,NHL,FLO,FLO,Florida Panthers,D,17.877770860051445,18,0
+ellerla01,Lars Eller,2010,NHL,MTL,MTL,Montreal Canadiens,C,19.576035368400593,20,0
+elliobr01,Brian Elliott,2010,NHL,OTT,OTT,Ottawa Senators,G,2.2876097012720304,2,0
+ellisda01,Dan Ellis,2010,NHL,TBL,TBL,Tampa Bay Lightning,G,2.389083009076569,2,0
+foligni01,Nick Foligno,2010,NHL,OTT,OTT,Ottawa Senators,L,49.123822459862325,49,0
+footead01,Adam Foote,2010,NHL,COL,COL,Colorado Avalanche,D,51.74011689577376,52,0
+forsbpe01,Peter Forsberg,2010,NHL,COL,COL,Colorado Avalanche,C,23.261892948493404,23,0
+fosteku01,Kurtis Foster,2010,NHL,EDM,EDM,Edmonton Oilers,D,39.51137488869277,40,0
+fowleca01,Cam Fowler,2010,NHL,AND,ANA,Anaheim Ducks,D,17.06227796111624,17,1
+fransco01,Cody Franson,2010,NHL,NAS,NAS,Nashville Predators,D,21.514011153445693,22,0
+engelde01,Deryk Engelland,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,38.32116699191411,38,0
+engqvan01,Andreas Engqvist,2010,NHL,MTL,MTL,Montreal Canadiens,C,13.666230235399299,14,1
+ennisty01,Tyler Ennis,2010,NHL,BUF,BUF,Buffalo Sabres,C,22.58701188828136,23,0
+enrotjh01,Jhonas Enroth,2010,NHL,BUF,BUF,Buffalo Sabres,G,1.5790919686273424,2,0
+enstrto01,Tobias Enstrom,2010,NHL,ATL,WPG,Atlanta Thrashers,D,36.44085781589924,36,0
+eratma01,Martin Erat,2010,NHL,NAS,NAS,Nashville Predators,L,43.070845968361425,43,0
+ericsjo01,Jonathan Ericsson,2010,NHL,DET,DET,Detroit Red Wings,D,37.578017058234785,38,0
+erikslo01,Loui Eriksson,2010,NHL,DAL,DAL,Dallas Stars,L,23.994455995952993,24,0
+erskijo01,John Erskine,2010,NHL,WAS,WAS,Washington Capitals,D,68.35540707462873,68,0
+faheybr01,Brian Fahey,2010,NHL,WAS,WAS,Washington Capitals,D,13.858052801774807,14,1
+gagnesa01,Sam Gagner,2010,NHL,EDM,EDM,Edmonton Oilers,C,37.4473742356703,37,0
+gagnesi01,Simon Gagne,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,30.88399213593982,31,0
+gagnoaa01,Aaron Gagnon,2010,NHL,DAL,DAL,Dallas Stars,C,16.444136728007706,16,0
+galiatj01,T.J. Galiardi,2010,NHL,COL,COL,Colorado Avalanche,L,26.282209085870985,26,0
+garonma01,Mathieu Garon,2010,NHL,CBS,CBS,Columbus Blue Jackets,G,4.220691492572029,4,0
+garrija01,Jason Garrison,2010,NHL,FLO,FLO,Florida Panthers,D,22.456221769646348,22,0
+gauncca01,Cameron Gaunce,2010,NHL,COL,COL,Colorado Avalanche,D,15.102415542507119,15,1
+gaustpa01,Paul Gaustad,2010,NHL,BUF,BUF,Buffalo Sabres,C,72.78247736207558,73,0
+festebr01,Brett Festerling,2010,NHL,AND,ANA,Anaheim Ducks,D,21.35021052346393,21,0
+fiddlve01,Vern Fiddler,2010,NHL,PHO,PHO,Phoenix Coyotes,C,36.237311820512886,36,0
+filatni01,Nikita Filatov,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,19.654964211266464,20,0
+filppva01,Valtteri Filppula,2010,NHL,DET,DET,Detroit Red Wings,C,29.22557898021432,29,0
+fishemi01,Mike Fisher,2010,NHL,OTT,OTT,Ottawa Senators,C,55.03207197561873,55,0
+fistrma01,Mark Fistric,2010,NHL,DAL,DAL,Dallas Stars,D,56.839985324055476,57,0
+fleisto01,Tomas Fleischmann,2010,NHL,WAS,WAS,Washington Capitals,L,22.86028157077213,23,0
+fleurma01,Marc-Andre Fleury,2010,NHL,PIT,PIT,Pittsburgh Penguins,G,7.005436312114589,7,0
+gillha01,Hal Gill,2010,NHL,MTL,MTL,Montreal Canadiens,D,51.69783543537183,52,0
+gillico01,Colton Gillies,2010,NHL,MIN,MIN,Minnesota Wild,C,14.945612651768677,15,0
+gillitr01,Trevor Gillies,2010,NHL,NYI,NYI,New York Islanders,L,72.20587203261125,72,0
+gilroma01,Matt Gilroy,2010,NHL,NYR,NYR,New York Rangers,D,23.995883419266864,24,0
+giontbr01,Brian Gionta,2010,NHL,MTL,MTL,Montreal Canadiens,R,27.41315344723732,27,0
+giontst01,Stephen Gionta,2010,NHL,NJD,NJD,New Jersey Devils,R,13.755411163549551,14,1
+giordma01,Mark Giordano,2010,NHL,CAL,CAL,Calgary Flames,D,62.65919196656441,63,0
+girarda01,Dan Girardi,2010,NHL,NYR,NYR,New York Rangers,D,39.9582929528265,40,0
+giroual01,Alexandre Giroux,2010,NHL,EDM,EDM,Edmonton Oilers,C,18.419157432636993,18,0
+franzjo01,Johan Franzen,2010,NHL,DET,DET,Detroit Red Wings,C,34.27289581930675,34,0
+fraseco01,Colin Fraser,2010,NHL,EDM,EDM,Edmonton Oilers,C,43.22800277719185,43,0
+frasema01,Mark Fraser,2010,NHL,NJD,NJD,New Jersey Devils,D,40.269609357839535,40,0
+frattma01,Matt Frattin,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,13.664880635767139,14,1
+frolimi01,Michael Frolik,2010,NHL,FLO,FLO,Florida Panthers,C,42.73004915654699,43,0
+froloal01,Alexander Frolov,2010,NHL,NYR,NYR,New York Rangers,L,25.011807025883225,25,0
+gaborma01,Marian Gaborik,2010,NHL,NYR,NYR,New York Rangers,R,37.5211668535777,38,0
+goligal01,Alex Goligoski,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,23.85852982957416,24,0
+gomezsc01,Scott Gomez,2010,NHL,MTL,MTL,Montreal Canadiens,C,44.92599879280847,45,0
+gonchse01,Sergei Gonchar,2010,NHL,OTT,OTT,Ottawa Senators,D,44.0319000083625,44,0
+gordoan01,Andrew Gordon,2010,NHL,WAS,WAS,Washington Capitals,R,16.35016911275768,16,0
+gordobo01,Boyd Gordon,2010,NHL,WAS,WAS,Washington Capitals,R,17.736639469232305,18,0
+gorgejo01,Josh Gorges,2010,NHL,MTL,MTL,Montreal Canadiens,D,37.24827673369197,37,0
+grabnmi01,Michael Grabner,2010,NHL,NYI,NYI,New York Islanders,R,20.84550004368788,21,0
+grabomi01,Mikhail Grabovski,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,35.42551963273145,35,0
+grachev01,Evgeny Grachev,2010,NHL,NYR,NYR,New York Rangers,C,15.102415542507119,15,1
+geoffbl01,Blake Geoffrion,2010,NHL,NAS,NAS,Nashville Predators,L,13.664880635767139,14,1
+gerbema01,Martin Gerber,2010,NHL,EDM,EDM,Edmonton Oilers,G,4.86727784710431,5,0
+gerbena01,Nathan Gerbe,2010,NHL,BUF,BUF,Buffalo Sabres,C,20.599269747701246,21,0
+gervabr01,Bruno Gervais,2010,NHL,NYI,NYI,New York Islanders,D,27.462268729455282,27,0
+getzlry01,Ryan Getzlaf,2010,NHL,AND,ANA,Anaheim Ducks,C,77.79635038187268,78,0
+gigueje01,Jean-Sebastien Giguere,2010,NHL,TOR,TOR,Toronto Maple Leafs,G,4.536327236185341,5,0
+gilbeto01,Tom Gilbert,2010,NHL,EDM,EDM,Edmonton Oilers,D,20.817976002679547,21,0
+griermi01,Mike Grier,2010,NHL,BUF,BUF,Buffalo Sabres,R,20.28167283914369,20,0
+grossni01,Niklas Grossman,2010,NHL,DAL,DAL,Dallas Stars,D,31.4652794173311,31,0
+guenina01,Nate Guenin,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,17.34012935176924,17,0
+gunnaca01,Carl Gunnarsson,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,18.22480427858627,18,0
+gustaer01,Erik Gustafsson,2010,NHL,PHI,PHI,Philadelphia Flyers,D,13.664880635767139,14,1
+gustajo01,Jonas Gustavsson,2010,NHL,TOR,TOR,Toronto Maple Leafs,G,2.8435696414052467,3,0
+hagmani01,Niklas Hagman,2010,NHL,CAL,CAL,Calgary Flames,L,23.32264372732984,23,0
+hainsro01,Ron Hainsey,2010,NHL,ATL,WPG,Atlanta Thrashers,D,33.24731700873876,33,0
+halakja01,Jaroslav Halak,2010,NHL,STL,STL,St. Louis Blues,G,2.2535158162351396,2,0
+haleda01,David Hale,2010,NHL,OTT,OTT,Ottawa Senators,D,31.97737866452765,32,0
+giroucl01,Claude Giroux,2010,NHL,PHI,PHI,Philadelphia Flyers,R,24.413266271648457,24,0
+glassta01,Tanner Glass,2010,NHL,VAN,VAN,Vancouver Canucks,L,84.64102432460888,85,0
+gleasti01,Tim Gleason,2010,NHL,CAR,CAR,Carolina Hurricanes,D,64.50400808388085,65,0
+glenccu01,Curtis Glencross,2010,NHL,CAL,CAL,Calgary Flames,L,48.22759548435084,48,0
+gocma01,Marcel Goc,2010,NHL,NAS,NAS,Nashville Predators,C,18.0149718735598,18,0
+godarer01,Eric Godard,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,99.93456904122122,100,0
+hamhuda01,Dan Hamhuis,2010,NHL,VAN,VAN,Vancouver Canucks,D,49.80949919265021,50,0
+hamilza01,Zach Hamill,2010,NHL,BOS,BOS,Boston Bruins,C,18.387238188587677,18,0
+hamontr01,Travis Hamonic,2010,NHL,NYI,NYI,New York Islanders,D,15.102415542507119,15,1
+hamrlro01,Roman Hamrlik,2010,NHL,MTL,MTL,Montreal Canadiens,D,48.00294658334346,48,0
+handzmi01,Michal Handzus,2010,NHL,LAK,LAK,Los Angeles Kings,C,34.10605617646579,34,0
+hannasc01,Scott Hannan,2010,NHL,COL,COL,Colorado Avalanche,D,34.089374058249575,34,0
+hanseja01,Jannik Hansen,2010,NHL,VAN,VAN,Vancouver Canucks,L,22.079879469696774,22,0
+hansoch01,Christian Hanson,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,22.285362753897385,22,0
+hanzama01,Martin Hanzal,2010,NHL,PHO,PHO,Phoenix Coyotes,C,60.06519441479185,60,0
+harjujo01,Johan Harju,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,13.699452327514832,14,1
+gragnma01,Marc-Andre Gragnani,2010,NHL,BUF,BUF,Buffalo Sabres,L,25.377583167591084,25,0
+greenan01,Andy Greene,2010,NHL,NJD,NJD,New Jersey Devils,D,20.693186128491607,21,0
+greenco01,Colin Greening,2010,NHL,OTT,OTT,Ottawa Senators,C,13.699452327514832,14,1
+greenjo01,Josh Green,2010,NHL,AND,ANA,Anaheim Ducks,L,13.943824647034974,14,0
+greenma01,Matt Greene,2010,NHL,LAK,LAK,Los Angeles Kings,D,74.39409387178299,74,0
+greenmi03,Mike Green,2010,NHL,WAS,WAS,Washington Capitals,D,55.665810496421955,56,0
+heatlda01,Dany Heatley,2010,NHL,SJS,SJS,San Jose Sharks,R,54.719639507776265,55,0
+hechtjo01,Jochen Hecht,2010,NHL,BUF,BUF,Buffalo Sabres,C,32.07019307476255,32,0
+hedbejo01,Johan Hedberg,2010,NHL,NJD,NJD,New Jersey Devils,G,7.839869334977408,8,0
+hedmavi01,Victor Hedman,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,75.4917553550872,75,0
+hejdaja01,Jan Hejda,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,36.97072643834848,37,0
+hejdumi01,Milan Hejduk,2010,NHL,COL,COL,Colorado Avalanche,R,19.12153860009995,19,0
+helmda01,Darren Helm,2010,NHL,DET,DET,Detroit Red Wings,C,21.18598447998366,21,0
+hemskal01,Ales Hemsky,2010,NHL,EDM,EDM,Edmonton Oilers,R,22.234395739350113,22,0
+hendrjo02,Jordan Hendry,2010,NHL,CHI,CHI,Chicago Blackhawks,D,19.22530651505095,19,0
+hendrma01,Matt Hendricks,2010,NHL,WAS,WAS,Washington Capitals,C,63.61459961620956,64,0
+henriad01,Adam Henrique,2010,NHL,NJD,NJD,New Jersey Devils,C,15.102415542507119,15,1
+haleymi01,Michael Haley,2010,NHL,NYI,NYI,New York Islanders,C,69.28357306441524,69,0
+halisma01,Matt Halischuk,2010,NHL,NAS,NAS,Nashville Predators,R,16.817655805370737,17,0
+hallad01,Adam Hall,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,15.046450380653662,15,0
+hallta02,Taylor Hall,2010,NHL,EDM,EDM,Edmonton Oilers,L,17.06227796111624,17,1
+halpeje01,Jeff Halpern,2010,NHL,MTL,MTL,Montreal Canadiens,C,40.36148505721221,40,0
+hjalmni01,Niklas Hjalmarsson,2010,NHL,CHI,CHI,Chicago Blackhawks,D,22.455302724835644,22,0
+hnidysh01,Shane Hnidy,2010,NHL,BOS,BOS,Boston Bruins,D,56.81105854947802,57,0
+hodgsco01,Cody Hodgson,2010,NHL,VAN,VAN,Vancouver Canucks,C,15.102415542507119,15,1
+holdeni01,Nick Holden,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,13.666230235399299,14,1
+hollwry01,Ryan Hollweg,2010,NHL,PHO,PHO,Phoenix Coyotes,C,56.54408212074881,57,0
+holmsbe01,Ben Holmstrom,2010,NHL,PHI,PHI,Philadelphia Flyers,C,13.666230235399299,14,1
+holmsto01,Tomas Holmstrom,2010,NHL,DET,DET,Detroit Red Wings,L,44.814334280775576,45,0
+holosjo01,Jonas Holos,2010,NHL,COL,COL,Colorado Avalanche,D,13.666230235399299,14,1
+holtbbr01,Braden Holtby,2010,NHL,WAS,WAS,Washington Capitals,G,14.39472199221511,14,1
+holzeko01,Korbinian Holzer,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,13.664880635767139,14,1
+horcosh01,Shawn Horcoff,2010,NHL,EDM,EDM,Edmonton Oilers,C,38.58184324516595,39,0
+harrija01,Jay Harrison,2010,NHL,CAR,CAR,Carolina Hurricanes,D,52.97986155067071,53,0
+harrope01,Peter Harrold,2010,NHL,LAK,LAK,Los Angeles Kings,D,17.80322770141886,18,0
+hartite01,Teemu Hartikainen,2010,NHL,EDM,EDM,Edmonton Oilers,L,15.102415542507119,15,1
+hartnsc01,Scott Hartnell,2010,NHL,PHI,PHI,Philadelphia Flyers,R,130.34060914004388,130,0
+havlama01,Martin Havlat,2010,NHL,MIN,MIN,Minnesota Wild,L,30.877992347622154,31,0
+hossama01,Marian Hossa,2010,NHL,CHI,CHI,Chicago Blackhawks,R,30.417965763163515,30,0
+howarji01,Jimmy Howard,2010,NHL,DET,DET,Detroit Red Wings,G,2.6757401653290036,3,0
+hudleji01,Jiri Hudler,2010,NHL,DET,DET,Detroit Red Wings,C,14.943808742428406,15,0
+huntetr01,Trent Hunter,2010,NHL,NYI,NYI,New York Islanders,R,26.606666461559097,27,0
+hunwima01,Matt Hunwick,2010,NHL,BOS,BOS,Boston Bruins,D,24.082878738471308,24,0
+huselkr01,Kristian Huselius,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,34.14824277413097,34,0
+huskike01,Kent Huskins,2010,NHL,SJS,SJS,San Jose Sharks,D,39.85024686615222,40,0
+hutchan01,Andrew Hutchinson,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,15.853005274364321,16,0
+iginlja01,Jarome Iginla,2010,NHL,CAL,CAL,Calgary Flames,R,47.68849277819231,48,0
+ivanara01,Raitis Ivanans,2010,NHL,CAL,CAL,Calgary Flames,L,98.07475908792496,98,0
+jackmba01,Barret Jackman,2010,NHL,STL,STL,St. Louis Blues,D,79.03793670485723,79,0
+jackmti01,Tim Jackman,2010,NHL,CAL,CAL,Calgary Flames,R,93.2977159548557,93,0
+hensitj01,T.J. Hensick,2010,NHL,STL,STL,St. Louis Blues,C,15.54600083719005,16,0
+higgich01,Chris Higgins,2010,NHL,FLO,FLO,Florida Panthers,C,23.05587279736973,23,0
+hilleja01,Jack Hillen,2010,NHL,NYI,NYI,New York Islanders,D,40.47146252309952,40,0
+hillejo01,Jonas Hiller,2010,NHL,AND,ANA,Anaheim Ducks,G,2.275554336078133,2,0
+janssca01,Cam Janssen,2010,NHL,STL,STL,St. Louis Blues,R,110.32235507343097,110,0
+jeffrdu01,Dustin Jeffrey,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,16.723913592109042,17,0
+jessihu01,Hugh Jessiman,2010,NHL,FLO,FLO,Florida Panthers,R,13.755411163549551,14,1
+joensje01,Jesse Joensuu,2010,NHL,NYI,NYI,New York Islanders,R,17.966925854718582,18,0
+johanma03,Marcus Johansson,2010,NHL,WAS,WAS,Washington Capitals,C,15.102415542507119,15,1
+johnsbr02,Brent Johnson,2010,NHL,PIT,PIT,Pittsburgh Penguins,G,2.9879297512074707,3,0
+johnsch02,Chad Johnson,2010,NHL,NYR,NYR,New York Rangers,G,1.497617096074447,1,0
+johnser01,Erik Johnson,2010,NHL,STL,STL,St. Louis Blues,D,56.0352132653,56,0
+johnsja02,Jack Johnson,2010,NHL,LAK,LAK,Los Angeles Kings,D,52.84535471308328,53,0
+johnsni01,Nick Johnson,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,17.623670111988098,18,0
+johnsry01,Ryan Johnson,2010,NHL,CHI,CHI,Chicago Blackhawks,C,17.252309180381594,17,0
+jokinju01,Jussi Jokinen,2010,NHL,CAR,CAR,Carolina Hurricanes,L,28.977026889480136,29,0
+jokinol01,Olli Jokinen,2010,NHL,CAL,CAL,Calgary Flames,C,59.24861766558741,59,0
+hordida01,Darcy Hordichuk,2010,NHL,FLO,FLO,Florida Panthers,L,99.02829244154816,99,0
+hornqpa01,Patric Hornqvist,2010,NHL,NAS,NAS,Nashville Predators,R,40.49680428068993,40,0
+hortona01,Nathan Horton,2010,NHL,BOS,BOS,Boston Bruins,C,52.18576317292141,52,0
+jonesbl01,Blair Jones,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,14.607669438170468,15,0
+jonesda01,David Jones,2010,NHL,COL,COL,Colorado Avalanche,R,15.53740904420986,16,0
+jonesra01,Randy Jones,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,30.972332585842835,31,0
+jonesry01,Ryan Jones,2010,NHL,EDM,EDM,Edmonton Oilers,L,21.983189621281262,22,0
+josefja01,Jacob Josefson,2010,NHL,NJD,NJD,New Jersey Devils,C,17.06227796111624,17,1
+joslide01,Derek Joslin,2010,NHL,SJS,SJS,San Jose Sharks,D,19.50245989099882,20,0
+jovaned01,Ed Jovanovski,2010,NHL,PHO,PHO,Phoenix Coyotes,D,63.69721589373321,64,0
+jurcimi01,Milan Jurcina,2010,NHL,NYI,NYI,New York Islanders,D,40.072251286897,40,0
+kaberto01,Tomas Kaberle,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,22.640241430290956,23,0
+kadrina01,Nazem Kadri,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,18.0630420745473,18,0
+kaletpa01,Patrick Kaleta,2010,NHL,BUF,BUF,Buffalo Sabres,R,90.42616482736288,90,0
+kampfst01,Steven Kampfer,2010,NHL,BOS,BOS,Boston Bruins,D,13.664880635767139,14,1
+kaneev01,Evander Kane,2010,NHL,ATL,WPG,Atlanta Thrashers,C,64.94210908215355,65,0
+kanepa01,Patrick Kane,2010,NHL,CHI,CHI,Chicago Blackhawks,R,37.230823437984576,37,0
+jacquje01,Jean-Francois Jacques,2010,NHL,EDM,EDM,Edmonton Oilers,L,63.272226917628785,63,0
+janikdo01,Doug Janik,2010,NHL,DET,DET,Detroit Red Wings,D,40.15544865381387,40,0
+kopecto01,Tomas Kopecky,2010,NHL,CHI,CHI,Chicago Blackhawks,R,33.30588092786094,33,0
+karlser01,Erik Karlsson,2010,NHL,OTT,OTT,Ottawa Senators,D,26.095987691264874,26,0
+karlshe01,Henrik Karlsson,2010,NHL,CAL,CAL,Calgary Flames,G,13.755411163549551,14,1
+kassima01,Matt Kassian,2010,NHL,MIN,MIN,Minnesota Wild,L,13.699452327514832,14,1
+katicma01,Mark Katic,2010,NHL,NYI,NYI,New York Islanders,D,14.39472199221511,14,1
+keithdu01,Duncan Keith,2010,NHL,CHI,CHI,Chicago Blackhawks,D,49.60787623255743,50,0
+kellych01,Chris Kelly,2010,NHL,OTT,OTT,Ottawa Senators,C,35.46158901857092,35,0
+kenneti01,Tim Kennedy,2010,NHL,FLO,FLO,Florida Panthers,L,43.876140662782454,44,0
+kennety01,Tyler Kennedy,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,28.60987989837131,29,0
+keslery01,Ryan Kesler,2010,NHL,VAN,VAN,Vancouver Canucks,C,72.08696030788086,72,0
+kesseph01,Phil Kessel,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,22.997367217736524,23,0
+khabini01,Nikolai Khabibulin,2010,NHL,EDM,EDM,Edmonton Oilers,G,5.497456636112129,5,0
+khudoan01,Anton Khudobin,2010,NHL,MIN,MIN,Minnesota Wild,G,1.4925955857430537,1,0
+kindlja01,Jakub Kindl,2010,NHL,DET,DET,Detroit Red Wings,D,17.759513617601495,18,0
+kingdj01,D.J. King,2010,NHL,WAS,WAS,Washington Capitals,L,57.052759146612324,57,0
+kingdw01,Dwight King,2010,NHL,LAK,LAK,Los Angeles Kings,L,14.39472199221511,14,1
+widemde01,Dennis Wideman,2010,NHL,FLO,FLO,Florida Panthers,D,44.74450670749982,45,0
+walkema01,Matt Walker,2010,NHL,PHI,PHI,Philadelphia Flyers,D,69.80341734760158,70,0
+wallati01,Tim Wallace,2010,NHL,PIT,PIT,Pittsburgh Penguins,R,16.23811328594755,16,0
+wallini01,Niclas Wallin,2010,NHL,SJS,SJS,San Jose Sharks,D,39.59414688830594,40,0
+wandeto01,Tom Wandell,2010,NHL,DAL,DAL,Dallas Stars,C,19.17325097113929,19,0
+wardca01,Cam Ward,2010,NHL,CAR,CAR,Carolina Hurricanes,G,2.7936595582652695,3,0
+wardjo02,Joel Ward,2010,NHL,NAS,NAS,Nashville Predators,R,21.866954695696347,22,0
+wathifr01,Francis Wathier,2010,NHL,DAL,DAL,Dallas Stars,L,19.9318507578228,20,0
+weavemi01,Mike Weaver,2010,NHL,FLO,FLO,Florida Panthers,D,24.47692187660592,24,0
+webermi01,Mike Weber,2010,NHL,BUF,BUF,Buffalo Sabres,D,24.986530213717405,25,0
+webersh01,Shea Weber,2010,NHL,NAS,NAS,Nashville Predators,D,49.49028940336829,49,0
+weberya01,Yannick Weber,2010,NHL,MTL,MTL,Montreal Canadiens,D,21.453949364694132,21,0
+weighdo01,Doug Weight,2010,NHL,NYI,NYI,New York Islanders,C,29.38654335851397,29,0
+weiseda01,Dale Weise,2010,NHL,NYR,NYR,New York Rangers,R,13.664880635767139,14,1
+komismi01,Mike Komisarek,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,65.24814309120391,65,0
+konopze01,Zenon Konopka,2010,NHL,NYI,NYI,New York Islanders,C,134.125821800741,134,0
+krugema01,Marcus Kruger,2010,NHL,CHI,CHI,Chicago Blackhawks,C,15.102415542507119,15,1
+kubafi01,Filip Kuba,2010,NHL,OTT,OTT,Ottawa Senators,D,27.67958538239195,28,0
+kubalto01,Tomas Kubalik,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,15.102415542507119,15,1
+kiprumi01,Miikka Kiprusoff,2010,NHL,CAL,CAL,Calgary Flames,G,6.0860707012163395,6,0
+klaseli01,Linus Klasen,2010,NHL,NAS,NAS,Nashville Predators,L,13.699452327514832,14,1
+kleinke01,Kevin Klein,2010,NHL,NAS,NAS,Nashville Predators,D,23.26209869861865,23,0
+kleslro01,Rostislav Klesla,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,40.03299105910595,40,0
+klingca01,Carl Klingberg,2010,NHL,ATL,WPG,Atlanta Thrashers,L,17.06227796111624,17,1
+klinkro01,Rob Klinkhammer,2010,NHL,CHI,CHI,Chicago Blackhawks,L,13.699452327514832,14,1
+knublmi01,Mike Knuble,2010,NHL,WAS,WAS,Washington Capitals,R,46.467139284061915,46,0
+kobasch01,Chuck Kobasew,2010,NHL,MIN,MIN,Minnesota Wild,R,29.016409295444625,29,0
+kocida01,David Koci,2010,NHL,COL,COL,Colorado Avalanche,D,90.96170988061935,91,0
+koivumi01,Mikko Koivu,2010,NHL,MIN,MIN,Minnesota Wild,C,49.26264129654725,49,0
+koivusa01,Saku Koivu,2010,NHL,AND,ANA,Anaheim Ducks,C,44.07828299700158,44,0
+kolarch01,Chad Kolarik,2010,NHL,NYR,NYR,New York Rangers,R,16.54335478681593,17,0
+wickro01,Roman Wick,2010,NHL,OTT,OTT,Ottawa Senators,R,13.699452327514832,14,1
+laichbr01,Brooks Laich,2010,NHL,WAS,WAS,Washington Capitals,C,34.505756863518755,35,0
+lalimpa01,Patrick Lalime,2010,NHL,BUF,BUF,Buffalo Sabres,G,4.082407496527711,4,0
+langeja01,Jamie Langenbrunner,2010,NHL,NJD,NJD,New Jersey Devils,R,41.777642976854715,42,0
+langkda01,Daymond Langkow,2010,NHL,CAL,CAL,Calgary Flames,C,25.145586489312144,25,0
+lapiema01,Maxim Lapierre,2010,NHL,MTL,MTL,Montreal Canadiens,C,56.93727550731503,57,0
+kopitan01,Anze Kopitar,2010,NHL,LAK,LAK,Los Angeles Kings,C,22.647616553484877,23,0
+korpila01,Lauri Korpikoski,2010,NHL,PHO,PHO,Phoenix Coyotes,L,20.24390139630808,20,0
+koskimi01,Mikko Koskinen,2010,NHL,NYI,NYI,New York Islanders,G,13.664880635767139,14,1
+kostian01,Andrei Kostitsyn,2010,NHL,MTL,MTL,Montreal Canadiens,L,35.212404576731345,35,0
+kostise01,Sergei Kostitsyn,2010,NHL,NAS,NAS,Nashville Predators,L,43.95808660966142,44,0
+kostoto01,Tom Kostopoulos,2010,NHL,CAR,CAR,Carolina Hurricanes,R,85.0430167364008,85,0
+kotalal01,Ales Kotalik,2010,NHL,CAL,CAL,Calgary Flames,R,46.0946503010687,46,0
+kovalal01,Alex Kovalev,2010,NHL,OTT,OTT,Ottawa Senators,R,50.838912023340626,51,0
+kovalil01,Ilya Kovalchuk,2010,NHL,NJD,NJD,New Jersey Devils,L,48.188993293236905,48,0
+krejcda01,David Krejci,2010,NHL,BOS,BOS,Boston Bruins,C,25.37391172368764,25,0
+kronwni01,Niklas Kronwall,2010,NHL,DET,DET,Detroit Red Wings,D,38.11089247367088,38,0
+leclapa01,Pascal Leclaire,2010,NHL,OTT,OTT,Ottawa Senators,G,2.4251003896495136,2,0
+leddyni01,Nick Leddy,2010,NHL,CHI,CHI,Chicago Blackhawks,D,17.06227796111624,17,1
+leebr01,Brian Lee,2010,NHL,OTT,OTT,Ottawa Senators,D,19.82618683089808,20,0
+legwada01,David Legwand,2010,NHL,NAS,NAS,Nashville Predators,C,28.39738804629688,28,0
+lehnero01,Robin Lehner,2010,NHL,OTT,OTT,Ottawa Senators,G,17.06227796111624,17,1
+lehtoka01,Kari Lehtonen,2010,NHL,DAL,DAL,Dallas Stars,G,3.531531504110539,4,0
+leighmi01,Michael Leighton,2010,NHL,PHI,PHI,Philadelphia Flyers,G,1.662996401570032,2,0
+leinovi01,Ville Leino,2010,NHL,PHI,PHI,Philadelphia Flyers,L,16.10648154319996,16,0
+kubinpa01,Pavel Kubina,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,67.22477537849464,67,0
+kuldaar01,Arturs Kulda,2010,NHL,ATL,WPG,Atlanta Thrashers,D,22.538413584867584,23,0
+kulemni01,Nikolai Kulemin,2010,NHL,TOR,TOR,Toronto Maple Leafs,L,19.94363638253596,20,0
+kulikdm01,Dmitry Kulikov,2010,NHL,FLO,FLO,Florida Panthers,D,33.41653567355532,33,0
+kunitch01,Chris Kunitz,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,52.41918843488308,52,0
+laakste01,Teemu Laakso,2010,NHL,NAS,NAS,Nashville Predators,D,18.258268755873047,18,0
+labarja01,Jason Labarbera,2010,NHL,PHO,PHO,Phoenix Coyotes,G,1.9508799509875616,2,0
+laddan01,Andrew Ladd,2010,NHL,ATL,WPG,Atlanta Thrashers,L,46.36208708850958,46,0
+lewistr01,Trevor Lewis,2010,NHL,LAK,LAK,Los Angeles Kings,C,16.043482012625006,16,0
+lidstni01,Nicklas Lidstrom,2010,NHL,DET,DET,Detroit Red Wings,D,27.543533647460237,28,0
+liffida01,David Liffiton,2010,NHL,COL,COL,Colorado Avalanche,D,47.99028794215691,48,0
+lilesjo01,John-Michael Liles,2010,NHL,COL,COL,Colorado Avalanche,D,25.586606138375956,26,0
+liljaan01,Andreas Lilja,2010,NHL,AND,ANA,Anaheim Ducks,D,31.081124440151417,31,0
+lindban01,Anders Lindback,2010,NHL,NAS,NAS,Nashville Predators,G,13.664880635767139,14,1
+littlbr01,Bryan Little,2010,NHL,ATL,WPG,Atlanta Thrashers,C,23.610196141353093,24,0
+lockeco01,Corey Locke,2010,NHL,OTT,OTT,Ottawa Senators,C,16.398568921284234,16,0
+larosch01,Chad LaRose,2010,NHL,CAR,CAR,Carolina Hurricanes,R,28.229522439793133,28,0
+larseph01,Philip Larsen,2010,NHL,DAL,DAL,Dallas Stars,D,19.45558234210236,19,0
+lashoma01,Matt Lashoff,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,32.05857283242972,32,0
+latengu01,Guillaume Latendresse,2010,NHL,MIN,MIN,Minnesota Wild,R,30.77455583751695,31,0
+lawsona01,Nathan Lawson,2010,NHL,NYI,NYI,New York Islanders,G,13.755411163549551,14,1
+leachja02,Jay Leach,2010,NHL,NJD,NJD,New Jersey Devils,D,29.24737199284432,29,0
+lebdabr01,Brett Lebda,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,33.09732715256255,33,0
+lecavvi01,Vincent Lecavalier,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,53.1107545032871,53,0
+lundqhe01,Henrik Lundqvist,2010,NHL,NYR,NYR,New York Rangers,G,2.8363453980849016,3,0
+luongro01,Roberto Luongo,2010,NHL,VAN,VAN,Vancouver Canucks,G,3.2211030513412373,3,0
+lupuljo01,Joffrey Lupul,2010,NHL,AND,ANA,Anaheim Ducks,C,30.916379597388772,31,0
+lydmato01,Toni Lydman,2010,NHL,AND,ANA,Anaheim Ducks,D,38.81570747882174,39,0
+macarcl01,Clarke MacArthur,2010,NHL,TOR,TOR,Toronto Maple Leafs,L,44.697176957997364,45,0
+macdoan01,Andrew MacDonald,2010,NHL,NYI,NYI,New York Islanders,D,22.726787975690073,23,0
+macdojo01,Joey MacDonald,2010,NHL,DET,DET,Detroit Red Wings,G,2.663707804772987,3,0
+machasp01,Spencer Machacek,2010,NHL,ATL,WPG,Atlanta Thrashers,R,13.500919446710277,14,0
+maciara01,Raymond Macias,2010,NHL,COL,COL,Colorado Avalanche,D,15.054240926380672,15,0
+lenevda01,David LeNeveu,2010,NHL,CBS,CBS,Columbus Blue Jackets,G,1.5429955146947776,2,0
+leopojo01,Jordan Leopold,2010,NHL,BUF,BUF,Buffalo Sabres,D,24.351049449729643,24,0
+lepissa01,Sami Lepisto,2010,NHL,PHO,PHO,Phoenix Coyotes,D,53.01277346684442,53,0
+lessafr01,Francis Lessard,2010,NHL,OTT,OTT,Ottawa Senators,D,49.576521581752786,50,0
+letankr01,Kris Letang,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,43.0423081940262,43,0
+letesma01,Mark Letestu,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,15.880984604507889,16,0
+letoupi01,Pierre-Luc Letourneau-Leblond,2010,NHL,NJD,NJD,New Jersey Devils,R,78.76659747804942,79,0
+mairad01,Adam Mair,2010,NHL,NJD,NJD,New Jersey Devils,C,68.2019137441221,68,0
+malhoma01,Manny Malhotra,2010,NHL,VAN,VAN,Vancouver Canucks,C,32.349962381145154,32,0
+malkiev01,Evgeni Malkin,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,82.9587211170276,83,0
+malonry01,Ryan Malone,2010,NHL,TBL,TBL,Tampa Bay Lightning,L,72.60858581679217,73,0
+mancama01,Mark Mancari,2010,NHL,BUF,BUF,Buffalo Sabres,R,17.283695253740017,17,0
+mannipe01,Peter Mannino,2010,NHL,ATL,WPG,Atlanta Thrashers,G,1.4298851723927888,1,0
+marapa01,Paul Mara,2010,NHL,AND,ANA,Anaheim Ducks,D,53.537695721899766,54,0
+marchbr03,Brad Marchand,2010,NHL,BOS,BOS,Boston Bruins,C,25.940002496508818,26,0
+marchto01,Todd Marchant,2010,NHL,AND,ANA,Anaheim Ducks,C,31.763028856391966,32,0
+markoan01,Andrei Markov,2010,NHL,MTL,MTL,Montreal Canadiens,D,33.75618410028099,34,0
+loktian01,Andrei Loktionov,2010,NHL,LAK,LAK,Los Angeles Kings,C,18.0630420745473,18,0
+lombama01,Matthew Lombardi,2010,NHL,NAS,NAS,Nashville Predators,C,41.8979097506134,42,0
+lovejbe01,Ben Lovejoy,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,16.545361837309766,17,0
+lucicmi01,Milan Lucic,2010,NHL,BOS,BOS,Boston Bruins,L,82.3335343671907,82,0
+lukowbr01,Brad Lukowich,2010,NHL,DAL,DAL,Dallas Stars,D,18.475086660547905,18,0
+lundimi01,Mike Lundin,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,21.021655400819405,21,0
+martira01,Radek Martinek,2010,NHL,NYI,NYI,New York Islanders,D,21.307503595933493,21,0
+mashibr01,Brandon Mashinter,2010,NHL,SJS,SJS,San Jose Sharks,L,13.664880635767139,14,1
+masonch02,Chris Mason,2010,NHL,ATL,WPG,Atlanta Thrashers,G,1.7388596620008638,2,0
+masonst01,Steve Mason,2010,NHL,CBS,CBS,Columbus Blue Jackets,G,3.2099764127615886,3,0
+matsujo01,Jon Matsumoto,2010,NHL,CAR,CAR,Carolina Hurricanes,C,13.699452327514832,14,1
+matthsh01,Shawn Matthias,2010,NHL,FLO,FLO,Florida Panthers,C,17.23904477082047,17,0
+mauldgr01,Greg Mauldin,2010,NHL,COL,COL,Colorado Avalanche,C,16.32837807675448,16,0
+maxwebe01,Ben Maxwell,2010,NHL,ATL,WPG,Atlanta Thrashers,C,19.25613655970799,19,0
+mayerja01,Jamal Mayers,2010,NHL,SJS,SJS,San Jose Sharks,R,87.74678360919864,88,0
+mayorma01,Maxim Mayorov,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,17.727422410825053,18,0
+mcardke01,Kenndal McArdle,2010,NHL,FLO,FLO,Florida Panthers,L,46.6163481559351,47,0
+macinst01,Steve MacIntyre,2010,NHL,EDM,EDM,Edmonton Oilers,L,40.58585182924285,41,0
+mackede01,Derek MacKenzie,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,16.29833607273668,16,0
+maclebr02,Brett MacLean,2010,NHL,PHO,PHO,Phoenix Coyotes,L,13.664880635767139,14,1
+maddejo01,John Madden,2010,NHL,MIN,MIN,Minnesota Wild,C,17.8871754735379,18,0
+magnaol01,Olivier Magnan,2010,NHL,NJD,NJD,New Jersey Devils,D,13.699452327514832,14,1
+mccarjo01,John McCarthy,2010,NHL,SJS,SJS,San Jose Sharks,L,16.507199267113577,17,0
+mccleja01,Jay McClement,2010,NHL,STL,STL,St. Louis Blues,C,23.654360706936515,24,0
+mccolth01,Thomas McCollum,2010,NHL,DET,DET,Detroit Red Wings,G,14.39472199221511,14,1
+mccorco01,Cody McCormick,2010,NHL,BUF,BUF,Buffalo Sabres,C,50.66091726194739,51,0
+mcdonan01,Andy McDonald,2010,NHL,STL,STL,St. Louis Blues,C,28.058964446620845,28,0
+mcdonry01,Ryan McDonagh,2010,NHL,NYR,NYR,New York Rangers,D,14.39472199221511,14,1
+mcelhcu01,Curtis McElhinney,2010,NHL,AND,ANA,Anaheim Ducks,G,1.717812962816261,2,0
+mcginja01,Jamie McGinn,2010,NHL,SJS,SJS,San Jose Sharks,L,34.48180550923343,34,0
+mckenmi01,Mike McKenna,2010,NHL,NJD,NJD,New Jersey Devils,G,1.671584650652435,2,0
+mclarfr01,Frazer McLaren,2010,NHL,SJS,SJS,San Jose Sharks,L,93.52711336211392,94,0
+mcleoco01,Cody McLeod,2010,NHL,COL,COL,Colorado Avalanche,L,117.67212731339654,118,0
+marksja02,Jacob Markstrom,2010,NHL,FLO,FLO,Florida Panthers,G,15.102415542507119,15,1
+marlepa01,Patrick Marleau,2010,NHL,SJS,SJS,San Jose Sharks,C,24.717404161924115,25,0
+martial01,Alec Martinez,2010,NHL,LAK,LAK,Los Angeles Kings,D,18.77014275502549,19,0
+martima02,Matt Martin,2010,NHL,NYI,NYI,New York Islanders,L,61.486577758779184,61,0
+martipa01,Paul Martin,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,19.27831312251303,19,0
+mcmilca01,Carson McMillan,2010,NHL,MIN,MIN,Minnesota Wild,R,13.664880635767139,14,1
+mcquaad01,Adam McQuaid,2010,NHL,BOS,BOS,Boston Bruins,D,43.847016325178785,44,0
+mcraeph01,Philip McRae,2010,NHL,STL,STL,St. Louis Blues,C,15.102415542507119,15,1
+meszaan01,Andrej Meszaros,2010,NHL,PHI,PHI,Philadelphia Flyers,D,46.63328176474145,47,0
+methoma01,Marc Methot,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,45.0129031510233,45,0
+meyerfr01,Freddy Meyer,2010,NHL,ATL,WPG,Atlanta Thrashers,D,32.095271140804634,32,0
+meyerst01,Stefan Meyer,2010,NHL,CAL,CAL,Calgary Flames,L,13.552997221772417,14,0
+michami01,Milan Michalek,2010,NHL,OTT,OTT,Ottawa Senators,R,33.80340248810094,34,0
+michazb01,Zbynek Michalek,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,25.66642908084158,26,0
+miettan01,Antti Miettinen,2010,NHL,MIN,MIN,Minnesota Wild,R,36.00790259500772,36,0
+mikkebr01,Brendan Mikkelson,2010,NHL,AND,ANA,Anaheim Ducks,D,21.478559433104248,21,0
+milledr01,Drew Miller,2010,NHL,DET,DET,Detroit Red Wings,L,17.22459285903662,17,0
+millery01,Ryan Miller,2010,NHL,BUF,BUF,Buffalo Sabres,G,4.519459376320571,5,0
+millsbr01,Brad Mills,2010,NHL,NJD,NJD,New Jersey Devils,C,13.755411163549551,14,1
+mcbaija02,Jamie McBain,2010,NHL,CAR,CAR,Carolina Hurricanes,D,17.98915219216825,18,0
+mccabbr01,Bryan McCabe,2010,NHL,FLO,FLO,Florida Panthers,D,69.85177351999853,70,0
+mitchjo02,John Mitchell,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,30.310538800954205,30,0
+mitchto01,Torrey Mitchell,2010,NHL,SJS,SJS,San Jose Sharks,C,34.22700080866834,34,0
+mitchwi01,Willie Mitchell,2010,NHL,LAK,LAK,Los Angeles Kings,D,52.71333002608306,53,0
+modanmi01,Mike Modano,2010,NHL,DET,DET,Detroit Red Wings,C,30.926605735816917,31,0
+modinfr01,Fredrik Modin,2010,NHL,ATL,WPG,Atlanta Thrashers,L,21.436611601284365,21,0
+moentr01,Travis Moen,2010,NHL,MTL,MTL,Montreal Canadiens,L,64.53648253112493,65,0
+molleos01,Oscar Moller,2010,NHL,LAK,LAK,Los Angeles Kings,C,17.73726968641113,18,0
+montast01,Steve Montador,2010,NHL,BUF,BUF,Buffalo Sabres,D,76.33022505306597,76,0
+montoal01,Al Montoya,2010,NHL,NYI,NYI,New York Islanders,G,1.4111761206870554,1,0
+mooredo01,Dominic Moore,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,45.934496791925994,46,0
+moorejo01,John Moore,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,15.102415542507119,15,1
+mooremi01,Mike Moore,2010,NHL,SJS,SJS,San Jose Sharks,D,13.755411163549551,14,1
+moreaet01,Ethan Moreau,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,62.16437103184624,62,0
+morinje01,Jeremy Morin,2010,NHL,CHI,CHI,Chicago Blackhawks,L,17.06227796111624,17,1
+morintr01,Travis Morin,2010,NHL,DAL,DAL,Dallas Stars,C,13.755411163549551,14,1
+mcmilbr01,Brandon McMillan,2010,NHL,AND,ANA,Anaheim Ducks,L,15.102415542507119,15,1
+morribr01,Brendan Morrison,2010,NHL,CAL,CAL,Calgary Flames,C,28.816217833022268,29,0
+morride01,Derek Morris,2010,NHL,PHO,PHO,Phoenix Coyotes,D,43.662209826752836,44,0
+morrish01,Shaone Morrisonn,2010,NHL,BUF,BUF,Buffalo Sabres,D,63.34598109790777,63,0
+morrobr01,Brenden Morrow,2010,NHL,DAL,DAL,Dallas Stars,L,69.7601706903103,70,0
+mossda01,David Moss,2010,NHL,CAL,CAL,Calgary Flames,L,20.513294332684563,21,0
+mottami01,Mike Mottau,2010,NHL,NYI,NYI,New York Islanders,D,34.22868375972273,34,0
+moulsma01,Matt Moulson,2010,NHL,NYI,NYI,New York Islanders,L,18.989147796844236,19,0
+muellch01,Chris Mueller,2010,NHL,NAS,NAS,Nashville Predators,C,13.699452327514832,14,1
+muellma01,Marcel Mueller,2010,NHL,TOR,TOR,Toronto Maple Leafs,C,13.664880635767139,14,1
+murraan02,Andrew Murray,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,15.65129690570294,16,0
+murrado01,Douglas Murray,2010,NHL,SJS,SJS,San Jose Sharks,D,57.64951000810991,58,0
+mursaja01,Jan Mursak,2010,NHL,DET,DET,Detroit Red Wings,L,13.664880635767139,14,1
+muzzija01,Jake Muzzin,2010,NHL,LAK,LAK,Los Angeles Kings,D,14.39472199221511,14,1
+myersty01,Tyler Myers,2010,NHL,BUF,BUF,Buffalo Sabres,D,36.13246966975677,36,0
+nashbr01,Brendon Nash,2010,NHL,MTL,MTL,Montreal Canadiens,D,13.666230235399299,14,1
+nashri01,Rick Nash,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,60.864504023549486,61,0
+welchno01,Noah Welch,2010,NHL,ATL,WPG,Atlanta Thrashers,D,19.897742422930765,20,0
+wellmca01,Casey Wellman,2010,NHL,MIN,MIN,Minnesota Wild,C,16.70430952627279,17,0
+varlasi01,Semyon Varlamov,2010,NHL,WAS,WAS,Washington Capitals,G,2.1135380586622237,2,0
+vasyual01,Alexander Vasyunov,2010,NHL,NJD,NJD,New Jersey Devils,L,13.664880635767139,14,1
+vermean01,Antoine Vermette,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,34.589132671121675,35,0
+vernami01,Michael Vernace,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,16.380430960441103,16,0
+verstkr01,Kris Versteeg,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,38.292120397125906,38,0
+vincoto01,Tomas Vincour,2010,NHL,DAL,DAL,Dallas Stars,C,15.102415542507119,15,1
+visnolu01,Lubomir Visnovsky,2010,NHL,AND,ANA,Anaheim Ducks,D,25.5590924770737,26,0
+vitaljo01,Joe Vitale,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,13.699452327514832,14,1
+vlasima01,Marc-Edouard Vlasic,2010,NHL,SJS,SJS,San Jose Sharks,D,34.331496323410214,34,0
+vokouto01,Tomas Vokoun,2010,NHL,FLO,FLO,Florida Panthers,G,4.317446604239383,4,0
+volchan01,Anton Volchenkov,2010,NHL,NJD,NJD,New Jersey Devils,D,43.75417299802576,44,0
+volpaaa01,Aaron Volpatti,2010,NHL,VAN,VAN,Vancouver Canucks,R,13.699452327514832,14,1
+niskama01,Matt Niskanen,2010,NHL,DAL,DAL,Dallas Stars,D,33.39644062697537,33,0
+nodlan01,Andreas Nodl,2010,NHL,PHI,PHI,Philadelphia Flyers,R,16.14270007143323,16,0
+omarkli01,Linus Omark,2010,NHL,EDM,EDM,Edmonton Oilers,L,13.666230235399299,14,1
+omarrry01,Ryan O'Marra,2010,NHL,EDM,EDM,Edmonton Oilers,C,17.797864769939267,18,0
+oreilca01,Cal O'Reilly,2010,NHL,NAS,NAS,Nashville Predators,C,15.67678995155672,16,0
+nealja01,James Neal,2010,NHL,DAL,DAL,Dallas Stars,L,55.26814002904076,55,0
+neilch01,Chris Neil,2010,NHL,OTT,OTT,Ottawa Senators,R,133.37616672024765,133,0
+nemisgr01,Greg Nemisz,2010,NHL,CAL,CAL,Calgary Flames,C,15.102415542507119,15,1
+neuvimi01,Michal Neuvirth,2010,NHL,WAS,WAS,Washington Capitals,G,1.7018644024287661,2,0
+newbukr01,Kris Newbury,2010,NHL,NYR,NYR,New York Rangers,C,27.347519224874418,27,0
+nichosc01,Scott Nichol,2010,NHL,SJS,SJS,San Jose Sharks,C,62.219432292213526,62,0
+niedeni01,Nino Niederreiter,2010,NHL,NYI,NYI,New York Islanders,R,17.38844214511651,17,1
+niedero01,Rob Niedermayer,2010,NHL,BUF,BUF,Buffalo Sabres,C,40.75437944135981,41,0
+nielsfr01,Frans Nielsen,2010,NHL,NYI,NYI,New York Islanders,C,15.52766823536305,16,0
+niemian02,Antti Niemi,2010,NHL,SJS,SJS,San Jose Sharks,G,1.8752088933052624,2,0
+niittan01,Antero Niittymaki,2010,NHL,SJS,SJS,San Jose Sharks,G,1.9294613885824683,2,0
+nikitni01,Nikita Nikitin,2010,NHL,STL,STL,St. Louis Blues,D,13.699452327514832,14,1
+weissst01,Stephen Weiss,2010,NHL,FLO,FLO,Florida Panthers,C,35.38703778876753,35,0
+paajama01,Magnus Paajarvi,2010,NHL,EDM,EDM,Edmonton Oilers,L,17.06227796111624,17,1
+pacioma01,Max Pacioretty,2010,NHL,MTL,MTL,Montreal Canadiens,L,22.98035462730823,23,0
+pahlssa01,Samuel Pahlsson,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,27.26968254513515,27,0
+paillda01,Daniel Paille,2010,NHL,BOS,BOS,Boston Bruins,L,17.16353186041492,17,0
+noreama01,Maxim Noreau,2010,NHL,MIN,MIN,Minnesota Wild,D,18.078592464424844,18,0
+nystrer01,Eric Nystrom,2010,NHL,MIN,MIN,Minnesota Wild,L,54.84195137578117,55,0
+obergev01,Evan Oberg,2010,NHL,VAN,VAN,Vancouver Canucks,D,18.296106096118475,18,0
+obrieji01,Jim O'Brien,2010,NHL,OTT,OTT,Ottawa Senators,C,14.39472199221511,14,1
+obriesh01,Shane O'Brien,2010,NHL,NAS,NAS,Nashville Predators,D,98.47685532761263,98,0
+obyrnry01,Ryan O'Byrne,2010,NHL,MTL,MTL,Montreal Canadiens,D,65.95925792469042,66,0
+odonnse01,Sean O'Donnell,2010,NHL,PHI,PHI,Philadelphia Flyers,D,61.81922305135045,62,0
+oduyajo01,Johnny Oduya,2010,NHL,ATL,WPG,Atlanta Thrashers,D,28.614028714215866,29,0
+ohlunma01,Mattias Ohlund,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,59.94552971579413,60,0
+okposky01,Kyle Okposo,2010,NHL,NYI,NYI,New York Islanders,R,39.2755691156434,39,0
+oleszro01,Rostislav Olesz,2010,NHL,FLO,FLO,Florida Panthers,C,22.978894838326063,23,0
+olverma01,Mark Olver,2010,NHL,COL,COL,Colorado Avalanche,C,13.664880635767139,14,1
+paveljo01,Joe Pavelski,2010,NHL,SJS,SJS,San Jose Sharks,C,30.712536407634207,31,0
+pavelon01,Ondrej Pavelec,2010,NHL,ATL,WPG,Atlanta Thrashers,G,1.8373067613731449,2,0
+peckhth01,Theo Peckham,2010,NHL,EDM,EDM,Edmonton Oilers,D,84.20908444583185,84,0
+pellero02,Rod Pelley,2010,NHL,NJD,NJD,New Jersey Devils,C,27.411122045184523,27,0
+pennedu01,Dustin Penner,2010,NHL,EDM,EDM,Edmonton Oilers,R,43.91241224345202,44,0
+oreilry01,Ryan O'Reilly,2010,NHL,COL,COL,Colorado Avalanche,C,21.20787739378157,21,0
+oreskvi01,Victor Oreskovich,2010,NHL,VAN,VAN,Vancouver Canucks,D,23.683358897577172,24,0
+orpikbr01,Brooks Orpik,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,63.2885483830057,63,0
+orrco01,Colton Orr,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,153.65688526048163,154,0
+ortmeje01,Jed Ortmeyer,2010,NHL,MIN,MIN,Minnesota Wild,R,28.622283269050897,29,0
+osgooch01,Chris Osgood,2010,NHL,DET,DET,Detroit Red Wings,G,3.6323425134668463,4,0
+oshietj01,T.J. Oshie,2010,NHL,STL,STL,St. Louis Blues,C,39.45966626310127,39,0
+osullpa01,Patrick O'Sullivan,2010,NHL,CAR,CAR,Carolina Hurricanes,C,31.43253837109606,31,0
+ottst01,Steve Ott,2010,NHL,DAL,DAL,Dallas Stars,C,129.73414438949607,130,0
+ovechal01,Alex Ovechkin,2010,NHL,WAS,WAS,Washington Capitals,L,66.48875009226172,66,0
+oystrna01,Nathan Oystrick,2010,NHL,STL,STL,St. Louis Blues,D,26.264677141880217,26,0
+peverri01,Rich Peverley,2010,NHL,ATL,WPG,Atlanta Thrashers,C,31.448463037769887,31,0
+phanedi01,Dion Phaneuf,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,87.15853780214269,87,0
+phillch02,Chris Phillips,2010,NHL,OTT,OTT,Ottawa Senators,D,44.43464020710559,44,0
+picaral01,Alexandre Picard,2010,NHL,MTL,MTL,Montreal Canadiens,D,22.446851894697534,22,0
+pielmti01,Timo Pielmeier,2010,NHL,AND,ANA,Anaheim Ducks,G,14.39472199221511,14,1
+pietral01,Alex Pietrangelo,2010,NHL,STL,STL,St. Louis Blues,D,21.19683407477092,21,0
+palmiky01,Kyle Palmieri,2010,NHL,AND,ANA,Anaheim Ducks,C,17.06227796111624,17,1
+palmini01,Nick Palmieri,2010,NHL,NJD,NJD,New Jersey Devils,R,16.941952521022525,17,0
+palusaa01,Aaron Palushaj,2010,NHL,MTL,MTL,Montreal Canadiens,R,14.39472199221511,14,1
+pardyad01,Adam Pardy,2010,NHL,CAL,CAL,Calgary Flames,D,49.468097426360416,49,0
+parenpi01,P.A. Parenteau,2010,NHL,NYI,NYI,New York Islanders,L,15.96613410106998,16,0
+parenry01,Ryan Parent,2010,NHL,VAN,VAN,Vancouver Canucks,D,22.621300734857574,23,0
+parisza01,Zach Parise,2010,NHL,NJD,NJD,New Jersey Devils,C,25.128335583297496,25,0
+parrima01,Mark Parrish,2010,NHL,BUF,BUF,Buffalo Sabres,R,17.762020928904832,18,0
+parroge01,George Parros,2010,NHL,AND,ANA,Anaheim Ducks,R,114.0013523432803,114,0
+parsesc01,Scott Parse,2010,NHL,LAK,LAK,Los Angeles Kings,C,23.33951800141488,23,0
+portech01,Chris Porter,2010,NHL,STL,STL,St. Louis Blues,C,13.386165118809352,13,0
+porteke01,Kevin Porter,2010,NHL,COL,COL,Colorado Avalanche,R,15.728513784877196,16,0
+postmpa01,Paul Postma,2010,NHL,ATL,WPG,Atlanta Thrashers,D,14.39472199221511,14,1
+potito01,Tom Poti,2010,NHL,WAS,WAS,Washington Capitals,D,38.02196693673737,38,0
+potteco01,Corey Potter,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,17.65104657934912,18,0
+potulry01,Ryan Potulny,2010,NHL,CHI,CHI,Chicago Blackhawks,C,23.775429740595552,24,0
+poulibe01,Benoit Pouliot,2010,NHL,MTL,MTL,Montreal Canadiens,L,37.33667915234671,37,0
+perrajo01,Joel Perrault,2010,NHL,VAN,VAN,Vancouver Canucks,C,18.05685127191474,18,0
+perrema01,Mathieu Perreault,2010,NHL,WAS,WAS,Washington Capitals,C,20.92075038702636,21,0
+perroda01,David Perron,2010,NHL,STL,STL,St. Louis Blues,L,47.700058285232224,48,0
+perryco01,Corey Perry,2010,NHL,AND,ANA,Anaheim Ducks,R,92.50017037584692,93,0
+peterju01,Justin Peters,2010,NHL,CAR,CAR,Carolina Hurricanes,G,1.7264889549809768,2,0
+peterto01,Toby Petersen,2010,NHL,DAL,DAL,Dallas Stars,C,15.896548887894731,16,0
+peterwa01,Warren Peters,2010,NHL,MIN,MIN,Minnesota Wild,L,16.298517128158675,16,0
+petiori01,Richard Petiot,2010,NHL,EDM,EDM,Edmonton Oilers,D,28.631345627113,29,0
+petryje01,Jeff Petry,2010,NHL,EDM,EDM,Edmonton Oilers,C,13.666230235399299,14,1
+prustbr01,Brandon Prust,2010,NHL,NYR,NYR,New York Rangers,L,114.12710056497208,114,0
+purcete01,Teddy Purcell,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,16.0969334783756,16,0
+pyattta01,Taylor Pyatt,2010,NHL,PHO,PHO,Phoenix Coyotes,L,38.86890950417792,39,0
+pyattto01,Tom Pyatt,2010,NHL,MTL,MTL,Montreal Canadiens,C,17.62523666152329,18,0
+quickjo01,Jonathan Quick,2010,NHL,LAK,LAK,Los Angeles Kings,G,2.7738841481531744,3,0
+quincky01,Kyle Quincey,2010,NHL,COL,COL,Colorado Avalanche,D,60.43618871004967,60,0
+rafalbr01,Brian Rafalski,2010,NHL,DET,DET,Detroit Red Wings,D,25.28450838881361,25,0
+rakhsrh01,Rhett Rakhshani,2010,NHL,NYI,NYI,New York Islanders,R,13.664880635767139,14,1
+pirribr01,Brandon Pirri,2010,NHL,CHI,CHI,Chicago Blackhawks,C,17.06227796111624,17,1
+pisanfe01,Fernando Pisani,2010,NHL,CHI,CHI,Chicago Blackhawks,R,17.962056349856933,18,0
+pitkajo01,Joni Pitkanen,2010,NHL,CAR,CAR,Carolina Hurricanes,D,60.2212432526417,60,0
+plantal01,Alex Plante,2010,NHL,EDM,EDM,Edmonton Oilers,D,22.55434948541503,23,0
+plekato01,Tomas Plekanec,2010,NHL,MTL,MTL,Montreal Canadiens,C,42.00410592427433,42,0
+polakro01,Roman Polak,2010,NHL,STL,STL,St. Louis Blues,D,46.35842928480659,46,0
+pominja01,Jason Pominville,2010,NHL,BUF,BUF,Buffalo Sabres,R,22.90519528809041,23,0
+ponikal01,Alexei Ponikarovsky,2010,NHL,LAK,LAK,Los Angeles Kings,L,43.75910712015979,44,0
+regehro01,Robyn Regehr,2010,NHL,CAL,CAL,Calgary Flames,D,62.60520244381897,63,0
+reginpe01,Peter Regin,2010,NHL,OTT,OTT,Ottawa Senators,C,21.211302394563376,21,0
+reimeja01,James Reimer,2010,NHL,TOR,TOR,Toronto Maple Leafs,G,13.664880635767139,14,1
+reinpst01,Steve Reinprecht,2010,NHL,FLO,FLO,Florida Panthers,C,21.390074055323907,21,0
+repikmi01,Michal Repik,2010,NHL,FLO,FLO,Florida Panthers,R,19.4668730671443,19,0
+ribeimi01,Mike Ribeiro,2010,NHL,DAL,DAL,Dallas Stars,C,37.23215420407311,37,0
+richabr01,Brad Richards,2010,NHL,DAL,DAL,Dallas Stars,C,17.394710381746897,17,0
+richabr02,Brad Richardson,2010,NHL,LAK,LAK,Los Angeles Kings,R,30.559598158771372,31,0
+poulike01,Kevin Poulin,2010,NHL,NYI,NYI,New York Islanders,G,15.102415542507119,15,1
+poulima01,Marc-Antoine Pouliot,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,21.356432711449003,21,0
+poweda01,Darroll Powe,2010,NHL,PHI,PHI,Philadelphia Flyers,C,49.10897396934615,49,0
+priceca01,Carey Price,2010,NHL,MTL,MTL,Montreal Canadiens,G,6.051367314354435,6,0
+prongch01,Chris Pronger,2010,NHL,PHI,PHI,Philadelphia Flyers,D,74.1848193844044,74,0
+prospva01,Vaclav Prospal,2010,NHL,NYR,NYR,New York Rangers,C,32.17773635144894,32,0
+prossna01,Nate Prosser,2010,NHL,MIN,MIN,Minnesota Wild,D,58.54440190662692,59,0
+pruchpe01,Petr Prucha,2010,NHL,PHO,PHO,Phoenix Coyotes,C,22.751203766772267,23,0
+rivetcr01,Craig Rivet,2010,NHL,BUF,BUF,Buffalo Sabres,D,75.47157489220163,75,0
+robidst01,Stephane Robidas,2010,NHL,DAL,DAL,Dallas Stars,D,57.132031628542755,57,0
+rodnebr01,Bryan Rodney,2010,NHL,CAR,CAR,Carolina Hurricanes,D,19.90848953487786,20,0
+rolosdw01,Dwayne Roloson,2010,NHL,NYI,NYI,New York Islanders,G,7.674700634720418,8,0
+rolstbr01,Brian Rolston,2010,NHL,NJD,NJD,New Jersey Devils,C,27.18215079961879,27,0
+romeaa01,Aaron Rome,2010,NHL,VAN,VAN,Vancouver Canucks,D,22.61396974652715,23,0
+rosehja01,Jay Rosehill,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,115.08456237024791,115,0
+royde01,Derek Roy,2010,NHL,BUF,BUF,Buffalo Sabres,C,43.35166624589467,43,0
+rasktu01,Tuukka Rask,2010,NHL,BOS,BOS,Boston Bruins,G,2.2633546060913443,2,0
+raycran01,Andrew Raycroft,2010,NHL,DAL,DAL,Dallas Stars,G,1.9268619552843202,2,0
+raymoma01,Mason Raymond,2010,NHL,VAN,VAN,Vancouver Canucks,L,30.648100175406093,31,0
+reasoma01,Marty Reasoner,2010,NHL,FLO,FLO,Florida Panthers,C,30.878126766200985,31,0
+reavery01,Ryan Reaves,2010,NHL,STL,STL,St. Louis Blues,R,13.666230235399299,14,1
+recchma01,Mark Recchi,2010,NHL,BOS,BOS,Boston Bruins,R,30.337937524908934,30,0
+reddoli01,Liam Reddox,2010,NHL,EDM,EDM,Edmonton Oilers,L,17.731111454371923,18,0
+reesedy01,Dylan Reese,2010,NHL,NYI,NYI,New York Islanders,D,25.991718501106256,26,0
+russekr01,Kris Russell,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,24.96479621677402,25,0
+ruutuja01,Jarkko Ruutu,2010,NHL,OTT,OTT,Ottawa Senators,L,100.2277791309577,100,0
+ruututu01,Tuomo Ruutu,2010,NHL,CAR,CAR,Carolina Hurricanes,C,72.29412127139399,72,0
+ryanbo01,Bobby Ryan,2010,NHL,AND,ANA,Anaheim Ducks,R,58.84587624268754,59,0
+rydermi01,Michael Ryder,2010,NHL,BOS,BOS,Boston Bruins,R,29.92056831688826,30,0
+rypieri01,Rick Rypien,2010,NHL,VAN,VAN,Vancouver Canucks,C,105.92320413894062,106,0
+saleiru01,Ruslan Salei,2010,NHL,DET,DET,Detroit Red Wings,D,38.662217433030634,39,0
+salmean01,Anssi Salmela,2010,NHL,NJD,NJD,New Jersey Devils,D,22.773962125821278,23,0
+salosa01,Sami Salo,2010,NHL,VAN,VAN,Vancouver Canucks,D,24.754548669471124,25,0
+samsoje01,Jerome Samson,2010,NHL,CAR,CAR,Carolina Hurricanes,R,39.685279574968945,40,0
+samsose01,Sergei Samsonov,2010,NHL,CAR,CAR,Carolina Hurricanes,L,20.956207945388716,21,0
+richami02,Mike Richards,2010,NHL,PHI,PHI,Philadelphia Flyers,C,63.13943855665823,63,0
+rinalza01,Zac Rinaldo,2010,NHL,PHI,PHI,Philadelphia Flyers,C,15.102415542507119,15,1
+rinnepe01,Pekka Rinne,2010,NHL,NAS,NAS,Nashville Predators,G,3.500998703316167,4,0
+rissmpa01,Pat Rissmiller,2010,NHL,ATL,WPG,Atlanta Thrashers,C,14.811679968096321,15,0
+ritolma01,Mattias Ritola,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,16.40449463810321,16,0
+saricco01,Cory Sarich,2010,NHL,CAL,CAL,Calgary Flames,D,67.22622976006207,67,0
+sauermi01,Michael Sauer,2010,NHL,NYR,NYR,New York Rangers,D,15.15150843793706,15,0
+sauveya01,Yann Sauve,2010,NHL,VAN,VAN,Vancouver Canucks,D,15.102415542507119,15,1
+savarma01,Marc Savard,2010,NHL,BOS,BOS,Boston Bruins,C,39.50545648037984,40,0
+sawadra01,Raymond Sawada,2010,NHL,DAL,DAL,Dallas Stars,R,15.848387014963725,16,0
+sbisalu01,Luca Sbisa,2010,NHL,AND,ANA,Anaheim Ducks,D,30.520870988555366,31,0
+scandma01,Marco Scandella,2010,NHL,MIN,MIN,Minnesota Wild,D,15.102415542507119,15,1
+scatcda01,Dave Scatchard,2010,NHL,STL,STL,St. Louis Blues,C,48.43338119366963,48,0
+scevico01,Colton Sceviour,2010,NHL,DAL,DAL,Dallas Stars,C,14.39472199221511,14,1
+schaepe01,Peter Schaefer,2010,NHL,VAN,VAN,Vancouver Canucks,L,15.046450380653662,15,0
+schenbr01,Brayden Schenn,2010,NHL,LAK,LAK,Los Angeles Kings,C,18.568121514602563,19,0
+schenlu01,Luke Schenn,2010,NHL,TOR,TOR,Toronto Maple Leafs,D,57.08054156209553,57,0
+schleda01,Dave Schlemko,2010,NHL,PHO,PHO,Phoenix Coyotes,D,20.272859650933583,20,0
+royma01,Mathieu Roy,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,23.251729107517107,23,0
+rozsimi01,Michal Rozsival,2010,NHL,NYR,NYR,New York Rangers,D,58.62268733170409,59,0
+ruppmi01,Mike Rupp,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,86.88686565022083,87,0
+schrero01,Rob Schremp,2010,NHL,NYI,NYI,New York Islanders,C,15.797252921361519,16,0
+schulje02,Jeff Schultz,2010,NHL,WAS,WAS,Washington Capitals,D,26.293397295169243,26,0
+schulni01,Nick Schultz,2010,NHL,MIN,MIN,Minnesota Wild,D,36.63674687331818,37,0
+scottjo01,John Scott,2010,NHL,CHI,CHI,Chicago Blackhawks,D,78.06972772672798,78,0
+scudero01,Rob Scuderi,2010,NHL,LAK,LAK,Los Angeles Kings,D,23.73169617218379,24,0
+seabrbr01,Brent Seabrook,2010,NHL,CHI,CHI,Chicago Blackhawks,D,62.22142029705648,62,0
+sedinda01,Daniel Sedin,2010,NHL,VAN,VAN,Vancouver Canucks,L,32.256703443309405,32,0
+sedinhe01,Henrik Sedin,2010,NHL,VAN,VAN,Vancouver Canucks,C,39.26709966764984,39,0
+segalbr01,Brandon Segal,2010,NHL,DAL,DAL,Dallas Stars,R,35.56109315833916,36,0
+seguity01,Tyler Seguin,2010,NHL,BOS,BOS,Boston Bruins,C,17.38844214511651,17,1
+seidede01,Dennis Seidenberg,2010,NHL,BOS,BOS,Boston Bruins,D,32.2752417290323,32,0
+sekeran01,Andrej Sekera,2010,NHL,BUF,BUF,Buffalo Sabres,D,17.5693567123324,18,0
+selante01,Teemu Selanne,2010,NHL,AND,ANA,Anaheim Ducks,R,24.11775336013297,24,0
+seminal01,Alexander Semin,2010,NHL,WAS,WAS,Washington Capitals,L,62.35282697205603,62,0
+samuemi01,Mikael Samuelsson,2010,NHL,VAN,VAN,Vancouver Canucks,R,44.35164102266387,44,0
+santomi01,Mike Santorelli,2010,NHL,FLO,FLO,Florida Panthers,C,17.666710653354198,18,0
+spaceja01,Jaroslav Spacek,2010,NHL,MTL,MTL,Montreal Canadiens,D,42.01457013533182,42,0
+sestiti01,Tim Sestito,2010,NHL,NJD,NJD,New Jersey Devils,L,16.758331115046303,17,0
+sestito01,Tom Sestito,2010,NHL,CBS,CBS,Columbus Blue Jackets,L,82.21690201520883,82,0
+setogde01,Devin Setoguchi,2010,NHL,SJS,SJS,San Jose Sharks,R,21.78873135001158,22,0
+sextoda01,Dan Sexton,2010,NHL,AND,ANA,Anaheim Ducks,R,23.531659030393154,24,0
+shannry01,Ryan Shannon,2010,NHL,OTT,OTT,Ottawa Senators,R,22.254209701732858,22,0
+sharppa01,Patrick Sharp,2010,NHL,CHI,CHI,Chicago Blackhawks,C,41.394445511323674,41,0
+shattke01,Kevin Shattenkirk,2010,NHL,COL,COL,Colorado Avalanche,D,14.39472199221511,14,1
+shelljo01,Jody Shelley,2010,NHL,PHI,PHI,Philadelphia Flyers,L,99.4095730238169,99,0
+shirose01,Sergei Shirokov,2010,NHL,VAN,VAN,Vancouver Canucks,L,17.430395680069662,17,0
+simjo01,Jon Sim,2010,NHL,NYI,NYI,New York Islanders,L,34.49749274486845,34,0
+simmowa01,Wayne Simmonds,2010,NHL,LAK,LAK,Los Angeles Kings,R,96.1151829219866,96,0
+simssh01,Shane Sims,2010,NHL,NYI,NYI,New York Islanders,D,13.664880635767139,14,1
+sjostfr01,Fredrik Sjostrom,2010,NHL,TOR,TOR,Toronto Maple Leafs,R,18.22963391652743,18,0
+skillja01,Jack Skille,2010,NHL,CHI,CHI,Chicago Blackhawks,R,16.18452703295247,16,0
+schneco01,Cory Schneider,2010,NHL,VAN,VAN,Vancouver Canucks,G,1.4569095996949457,1,0
+voracja01,Jakub Voracek,2010,NHL,CBS,CBS,Columbus Blue Jackets,R,36.4577958616089,36,0
+vorosaa01,Aaron Voros,2010,NHL,AND,ANA,Anaheim Ducks,L,95.15579725266696,95,0
+vrbatra01,Radim Vrbata,2010,NHL,PHO,PHO,Phoenix Coyotes,R,22.042811280685104,22,0
+toewsjo01,Jonathan Toews,2010,NHL,CHI,CHI,Chicago Blackhawks,C,48.651895937043456,49,0
+tootojo01,Jordin Tootoo,2010,NHL,NAS,NAS,Nashville Predators,R,72.4596509390781,72,0
+torrera01,Raffi Torres,2010,NHL,VAN,VAN,Vancouver Canucks,L,34.09953332611466,34,0
+turcoma01,Marty Turco,2010,NHL,CHI,CHI,Chicago Blackhawks,G,11.578789367141185,12,0
+turriky01,Kyle Turris,2010,NHL,PHO,PHO,Phoenix Coyotes,C,14.637331663595644,15,0
+tyrelda01,Dana Tyrell,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,14.39472199221511,14,1
+tyutife01,Fedor Tyutin,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,50.29102678537469,50,0
+umberrj01,R.J. Umberger,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,39.08721078223083,39,0
+upshasc01,Scottie Upshall,2010,NHL,PHO,PHO,Phoenix Coyotes,R,61.94793654604865,62,0
+urbomal01,Alexander Urbom,2010,NHL,NJD,NJD,New Jersey Devils,D,15.102415542507119,15,1
+vandech01,Chris Vande Velde,2010,NHL,EDM,EDM,Edmonton Oilers,C,13.666230235399299,14,1
+vandeda01,David Van der Gulik,2010,NHL,COL,COL,Colorado Avalanche,R,13.386165118809352,13,0
+sopelbr01,Brent Sopel,2010,NHL,ATL,WPG,Atlanta Thrashers,D,27.16849040642647,27,0
+staplti01,Tim Stapleton,2010,NHL,ATL,WPG,Atlanta Thrashers,C,16.776298534067696,17,0
+stastpa01,Paul Stastny,2010,NHL,COL,COL,Colorado Avalanche,C,40.38094286598809,40,0
+staubbr01,Brad Staubitz,2010,NHL,MIN,MIN,Minnesota Wild,R,93.90101353123151,94,0
+skinnje01,Jeff Skinner,2010,NHL,CAR,CAR,Carolina Hurricanes,R,17.38844214511651,17,1
+skraska01,Karlis Skrastins,2010,NHL,DAL,DAL,Dallas Stars,D,24.08560997507243,24,0
+slateji01,Jim Slater,2010,NHL,ATL,WPG,Atlanta Thrashers,C,48.70690317141296,49,0
+sloanty01,Tyler Sloan,2010,NHL,WAS,WAS,Washington Capitals,D,23.508309295723,24,0
+smabyma01,Matt Smaby,2010,NHL,TBL,TBL,Tampa Bay Lightning,D,35.371371508415635,35,0
+smidla01,Ladislav Smid,2010,NHL,EDM,EDM,Edmonton Oilers,D,47.303143535218496,47,0
+smithbe01,Ben Smith,2010,NHL,CHI,CHI,Chicago Blackhawks,R,13.664880635767139,14,1
+smithde05,Derek Smith,2010,NHL,OTT,OTT,Ottawa Senators,D,17.336739642596648,17,0
+smithje01,Jerred Smithson,2010,NHL,NAS,NAS,Nashville Predators,C,43.54180846663121,44,0
+smithmi02,Mike Smith,2010,NHL,TBL,TBL,Tampa Bay Lightning,G,12.027738780396206,12,0
+smithza01,Zack Smith,2010,NHL,OTT,OTT,Ottawa Senators,C,26.68257320790385,27,0
+smythry01,Ryan Smyth,2010,NHL,LAK,LAK,Los Angeles Kings,L,44.67756717052182,45,0
+sobotvl01,Vladimir Sobotka,2010,NHL,STL,STL,St. Louis Blues,C,24.092102314240552,24,0
+stollja01,Jarret Stoll,2010,NHL,LAK,LAK,Los Angeles Kings,C,49.26760867891228,49,0
+stonecl01,Clayton Stoner,2010,NHL,MIN,MIN,Minnesota Wild,D,36.22201307692189,36,0
+stortza01,Zack Stortini,2010,NHL,EDM,EDM,Edmonton Oilers,R,140.769133103543,141,0
+spalini01,Nick Spaling,2010,NHL,NAS,NAS,Nashville Predators,C,16.63902924231007,17,0
+spezzja01,Jason Spezza,2010,NHL,OTT,OTT,Ottawa Senators,C,46.543239025229965,47,0
+spurgja01,Jared Spurgeon,2010,NHL,MIN,MIN,Minnesota Wild,D,14.39472199221511,14,1
+staaler01,Eric Staal,2010,NHL,CAR,CAR,Carolina Hurricanes,C,53.68477390605579,54,0
+staaljo01,Jordan Staal,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,45.49222269966536,45,0
+staalma01,Marc Staal,2010,NHL,NYR,NYR,New York Rangers,D,47.994588389114504,48,0
+staffdr01,Drew Stafford,2010,NHL,BUF,BUF,Buffalo Sabres,R,39.406423389566136,39,0
+staffga01,Garrett Stafford,2010,NHL,PHO,PHO,Phoenix Coyotes,D,15.245052754180945,15,0
+staiost01,Steve Staios,2010,NHL,CAL,CAL,Calgary Flames,D,68.29988805817614,68,0
+stajama01,Matt Stajan,2010,NHL,CAL,CAL,Calgary Flames,C,35.115204825180996,35,0
+stalbvi01,Viktor Stalberg,2010,NHL,CHI,CHI,Chicago Blackhawks,L,33.437188307994035,33,0
+staloal01,Alex Stalock,2010,NHL,SJS,SJS,San Jose Sharks,G,13.666230235399299,14,1
+stamkst01,Steven Stamkos,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,43.29251471154939,43,0
+sturmma01,Marco Sturm,2010,NHL,LAK,LAK,Los Angeles Kings,L,24.12951675902499,24,0
+subbapk01,P.K. Subban,2010,NHL,MTL,MTL,Montreal Canadiens,D,19.856762282416895,20,0
+sullist01,Steve Sullivan,2010,NHL,NAS,NAS,Nashville Predators,C,31.2322814007092,31,0
+sulzeal01,Alexander Sulzer,2010,NHL,NAS,NAS,Nashville Predators,D,16.843624777959878,17,0
+summech01,Chris Summers,2010,NHL,PHO,PHO,Phoenix Coyotes,D,13.664880635767139,14,1
+suterry01,Ryan Suter,2010,NHL,NAS,NAS,Nashville Predators,D,53.395262914060616,53,0
+steckda01,Dave Steckel,2010,NHL,WAS,WAS,Washington Capitals,C,22.336795828984588,22,0
+steenal01,Alex Steen,2010,NHL,STL,STL,St. Louis Blues,C,26.477696961855745,26,0
+stemple01,Lee Stempniak,2010,NHL,PHO,PHO,Phoenix Coyotes,R,29.563590709232944,30,0
+stepade01,Derek Stepan,2010,NHL,NYR,NYR,New York Rangers,C,15.102415542507119,15,1
+sterlbr01,Brett Sterling,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,17.784196888974847,18,0
+stewaan01,Anthony Stewart,2010,NHL,ATL,WPG,Atlanta Thrashers,C,13.68543710022973,14,0
+stewach02,Chris Stewart,2010,NHL,COL,COL,Colorado Avalanche,R,64.10580447640419,64,0
+stillco01,Cory Stillman,2010,NHL,FLO,FLO,Florida Panthers,L,24.992014114674074,25,0
+stlouma01,Martin St. Louis,2010,NHL,TBL,TBL,Tampa Bay Lightning,R,17.942709456062758,18,0
+stoary01,Ryan Stoa,2010,NHL,COL,COL,Colorado Avalanche,C,16.20127776902824,16,0
+svatoma01,Marek Svatos,2010,NHL,NAS,NAS,Nashville Predators,R,34.1211227071044,34,0
+sweatle01,Lee Sweatt,2010,NHL,VAN,VAN,Vancouver Canucks,D,13.699452327514832,14,1
+syvreda01,Danny Syvret,2010,NHL,AND,ANA,Anaheim Ducks,D,19.505858154393454,20,0
+taffeje01,Jeff Taffe,2010,NHL,CHI,CHI,Chicago Blackhawks,C,15.977169080859221,16,0
+talboma01,Maxime Talbot,2010,NHL,PIT,PIT,Pittsburgh Penguins,C,41.34465672952646,41,0
+tallihe01,Henrik Tallinder,2010,NHL,NJD,NJD,New Jersey Devils,D,31.95256299285987,32,0
+tambeje01,Jeff Tambellini,2010,NHL,VAN,VAN,Vancouver Canucks,L,20.357208114205243,20,0
+tanevch01,Christopher Tanev,2010,NHL,VAN,VAN,Vancouver Canucks,D,14.39472199221511,14,1
+tangrer01,Eric Tangradi,2010,NHL,PIT,PIT,Pittsburgh Penguins,L,18.154517049843264,18,0
+stracty01,Tyson Strachan,2010,NHL,STL,STL,St. Louis Blues,R,21.24892074225336,21,0
+straibr01,Brian Strait,2010,NHL,PIT,PIT,Pittsburgh Penguins,D,13.664880635767139,14,1
+stralan01,Anton Stralman,2010,NHL,CBS,CBS,Columbus Blue Jackets,D,37.691902972251185,38,0
+strudja01,Jason Strudwick,2010,NHL,EDM,EDM,Edmonton Oilers,D,41.96838843193765,42,0
+stuarbr01,Brad Stuart,2010,NHL,DET,DET,Detroit Red Wings,D,31.069236098056532,31,0
+stuarco01,Colin Stuart,2010,NHL,BUF,BUF,Buffalo Sabres,L,13.844037574489706,14,0
+stuarma01,Mark Stuart,2010,NHL,BOS,BOS,Boston Bruins,D,67.95996440532133,68,0
+tedenma01,Mattias Tedenby,2010,NHL,NJD,NJD,New Jersey Devils,L,15.102415542507119,15,1
+theodjo01,Jose Theodore,2010,NHL,MIN,MIN,Minnesota Wild,G,2.156992562521781,2,0
+thomabi01,Bill Thomas,2010,NHL,FLO,FLO,Florida Panthers,R,13.561417813727097,14,0
+thomati01,Tim Thomas,2010,NHL,BOS,BOS,Boston Bruins,G,5.392209275303272,5,0
+thompna01,Nate Thompson,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,52.257765910096175,52,0
+thorbch01,Chris Thorburn,2010,NHL,ATL,WPG,Atlanta Thrashers,C,77.35926922619878,77,0
+thornjo01,Joe Thornton,2010,NHL,SJS,SJS,San Jose Sharks,C,52.4796969206985,52,0
+thornsh01,Shawn Thornton,2010,NHL,BOS,BOS,Boston Bruins,R,92.37673505156056,92,0
+thurean01,Andreas Thuresson,2010,NHL,NAS,NAS,Nashville Predators,R,16.372387770238177,16,0
+timmisc01,Scott Timmins,2010,NHL,FLO,FLO,Florida Panthers,C,14.39472199221511,14,1
+timonki01,Kimmo Timonen,2010,NHL,PHI,PHI,Philadelphia Flyers,D,39.59257402374145,40,0
+tlustji01,Jiri Tlusty,2010,NHL,CAR,CAR,Carolina Hurricanes,C,19.797103157622875,20,0
+suthebr01,Brian Sutherby,2010,NHL,DAL,DAL,Dallas Stars,C,63.28974697788622,63,0
+suttebr03,Brandon Sutter,2010,NHL,CAR,CAR,Carolina Hurricanes,C,17.744813240231895,18,0
+suttebr04,Brett Sutter,2010,NHL,CAL,CAL,Calgary Flames,C,17.98513793844425,18,0
+suttoan01,Andy Sutton,2010,NHL,AND,ANA,Anaheim Ducks,D,76.54840994788005,77,0
+wrighja02,James Wright,2010,NHL,TBL,TBL,Tampa Bay Lightning,C,20.862432626148987,21,0
+yandlke01,Keith Yandle,2010,NHL,PHO,PHO,Phoenix Coyotes,D,39.698876228819564,40,0
+yipbr01,Brandon Yip,2010,NHL,COL,COL,Colorado Avalanche,R,32.132791385509535,32,0
+yonkmno01,Nolan Yonkman,2010,NHL,PHO,PHO,Phoenix Coyotes,D,28.9489963974399,29,0
+zajactr01,Travis Zajac,2010,NHL,NJD,NJD,New Jersey Devils,C,24.544237144937824,25,0
+zanongr01,Greg Zanon,2010,NHL,MIN,MIN,Minnesota Wild,D,31.83077057293895,32,0
+zeilejo01,John Zeiler,2010,NHL,LAK,LAK,Los Angeles Kings,R,18.93228318582648,19,0
+zettehe01,Henrik Zetterberg,2010,NHL,DET,DET,Detroit Red Wings,L,28.358301484648617,28,0
+zharkvl01,Vladimir Zharkov,2010,NHL,NJD,NJD,New Jersey Devils,R,17.82093345971655,18,0
+vandeji01,Jim Vandermeer,2010,NHL,EDM,EDM,Edmonton Oilers,D,72.70047173826866,73,0
+vanekth01,Thomas Vanek,2010,NHL,BUF,BUF,Buffalo Sabres,L,45.800729060288575,46,0
+vanrija01,James Van Riemsdyk,2010,NHL,PHI,PHI,Philadelphia Flyers,L,27.68955940404395,28,0
+tangual01,Alex Tanguay,2010,NHL,CAL,CAL,Calgary Flames,L,31.308059205442078,31,0
+taormma01,Matt Taormina,2010,NHL,NJD,NJD,New Jersey Devils,D,13.699452327514832,14,1
+tatarto01,Tomas Tatar,2010,NHL,DET,DET,Detroit Red Wings,C,15.102415542507119,15,1
+tavarjo01,John Tavares,2010,NHL,NYI,NYI,New York Islanders,C,26.450380687372423,26,0
+belaner01,Eric Belanger,2010,NHL,PHO,PHO,Phoenix Coyotes,C,25.03349183405846,25,0
+backsni01,Niklas Backstrom,2010,NHL,MIN,MIN,Minnesota Wild,G,4.295481241050062,4,0
+backsni02,Nicklas Backstrom,2010,NHL,WAS,WAS,Washington Capitals,C,45.708608080541126,46,0
+arnotja01,Jason Arnott,2010,NHL,NJD,NJD,New Jersey Devils,C,38.41531315267602,38,0
+wiercpa01,Patrick Wiercioch,2010,NHL,OTT,OTT,Ottawa Senators,D,15.102415542507119,15,1
+willija01,Jason Williams,2010,NHL,DAL,DAL,Dallas Stars,C,18.002465230520308,18,0
+willije01,Jeremy Williams,2010,NHL,NYR,NYR,New York Rangers,R,13.337621430380334,13,0
+williju01,Justin Williams,2010,NHL,LAK,LAK,Los Angeles Kings,R,35.294131498353075,35,0
+willsbr01,Brian Willsie,2010,NHL,WAS,WAS,Washington Capitals,R,16.809787624954485,17,0
+wilsocl02,Clay Wilson,2010,NHL,FLO,FLO,Florida Panthers,D,16.616830989472824,17,0
+wilsoco01,Colin Wilson,2010,NHL,NAS,NAS,Nashville Predators,C,17.06030578940039,17,0
+wilsoky01,Kyle Wilson,2010,NHL,CBS,CBS,Columbus Blue Jackets,C,17.01682727298661,17,0
+wilsory01,Ryan Wilson,2010,NHL,COL,COL,Colorado Avalanche,D,42.587081508074654,43,0
+winchbr01,Brad Winchester,2010,NHL,STL,STL,St. Louis Blues,L,85.11858930158431,85,0
+winchje01,Jesse Winchester,2010,NHL,OTT,OTT,Ottawa Senators,C,21.519926277746332,22,0
+wingeto01,Tommy Wingels,2010,NHL,SJS,SJS,San Jose Sharks,C,13.664880635767139,14,1
+bagnadr01,Drew Bagnall,2010,NHL,MIN,MIN,Minnesota Wild,D,13.755411163549551,14,1
+zubaran01,Andrei Zubarev,2010,NHL,ATL,WPG,Atlanta Thrashers,D,13.666230235399299,14,1
+zubruda01,Dainius Zubrus,2010,NHL,NJD,NJD,New Jersey Devils,R,31.59994846677985,32,0
