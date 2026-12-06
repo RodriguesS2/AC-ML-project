@@ -8,55 +8,45 @@ Regression models predict team performance, which is then converted into confere
 
 ## Methodology
 
-The project follows the **CRISP-DM** methodology and is divided into five notebooks:
+The project follows **CRISP-DM** and is divided into five notebooks:
 
 1. **Business Understanding:** problem definition and requirements.
 2. **Data Understanding:** statistical analysis and visualization.
 3. **Data Preparation:** data integration, cleaning, feature engineering and selection.
 4. **Modelling:** algorithm comparison and hyperparameter tuning.
-5. **Evaluation:** model evaluation and official 2010 ranking prediction.
+5. **Evaluation:** validation, three-season historical test, baseline comparison and official 2010 prediction.
 
-Four regression algorithms are evaluated: Linear Regression, KNN, Random Forest and Gradient Boosting.
-
-Feature selection combines correlation filtering and Recursive Feature Elimination (RFE).
+The models are Linear Regression, KNN Regressor, Random Forest and Gradient Boosting. Feature selection combines correlation filtering and Recursive Feature Elimination (RFE), fitted chronologically without using future evaluation seasons.
 
 ## Experimental Setup
-
-The evaluation follows a chronological approach to avoid data leakage.
 
 | Stage | Seasons |
 |---|---|
 | Hyperparameter tuning | 1993–2001 |
-| Model selection | 2002–2007 |
-| Historical test | 2008 |
+| Model selection | 2002–2006 (excluding cancelled 2004–05) |
+| Historical test | 2007–2009 |
 | Official prediction | 2010 |
 
-The cancelled 2004–05 NHL season is excluded.
-
-Random Forest was selected based on validation performance.
-
-The evaluation includes MRE, RMSE, R², Spearman correlation, Top 8 overlap, baseline comparison, overfitting analysis, training time and feature importance.
+The test uses expanding historical windows for each evaluated season, with the baseline computed separately for each year. Random Forest is selected from validation only. The evaluation reports year-by-year MRE, RMSE, R², Spearman, Top 8, persistence baseline, and across-year MRE mean and sample standard deviation. The original 2008 detailed diagnostics (fit time, feature importance and overfitting) are retained.
 
 ## How to Run
 
-Install the dependencies:
+Install dependencies:
 
 ```bash
 python3 -m pip install -r requirements.txt
 ```
 
-Run the five notebooks in order, from `01_business_understanding.ipynb` to `05_evaluation.ipynb`.
+Open `notebooks/taskA/05_evaluation.ipynb` in Jupyter and run all its cells. It runs `04_modelling.ipynb`, which in turn runs `03_data_preparation.ipynb`. Notebooks `01` and `02` document the earlier CRISP-DM phases.
 
-The final notebook generates the official prediction in `outputs/taskA/official_2010_ranking.csv`.
+The evaluation writes:
 
-## Results
+- `outputs/taskA/historical_test_2007_2009.csv` — annual metrics and baseline comparison.
+- `outputs/taskA/historical_test_summary.csv` — mean and sample standard deviation.
+- `outputs/taskA/official_2010_ranking.csv` — official predicted rankings.
 
-The model is evaluated on the independent historical test season of 2008. It is then retrained using the available historical data through 2009 to predict the 2010 season.
+## Results and Limitations
 
-The official 2010 dataset does not contain final standings, so its prediction error cannot be calculated from the supplied data.
+The selected Random Forest has validation MRE 3.0500. Over the three historical test seasons it achieves mean MRE 3.8000 (SD 0.3055), compared with baseline MRE 3.6000 (SD 0.5033), and beats the baseline in 1/3 years. **A more complex model is not necessarily more accurate than the baseline.** The 2008 season was examined in an earlier version, so the expanded historical test is not a completely untouched blind evaluation.
 
-Detailed results are available in `RESULTS.md`.
-
-## Limitations
-
-The historical test uses only one season, limiting the conclusions about generalization. All predictive features use information from previous seasons to prevent temporal data leakage.
+The official 2010 ranking remains unchanged; no completed 2010 standings are supplied to evaluate its true error. Detailed figures and conclusions are in `RESULTS.md`.
