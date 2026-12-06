@@ -93,5 +93,9 @@
  "DROUGHT_FEATURES": [
   "coach_seasons_without_round_win",
   "coach_seasons_without_playoffs"
+ ],
+ "INTERACTION_FEATURES": [
+  "improving_coach_made_playoffs",
+  "team_and_coach_declining"
  ]
 }
